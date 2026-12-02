@@ -1672,6 +1672,123 @@
       "year": 2026,
       "official_name_verified": false,
       "kind": "product"
+    },
+    {
+      "id": "greece-2007-treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "country": "Greece",
+      "year": 2007,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "country": "Greece",
+      "year": 2009,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "country": "Greece",
+      "year": 2012,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2013-crete-union",
+      "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
+      "country": "Greece",
+      "year": 2013,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2013-platos-academy",
+      "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
+      "country": "Greece",
+      "year": 2013,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2014-el-greco",
+      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+      "country": "Greece",
+      "year": 2014,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2015-spyros-louis",
+      "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
+      "country": "Greece",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "country": "Greece",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2016-arkadi-monastery",
+      "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
+      "country": "Greece",
+      "year": 2016,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2016-dimitri-mitropoulos",
+      "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
+      "country": "Greece",
+      "year": 2016,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2019-manolis-andronicos",
+      "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
+      "country": "Greece",
+      "year": 2019,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2020-thrace-union",
+      "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
+      "country": "Greece",
+      "year": 2020,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "greece-2022-first-greek-constitution",
+      "name": "2 Euro 200 Years from the First Greek Constitution",
+      "country": "Greece",
+      "year": 2022,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
     }
   ]
 }

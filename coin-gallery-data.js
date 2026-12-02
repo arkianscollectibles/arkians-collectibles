@@ -2288,5 +2288,304 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "image_edit": "ai-retouched",
     "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2023/2-euro-spain-2023-council-presidency.jpg",
     "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2007-treaty-of-rome",
+    "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+    "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
+    "searchAliases": [
+      "50 χρόνια από τη Συνθήκη της Ρώμης",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2007,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "pixels": [
+      600,
+      600
+    ],
+    "display": {
+      "width": 100,
+      "left": 0,
+      "top": 0
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2009-economic-monetary-union",
+    "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+    "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+    "searchAliases": [
+      "10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "pixels": [
+      600,
+      600
+    ],
+    "display": {
+      "width": 100,
+      "left": 0,
+      "top": 0
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2012-euro-cash",
+    "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+    "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+    "searchAliases": [
+      "10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2012,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "pixels": [
+      600,
+      600
+    ],
+    "display": {
+      "width": 100,
+      "left": 0,
+      "top": 0
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2013-crete-union",
+    "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
+    "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
+    "searchAliases": [
+      "100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2013,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+    "pixels": [
+      270,
+      270
+    ],
+    "display": {
+      "width": 94.134795,
+      "left": 2.932603,
+      "top": 2.932603
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2013-platos-academy",
+    "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
+    "nameEl": "2 Ευρώ 2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
+    "searchAliases": [
+      "2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2013,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+    "pixels": [
+      270,
+      270
+    ],
+    "display": {
+      "width": 94.134795,
+      "left": 2.932603,
+      "top": 2.932603
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2014-el-greco",
+    "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+    "nameEl": "2 Ευρώ 400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
+    "searchAliases": [
+      "400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2014,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 94.310748,
+      "left": 2.669977,
+      "top": 2.757301
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2015-spyros-louis",
+    "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
+    "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Σπύρου Λούη",
+    "searchAliases": [
+      "75 χρόνια από τον θάνατο του Σπύρου Λούη",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 94.664634,
+      "left": 3.28125,
+      "top": 2.58003
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2015-european-flag",
+    "name": "2 Euro 30th Anniversary of the European Flag",
+    "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+    "searchAliases": [
+      "30 χρόνια ευρωπαϊκής σημαίας",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "pixels": [
+      600,
+      600
+    ],
+    "display": {
+      "width": 100,
+      "left": 0,
+      "top": 0
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2016-arkadi-monastery",
+    "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
+    "nameEl": "2 Ευρώ 150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
+    "searchAliases": [
+      "150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2016,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 95.200472,
+      "left": 2.399764,
+      "top": 2.399764
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2016-dimitri-mitropoulos",
+    "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
+    "nameEl": "2 Ευρώ 120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
+    "searchAliases": [
+      "120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2016,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 94.310748,
+      "left": 2.757301,
+      "top": 2.931951
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2019-manolis-andronicos",
+    "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
+    "searchAliases": [
+      "100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2019,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 93.4375,
+      "left": 3.28125,
+      "top": 3.28125
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2020-thrace-union",
+    "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
+    "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
+    "searchAliases": [
+      "100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2020,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 93.4375,
+      "left": 3.28125,
+      "top": 3.28125
+    },
+    "availability": "OutOfStock"
+  },
+  {
+    "id": "greece-2022-first-greek-constitution",
+    "name": "2 Euro 200 Years from the First Greek Constitution",
+    "nameEl": "2 Ευρώ 200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
+    "searchAliases": [
+      "200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
+      "Ελλάδα"
+    ],
+    "country": "Greece",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 94.310748,
+      "left": 2.844626,
+      "top": 2.757301
+    },
+    "availability": "OutOfStock"
   }
 ];

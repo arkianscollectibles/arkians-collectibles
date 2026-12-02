@@ -1,0 +1,337 @@
+{
+  "checked_on": "2026-12-02",
+  "scope": "Greek uncoloured commemorative EUR 2 designs issued through 2026; includes five common euro-area issues; excludes packaging and proof variants",
+  "total": 33,
+  "added": [
+    {
+      "id": "greece-2007-treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
+      "year": 2007,
+      "image_status": "placeholder-awaiting-verified-Greek-national-side",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html"
+    },
+    {
+      "id": "greece-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+      "year": 2009,
+      "image_status": "placeholder-awaiting-verified-Greek-national-side",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html"
+    },
+    {
+      "id": "greece-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+      "year": 2012,
+      "image_status": "placeholder-awaiting-verified-Greek-national-side",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html"
+    },
+    {
+      "id": "greece-2013-crete-union",
+      "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
+      "year": 2013,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html"
+    },
+    {
+      "id": "greece-2013-platos-academy",
+      "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
+      "nameEl": "2 Ευρώ 2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
+      "year": 2013,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html"
+    },
+    {
+      "id": "greece-2014-el-greco",
+      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+      "nameEl": "2 Ευρώ 400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
+      "year": 2014,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html"
+    },
+    {
+      "id": "greece-2015-spyros-louis",
+      "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
+      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Σπύρου Λούη",
+      "year": 2015,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+    },
+    {
+      "id": "greece-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+      "year": 2015,
+      "image_status": "placeholder-awaiting-verified-Greek-national-side",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+    },
+    {
+      "id": "greece-2016-arkadi-monastery",
+      "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
+      "nameEl": "2 Ευρώ 150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
+      "year": 2016,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html"
+    },
+    {
+      "id": "greece-2016-dimitri-mitropoulos",
+      "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
+      "nameEl": "2 Ευρώ 120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
+      "year": 2016,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html"
+    },
+    {
+      "id": "greece-2019-manolis-andronicos",
+      "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
+      "year": 2019,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html"
+    },
+    {
+      "id": "greece-2020-thrace-union",
+      "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
+      "year": 2020,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html"
+    },
+    {
+      "id": "greece-2022-first-greek-constitution",
+      "name": "2 Euro 200 Years from the First Greek Constitution",
+      "nameEl": "2 Ευρώ 200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
+      "year": 2022,
+      "image_status": "official-source-image",
+      "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html"
+    }
+  ],
+  "catalogue": [
+    {
+      "id": "greece-2004-athens-olympics",
+      "name": "2 Euro Olympic Games in Athens 2004",
+      "year": 2004,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2007-treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "year": 2007,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "year": 2009,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2010-marathon",
+      "name": "2 Euro 2.500th anniversary of the Battle of Marathon",
+      "year": 2010,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2011-special-olympics",
+      "name": "2 Euro The Special Olympics World Summer Games — Athens 2011",
+      "year": 2011,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "year": 2012,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2013-crete-union",
+      "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
+      "year": 2013,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2013-platos-academy",
+      "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
+      "year": 2013,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2014-el-greco",
+      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+      "year": 2014,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2014-ionian-islands",
+      "name": "2 Euro 150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
+      "year": 2014,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "year": 2015,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2015-spyros-louis",
+      "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
+      "year": 2015,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2016-arkadi-monastery",
+      "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
+      "year": 2016,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2016-dimitri-mitropoulos",
+      "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
+      "year": 2016,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2017-nikos-kazantzakis",
+      "name": "2 Euro 60 years in memoriam of Nikos Kazantzakis",
+      "year": 2017,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2017-philippi",
+      "name": "2 Euro Archaeological site of Philippi",
+      "year": 2017,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2018-dodecanese",
+      "name": "2 Euro 70 years since the union of the Dodecanese",
+      "year": 2018,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2018-kostis-palamas",
+      "name": "2 Euro Kostis Palamas – 75 years in memoriam",
+      "year": 2018,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2019-andreas-kalvos",
+      "name": "2 Euro Andreas Kalvos — 150 years in memoriam",
+      "year": 2019,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2019-manolis-andronicos",
+      "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
+      "year": 2019,
+      "kind": "gallery"
+    },
+    {
+      "id": "73",
+      "name": "2 Euro 2 500 years since the Battle of Thermopylae",
+      "year": 2020,
+      "kind": "product"
+    },
+    {
+      "id": "greece-2020-thrace-union",
+      "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
+      "year": 2020,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2021-greek-revolution",
+      "name": "2 Euro 200 years since the Greek Revolution",
+      "year": 2021,
+      "kind": "gallery"
+    },
+    {
+      "id": "74",
+      "name": "2 Euro 35 years of the Erasmus programme",
+      "year": 2022,
+      "kind": "product"
+    },
+    {
+      "id": "greece-2022-first-greek-constitution",
+      "name": "2 Euro 200 Years from the First Greek Constitution",
+      "year": 2022,
+      "kind": "gallery"
+    },
+    {
+      "id": "44",
+      "name": "2 Euro 100 years from the birth of Maria Callas",
+      "year": 2023,
+      "kind": "product"
+    },
+    {
+      "id": "65",
+      "name": "2 Euro 150 years from the birth of Constantin Carathéodory",
+      "year": 2023,
+      "kind": "product"
+    },
+    {
+      "id": "greece-2024-penelope-delta",
+      "name": "2 Euro 150 years from the birth of Penelope Delta",
+      "year": 2024,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2024-restoration-democracy",
+      "name": "2 Euro 50 years from the restoration of democracy in Greece",
+      "year": 2024,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2025-laskarina-bouboulina",
+      "name": "2 Euro 200 Years from the Death of Laskarina Bouboulina",
+      "year": 2025,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2025-mikis-theodorakis",
+      "name": "2 Euro 100 years from the birth of Mikis Theodorakis",
+      "year": 2025,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2026-academy-of-athens",
+      "name": "2 Euro Academy of Athens",
+      "year": 2026,
+      "kind": "gallery"
+    },
+    {
+      "id": "greece-2026-exodus-of-missolonghi",
+      "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
+      "year": 2026,
+      "kind": "gallery"
+    }
+  ],
+  "common_issue_source": "https://mint.bankofgreece.gr/el/sullektes",
+  "sources": [
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2004.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2005.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2006.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+    "https://minfin.gov.gr/en/fiscal-policy/numismatic-programme/numismatic-programme-2026/"
+  ]
+}
