@@ -1534,6 +1534,40 @@ globalThis.ARKIANS_PRICES = {
         "2 Euros Erasmus Greece"
       ],
       "availability": "OutOfStock"
+    },
+    "75": {
+      "name": "Ireland 2002 Euro Coin Set — 8 Coins (1 Cent–2 Euro)",
+      "nameEl": "Ιρλανδία 2002 — Σετ 8 νομισμάτων (1 λεπτό–2 ευρώ)",
+      "searchAliases": [
+        "Ireland 2002 set",
+        "Irish euro coin set",
+        "Ιρλανδία 2002",
+        "σειρά Ιρλανδίας 2002",
+        "σετ 8 νομισμάτων"
+      ],
+      "description": "Complete Ireland 2002 euro coin set: 8 coins from 1 cent to 2 euro, in individual protective capsules. All eight coins are sold together as one set for €12; they are not sold individually.",
+      "descriptionEl": "Πλήρης σειρά Ιρλανδίας 2002: 8 νομίσματα από 1 λεπτό έως 2 ευρώ, σε ατομικές προστατευτικές κάψουλες. Πωλούνται όλα μαζί ως ένα σετ στα 12€, όχι μεμονωμένα.",
+      "country": "Ireland",
+      "year": 2002,
+      "colored": false,
+      "product_type": "coin-set",
+      "coin_count": 8,
+      "denominations_eur": [
+        0.01,
+        0.02,
+        0.05,
+        0.1,
+        0.2,
+        0.5,
+        1,
+        2
+      ],
+      "image": "PRODUCT PHOTOS/SETS/ireland-2002-eight-coin-set-white.png",
+      "image_original": "PRODUCT PHOTOS/SETS/ireland-2002-eight-coin-set-original.png",
+      "image_edit": "ai-background-cleanup",
+      "image_quality_review": "white-background-eight-original-coins-in-capsules",
+      "price_cents": 1200,
+      "availability": "InStock"
     }
   },
   "coin_image_reference": {

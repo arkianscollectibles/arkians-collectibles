@@ -5741,18 +5741,36 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
       "official_feature": "50th Anniversary of the Treaty of Rome",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2007-treaty-of-rome-retouched.png",
       "pixels": [
-        600,
-        600
+        1254,
+        1254
       ],
       "display": {
-        "width": 100,
-        "left": 0,
-        "top": 0
+        "width": 99.889706,
+        "left": 0.413603,
+        "top": 0.094975
       },
-      "image_status": "placeholder-awaiting-verified-Greek-national-side",
-      "image_source_url": null
+      "image_source_url": "https://www.bankofgreece.gr/RelatedDocuments/Euro_commemorative_coins_final.pdf#page=3",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
+        "pixels": [
+          306,
+          304
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 48,
+        "top": 40,
+        "right": 1197,
+        "bottom": 1213
+      },
+      "file": "greece-2007-treaty-of-rome-retouched.png",
+      "sha256": "80b2ae1e6eba4965e3752a959157bc9379bf63ed0d0732b430ab1b75e41713b0",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2009-economic-monetary-union",
@@ -5770,18 +5788,36 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
       "official_feature": "10th Anniversary of Economic and Monetary Union",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2009-economic-monetary-union-retouched.png",
       "pixels": [
-        600,
-        600
+        1263,
+        1246
       ],
       "display": {
-        "width": 100,
-        "left": 0,
-        "top": 0
+        "width": 102.61875,
+        "left": -0.903125,
+        "top": -0.13125
       },
-      "image_status": "placeholder-awaiting-verified-Greek-national-side",
-      "image_source_url": null
+      "image_source_url": "https://www.bankofgreece.gr/RelatedDocuments/Euro_commemorative_coins_final.pdf#page=2",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
+        "pixels": [
+          1800,
+          1272
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 64,
+        "top": 42,
+        "right": 1189,
+        "bottom": 1192
+      },
+      "file": "greece-2009-economic-monetary-union-retouched.png",
+      "sha256": "e32139e43f4f649ecbdf9253ed2b48a23a06ffa177700f2cd5c68120b3abce03",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2012-euro-cash",
@@ -5799,18 +5835,36 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
       "official_feature": "10 Years of Euro Banknotes and Coins",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2012-euro-cash-retouched.png",
       "pixels": [
-        600,
-        600
+        1254,
+        1254
       ],
       "display": {
-        "width": 100,
-        "left": 0,
-        "top": 0
+        "width": 101.8875,
+        "left": -0.578125,
+        "top": -1.025
       },
-      "image_status": "placeholder-awaiting-verified-Greek-national-side",
-      "image_source_url": null
+      "image_source_url": "https://mint.bankofgreece.gr/media/ksmprc4g/937a.png",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
+        "pixels": [
+          510,
+          510
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 55,
+        "top": 53,
+        "right": 1190,
+        "bottom": 1203
+      },
+      "file": "greece-2012-euro-cash-retouched.png",
+      "sha256": "4c5ac16fb4e2c47816ea7204671c73c49e6d722f1c851a593def7c5797b4fa10",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2013-crete-union",
@@ -5828,24 +5882,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
       "official_feature": "100th Anniversary of the Union of Crete with Greece",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-crete-union-retouched.png",
       "pixels": [
-        270,
-        270
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 3,
-        "top": 1,
-        "right": 267,
-        "bottom": 269
+        "left": 34,
+        "top": 31,
+        "right": 1211,
+        "bottom": 1224
       },
       "display": {
-        "width": 94.134795,
-        "left": 2.932603,
-        "top": 2.932603
+        "width": 98.215109,
+        "left": 1.244892,
+        "top": 0.853285
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Greece.jpg",
-      "sha256": "d5ed5588e7478f9974072a7247cf819de270fab6882ff9753bee63f7f91075d8"
+      "sha256": "b2fb998dd7248f18f0d66fee673cb29d83f7dcfb2c019626b5f5a6e16542d883",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+        "pixels": [
+          270,
+          270
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 1,
+          "right": 267,
+          "bottom": 269
+        },
+        "display": {
+          "width": 94.134795,
+          "left": 2.932603,
+          "top": 2.932603
+        },
+        "sha256": "d5ed5588e7478f9974072a7247cf819de270fab6882ff9753bee63f7f91075d8"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2013-crete-union-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2013-platos-academy",
@@ -5863,24 +5941,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
       "official_feature": "2400th Anniversary of the Founding of Plato’s Academy",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-platos-academy-retouched.png",
       "pixels": [
-        270,
-        270
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 3,
-        "top": 1,
-        "right": 267,
-        "bottom": 269
+        "left": 49,
+        "top": 43,
+        "right": 1195,
+        "bottom": 1210
       },
       "display": {
-        "width": 94.134795,
-        "left": 2.932603,
-        "top": 2.932603
+        "width": 100.403278,
+        "left": 0.198693,
+        "top": -0.161606
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Greece_Plato.jpg",
-      "sha256": "34f95dc81bade143e59c3e72c826a8905ef1c2cfb81c0a568ed9822206b059b2"
+      "sha256": "78f17f5f0a1df9e59bb871b20e81809e246e061a5a6a0c74b1f6e82448fd2239",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+        "pixels": [
+          270,
+          270
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 1,
+          "right": 267,
+          "bottom": 269
+        },
+        "display": {
+          "width": 94.134795,
+          "left": 2.932603,
+          "top": 2.932603
+        },
+        "sha256": "34f95dc81bade143e59c3e72c826a8905ef1c2cfb81c0a568ed9822206b059b2"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2013-platos-academy-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2014-el-greco",
@@ -5898,24 +6000,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
       "official_feature": "400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2014-el-greco-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 9,
-        "top": 3,
-        "right": 533,
-        "bottom": 538
+        "left": 42,
+        "top": 39,
+        "right": 1201,
+        "bottom": 1211
       },
       "display": {
-        "width": 94.310748,
-        "left": 2.669977,
-        "top": 2.757301
+        "width": 99.974936,
+        "left": 0.451019,
+        "top": 0.171982
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014/comm_2014_Greece_2.jpg",
-      "sha256": "75a787f7b5b70234c7b8a0d0258b406099999c5266b159b82083483deee8cd63"
+      "sha256": "6e1479ed5918aebf1b4666d687ca9a5f7ec10d5025131c603396f664cc92e173",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 9,
+          "top": 3,
+          "right": 533,
+          "bottom": 538
+        },
+        "display": {
+          "width": 94.310748,
+          "left": 2.669977,
+          "top": 2.757301
+        },
+        "sha256": "75a787f7b5b70234c7b8a0d0258b406099999c5266b159b82083483deee8cd63"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2014-el-greco-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2015-spyros-louis",
@@ -5933,24 +6059,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
       "official_feature": "75 Years in Memoriam of Spyros Louis",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-spyros-louis-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 8,
-        "top": 4,
-        "right": 525,
-        "bottom": 537
+        "left": 44,
+        "top": 34,
+        "right": 1205,
+        "bottom": 1218
       },
       "display": {
-        "width": 94.664634,
-        "left": 3.28125,
-        "top": 2.58003
+        "width": 98.961677,
+        "left": 0.716454,
+        "top": 0.598079
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Greece.jpg",
-      "sha256": "5886cefd9822af81fb870339c5df2778d86bba768a4150bb794adc6ae3921523"
+      "sha256": "b6965fd36a241ece5e6fb78439cdae4e555994df00c43ec6c46ebe78543138eb",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 8,
+          "top": 4,
+          "right": 525,
+          "bottom": 537
+        },
+        "display": {
+          "width": 94.664634,
+          "left": 3.28125,
+          "top": 2.58003
+        },
+        "sha256": "5886cefd9822af81fb870339c5df2778d86bba768a4150bb794adc6ae3921523"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2015-spyros-louis-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2015-european-flag",
@@ -5968,18 +6118,36 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
       "official_feature": "30th Anniversary of the European Flag",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-european-flag-retouched.png",
       "pixels": [
-        600,
-        600
+        1254,
+        1254
       ],
       "display": {
-        "width": 100,
-        "left": 0,
-        "top": 0
+        "width": 102.871488,
+        "left": -1.18964,
+        "top": -1.148623
       },
-      "image_status": "placeholder-awaiting-verified-Greek-national-side",
-      "image_source_url": null
+      "image_source_url": "https://mint.bankofgreece.gr/media/e41ghdno/983a.png",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
+        "pixels": [
+          510,
+          510
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 62,
+        "top": 54,
+        "right": 1186,
+        "bottom": 1193
+      },
+      "file": "greece-2015-european-flag-retouched.png",
+      "sha256": "170273bd226aa7bcff91475571789ca50f6a185db362ac005f23afcc76ff8c24",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2016-arkadi-monastery",
@@ -5997,24 +6165,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
       "official_feature": "150th Anniversary of the Arkadi Monastery Torching",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-arkadi-monastery-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 5,
-        "top": 5,
-        "right": 535,
-        "bottom": 535
+        "left": 38,
+        "top": 32,
+        "right": 1204,
+        "bottom": 1215
       },
       "display": {
-        "width": 95.200472,
-        "left": 2.399764,
-        "top": 2.399764
+        "width": 99.04533,
+        "left": 0.951236,
+        "top": 0.753777
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_greece_monastery.jpg",
-      "sha256": "5c22a0383757ed72accef951b431c4d7366260a54cf1a2479915f3676f4958e1"
+      "sha256": "35e94c75e8006eb83896da220355bca92350f90746dc1f7fc1d1b87cc36e27d4",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 5,
+          "top": 5,
+          "right": 535,
+          "bottom": 535
+        },
+        "display": {
+          "width": 95.200472,
+          "left": 2.399764,
+          "top": 2.399764
+        },
+        "sha256": "5c22a0383757ed72accef951b431c4d7366260a54cf1a2479915f3676f4958e1"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2016-arkadi-monastery-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2016-dimitri-mitropoulos",
@@ -6032,24 +6224,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
       "official_feature": "120th Anniversary of the Birth of Dimitri Mitropoulos",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-dimitri-mitropoulos-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 3,
-        "top": 3,
-        "right": 538,
-        "bottom": 536
+        "left": 11,
+        "top": 8,
+        "right": 1230,
+        "bottom": 1241
       },
       "display": {
-        "width": 94.310748,
-        "left": 2.757301,
-        "top": 2.931951
+        "width": 95.028893,
+        "left": 2.978128,
+        "top": 2.675005
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_greece_dimitri.jpg",
-      "sha256": "25da252e1255061002b47bf4ac68967c2c856a3345c9da1e38c2d0042ee00da6"
+      "sha256": "094fc64d4174205c7098376d8c6c96da51343a46dac816d7023b6a946f75401a",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 3,
+          "right": 538,
+          "bottom": 536
+        },
+        "display": {
+          "width": 94.310748,
+          "left": 2.757301,
+          "top": 2.931951
+        },
+        "sha256": "25da252e1255061002b47bf4ac68967c2c856a3345c9da1e38c2d0042ee00da6"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2016-dimitri-mitropoulos-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2019-manolis-andronicos",
@@ -6067,24 +6283,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
       "official_feature": "Centenary of the Birth of Manolis Andronicos",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2019-manolis-andronicos-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 0,
-        "top": 0,
-        "right": 540,
-        "bottom": 540
+        "left": 5,
+        "top": 6,
+        "right": 1237,
+        "bottom": 1242
       },
       "display": {
-        "width": 93.4375,
-        "left": 3.28125,
-        "top": 3.28125
+        "width": 94.79824,
+        "left": 3.05446,
+        "top": 2.82767
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_el_centbirthManAndr.jpg",
-      "sha256": "bea0e6b2ee4586431c5df30c026b34816be4b3407ad51f98c2646245fa255a3e"
+      "sha256": "5dd410ede8f719275e6d6cf7ccb8ff48d5c6cc6526019595679718b2e2ab6b6a",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 540,
+          "bottom": 540
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.28125,
+          "top": 3.28125
+        },
+        "sha256": "bea0e6b2ee4586431c5df30c026b34816be4b3407ad51f98c2646245fa255a3e"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2019-manolis-andronicos-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2020-thrace-union",
@@ -6102,24 +6342,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
       "official_feature": "100th Anniversary of the Union of Thrace with Greece",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2020-thrace-union-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 0,
-        "top": 0,
-        "right": 540,
-        "bottom": 540
+        "left": 26,
+        "top": 20,
+        "right": 1220,
+        "bottom": 1231
       },
       "display": {
-        "width": 93.4375,
-        "left": 3.28125,
-        "top": 3.28125
+        "width": 96.755264,
+        "left": 1.930997,
+        "top": 1.738104
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_gr_union_thrace.jpg",
-      "sha256": "56ec17e39a6f8c9525eb310d476150a393e42c54b6ba0cbe0aa5a8d789232ffb"
+      "sha256": "60960ad388e74e32b4112e11baf15deb5920d6cd1ea691f912ce2614aa7a057c",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 540,
+          "bottom": 540
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.28125,
+          "top": 3.28125
+        },
+        "sha256": "56ec17e39a6f8c9525eb310d476150a393e42c54b6ba0cbe0aa5a8d789232ffb"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2020-thrace-union-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     },
     {
       "id": "greece-2022-first-greek-constitution",
@@ -6137,24 +6401,48 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
       "official_feature": "200 Years from the First Greek Constitution",
       "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2022-first-greek-constitution-retouched.png",
       "pixels": [
-        540,
-        540
+        1254,
+        1254
       ],
       "bounds": {
-        "left": 4,
-        "top": 3,
-        "right": 536,
-        "bottom": 538
+        "left": 19,
+        "top": 19,
+        "right": 1228,
+        "bottom": 1238
       },
       "display": {
-        "width": 94.310748,
-        "left": 2.844626,
-        "top": 2.757301
+        "width": 96.120283,
+        "left": 2.208137,
+        "top": 1.824882
       },
       "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/0445-23r.jpg",
-      "sha256": "150075da16033097e66e6c3f988a4fd5b0cd7a54f46337eb18fed452c062c3e7"
+      "sha256": "4812d301ff9deb6b0fdedcb8557ed2c926367dbd552d6696f595170341a317cb",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 4,
+          "top": 3,
+          "right": 536,
+          "bottom": 538
+        },
+        "display": {
+          "width": 94.310748,
+          "left": 2.844626,
+          "top": 2.757301
+        },
+        "sha256": "150075da16033097e66e6c3f988a4fd5b0cd7a54f46337eb18fed452c062c3e7"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2022-first-greek-constitution-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02"
     }
   ],
   "skipped_images": [

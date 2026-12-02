@@ -2300,16 +2300,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2007,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2007-treaty-of-rome-retouched.png",
     "pixels": [
-      600,
-      600
+      1254,
+      1254
     ],
     "display": {
-      "width": 100,
-      "left": 0,
-      "top": 0
+      "width": 99.889706,
+      "left": 0.413603,
+      "top": 0.094975
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2323,16 +2325,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2009,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2009-economic-monetary-union-retouched.png",
     "pixels": [
-      600,
-      600
+      1263,
+      1246
     ],
     "display": {
-      "width": 100,
-      "left": 0,
-      "top": 0
+      "width": 102.61875,
+      "left": -0.903125,
+      "top": -0.13125
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
     "availability": "OutOfStock"
   },
   {
@@ -2346,16 +2350,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2012,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2012-euro-cash-retouched.png",
     "pixels": [
-      600,
-      600
+      1254,
+      1254
     ],
     "display": {
-      "width": 100,
-      "left": 0,
-      "top": 0
+      "width": 101.8875,
+      "left": -0.578125,
+      "top": -1.025
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
     "availability": "OutOfStock"
   },
   {
@@ -2369,16 +2375,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2013,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-crete-union-retouched.png",
     "pixels": [
-      270,
-      270
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.134795,
-      "left": 2.932603,
-      "top": 2.932603
+      "width": 98.215109,
+      "left": 1.244892,
+      "top": 0.853285
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2392,16 +2400,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2013,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-platos-academy-retouched.png",
     "pixels": [
-      270,
-      270
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.134795,
-      "left": 2.932603,
-      "top": 2.932603
+      "width": 100.403278,
+      "left": 0.198693,
+      "top": -0.161606
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2415,16 +2425,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2014,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2014-el-greco-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.310748,
-      "left": 2.669977,
-      "top": 2.757301
+      "width": 99.974936,
+      "left": 0.451019,
+      "top": 0.171982
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2438,16 +2450,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2015,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-spyros-louis-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.664634,
-      "left": 3.28125,
-      "top": 2.58003
+      "width": 98.961677,
+      "left": 0.716454,
+      "top": 0.598079
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2461,16 +2475,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2015,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/image-pending.svg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-european-flag-retouched.png",
     "pixels": [
-      600,
-      600
+      1254,
+      1254
     ],
     "display": {
-      "width": 100,
-      "left": 0,
-      "top": 0
+      "width": 102.871488,
+      "left": -1.18964,
+      "top": -1.148623
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
     "availability": "OutOfStock"
   },
   {
@@ -2484,16 +2500,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2016,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-arkadi-monastery-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 95.200472,
-      "left": 2.399764,
-      "top": 2.399764
+      "width": 99.04533,
+      "left": 0.951236,
+      "top": 0.753777
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2507,16 +2525,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2016,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-dimitri-mitropoulos-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.310748,
-      "left": 2.757301,
-      "top": 2.931951
+      "width": 95.028893,
+      "left": 2.978128,
+      "top": 2.675005
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2530,16 +2550,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2019,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2019-manolis-andronicos-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.4375,
-      "left": 3.28125,
-      "top": 3.28125
+      "width": 94.79824,
+      "left": 3.05446,
+      "top": 2.82767
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2553,16 +2575,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2020,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2020-thrace-union-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.4375,
-      "left": 3.28125,
-      "top": 3.28125
+      "width": 96.755264,
+      "left": 1.930997,
+      "top": 1.738104
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2576,16 +2600,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Greece",
     "year": 2022,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2022-first-greek-constitution-retouched.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.310748,
-      "left": 2.844626,
-      "top": 2.757301
+      "width": 96.120283,
+      "left": 2.208137,
+      "top": 1.824882
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
     "availability": "OutOfStock"
   }
 ];
