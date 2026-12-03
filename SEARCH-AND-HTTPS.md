@@ -2,11 +2,15 @@
 
 The production domain stays `arkianscollectibles.com`; `CNAME` and DNS are unchanged.
 
-## HTTPS verified on 8 October 2026
+## HTTPS verified on 3 December 2026
 
-HTTPS serves the site with a valid certificate covering the apex and `www`. The `www` HTTPS address redirects to the apex. HTTP returned the same HTML with status 200, without a server redirect.
+The public domain and www have valid trusted TLS certificates. Chrome opened the site without certificate warnings at mobile, tablet and desktop sizes and loaded no HTTP subresources. Enforce HTTPS was enabled by the owner and verified: HTTP apex now returns 301 to the HTTPS apex; HTTP www redirects through the apex to HTTPS. The JavaScript redirect remains a fallback.
 
-`https-redirect.js` now redirects ordinary HTTP visitors to HTTPS before the rest of the page loads. This browser redirect cannot protect the initial HTTP request. An authorized repository administrator must enable **Enforce HTTPS** in [GitHub Settings → Pages](https://github.com/arkianscollectibles/arkians-collectibles/settings/pages) so the server redirects every HTTP visitor. Although GitHub advertises push permission for the connected user, the integration rejected both source writes and pull request creation on the live repository with HTTP 403. The complete update is saved on the fork branch `christinetzebelekoy-droid/arkians-collectibles:codex/seo-security-2026-10-08`. Publishing it requires a signed-in repository owner to create and merge the comparison. Administration access was also unavailable.
+## Mobile logo and favicon verified on 3 December 2026
+
+The live header, hero and footer SVGs match the project assets after newline normalisation. The user's helmet logo renders correctly on mobile. The generator now also declares a 96×96 PNG favicon and 180×180 apple-touch-icon, exported directly from the existing favicon.svg. The SVG stays available for browsers. After publishing, Google must recrawl the homepage before its search icon can update; no immediate display is guaranteed.
+
+The public Safe Browsing report returned No available data. Direct Google search verification was blocked by Google's network CAPTCHA, so search-result placement and appearance were not verified in this audit.
 
 All page templates use a `no-referrer` policy, disable embedded objects and external base/form destinations, and request insecure subresources be upgraded. The Supabase browser SDK is now an unchanged local copy of version 2.117.3 instead of a mutable `@2` CDN request. See `THIRD-PARTY-NOTICES.md`. These frontend changes do not establish the security of remote Supabase RLS rules, payment webhooks or Stripe settings.
 
