@@ -70,6 +70,7 @@ const photoCards = '<div class="coin-grid">\n' + photographs.map(photo => {
           <p class="coin-stock-status" data-i18n="product_out_of_stock">Out of stock</p>
           <p class="coin-card-meta"><span data-i18n="country_${photo.country.toLowerCase()}">${escape(photo.country)}</span> · ${photo.year} · <span data-i18n="variant_uncolored">Uncoloured</span></p>
 ${photo.image_edit === 'ai-retouched' ? `          <p class="coin-photo-note"><span data-i18n="photo_retouched">AI retouch</span> · <a href="${escape(photo.image_original)}" data-i18n="photo_original">Original photo</a></p>` : ''}
+          <button class="add-cart-button" type="button" disabled data-i18n="add_cart" data-i18n-aria="product_out_of_stock" aria-label="Out of stock">Add to Cart</button>
         </article>`;
 }).join('\n') + '\n      </div>';
 function addPhotoFilters(current, key, options, render) {

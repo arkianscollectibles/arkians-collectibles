@@ -1,6 +1,17 @@
 window.ARKIANS_TRANSLATIONS = {
 
   en: {
+    sort_apply: "Apply",
+    sort_close: "Close sorting",
+    sort_label: "Sort by",
+    sort_default: "Recommended",
+    sort_price_asc: "Price: low to high",
+    sort_price_desc: "Price: high to low",
+    sort_year_desc: "Year: newest first",
+    sort_year_asc: "Year: oldest first",
+    sort_name_asc: "Name: A–Z",
+    catalog_products: "products",
+
 
     /* HEADER */
 
@@ -46,6 +57,17 @@ window.ARKIANS_TRANSLATIONS = {
 
 
   el: {
+    sort_apply: "Εφαρμογή",
+    sort_close: "Κλείσιμο ταξινόμησης",
+    sort_label: "Ταξινόμηση",
+    sort_default: "Προτεινόμενη σειρά",
+    sort_price_asc: "Τιμή αύξουσα",
+    sort_price_desc: "Τιμή φθίνουσα",
+    sort_year_desc: "Χρονιά: νεότερα πρώτα",
+    sort_year_asc: "Χρονιά: παλαιότερα πρώτα",
+    sort_name_asc: "Όνομα: Α–Ω",
+    catalog_products: "προϊόντα",
+
 
     /* HEADER */
 

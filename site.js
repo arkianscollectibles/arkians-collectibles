@@ -62,6 +62,9 @@
     products.forEach(product => {
       const card = document.createElement('div');
       card.className = 'coin-card template-product';
+      card.dataset.sortName = product.name;
+      card.dataset.sortYear = product.year;
+      card.dataset.sortPrice = '';
       if (product.id) card.id = `product-${product.id}`;
       const image = document.createElement('img');
       image.className = 'coin-card-image';

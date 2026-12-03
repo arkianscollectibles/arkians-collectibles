@@ -307,6 +307,10 @@ function renderAllCoins(list) {
       document.createElement("div");
 
     card.className = "coin-card";
+    card.dataset.productId = coin.id;
+    card.dataset.sortName = coin.name;
+    card.dataset.sortYear = coin.year;
+    card.dataset.sortPrice = coin.price_cents === null ? '' : String(coin.price_cents);
 
     card.innerHTML = `
 
@@ -473,10 +477,13 @@ function applyFilters() {
     window.arkiansRenderTemplates(container, filteredCoins);
   } else {
     renderAllCoins(filteredCoins);
+    if (catalog === 'coins') window.arkiansAppendPhotoCards?.(container);
     if (!filteredCoins.length && !photoCount) {
       container.innerHTML = '<p data-i18n="no_products">No products match these filters.</p>';
     }
   }
+  window.arkiansSortCatalogue?.(container);
+  window.arkiansTranslate?.();
 }
 
 

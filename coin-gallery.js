@@ -1,31 +1,28 @@
-/* Original photograph cards share the Coins page's country/year/colour filters. */
+/* Photo-only entries use the same result grid and sorting as purchasable items.
+ * They have no checkout IDs and must always remain unavailable. */
 (() => {
   const photographs = window.ARKIANS_PHOTO_CATALOG || [];
+  let filtered = photographs;
   window.arkiansFilterPhotoGallery = ({ countries, years, colours, query }) => {
+    filtered = photographs.filter(photo => (!countries.length || countries.includes(photo.country)) &&
+      (!years.length || years.includes(photo.year)) &&
+      (!colours.length || colours.includes(photo.colored ? 'yes' : 'no')) &&
+      (!query || [photo.name, photo.nameEl, ...(photo.searchAliases || []), photo.country, photo.year]
+        .some(value => String(value ?? '').toLowerCase().includes(query))));
     const gallery = document.querySelector('.coin-gallery');
-    if (!gallery) return 0;
-    let count = 0;
-    for (const photo of photographs) {
-      const card = document.getElementById(`photo-${photo.id}`);
-      if (!card) continue;
-      const matches = (!countries.length || countries.includes(photo.country)) &&
-        (!years.length || years.includes(photo.year)) &&
-        (!colours.length || colours.includes(photo.colored ? 'yes' : 'no')) &&
-        (!query || [photo.name, photo.nameEl, ...(photo.searchAliases || []), photo.country, photo.year]
-          .some(value => String(value ?? '').toLowerCase().includes(query)));
-      card.hidden = !matches;
-      if (matches) count++;
+    if (gallery) {
+      gallery.hidden = true;
+      // Remove the static fallback cards before creating the combined results:
+      // search anchors and image IDs must occur only once in the document.
+      if (gallery.children.length) gallery.replaceChildren();
     }
-    gallery.hidden = count === 0;
-    return count;
+    return filtered.length;
   };
   window.arkiansCreatePhotoFrame = photo => {
     const frame = document.createElement('span');
     frame.className = 'coin-gallery-image';
     if (photo.image_edit === 'ai-retouched') frame.classList.add('coin-gallery-image-retouched');
-    for (const [key, value] of Object.entries(photo.display)) {
-      frame.style.setProperty(`--gallery-image-${key}`, `${value}%`);
-    }
+    for (const [key, value] of Object.entries(photo.display)) frame.style.setProperty(`--gallery-image-${key}`, `${value}%`);
     const image = document.createElement('img');
     image.className = 'coin-card-image';
     image.src = photo.image;
@@ -35,5 +32,52 @@
     image.loading = 'lazy';
     frame.append(image);
     return frame;
+  };
+  function translated(tag, className, key, fallback) {
+    const node = document.createElement(tag);
+    node.className = className;
+    node.dataset.i18n = key;
+    node.textContent = fallback;
+    return node;
+  }
+  window.arkiansAppendPhotoCards = container => {
+    for (const photo of filtered) {
+      const card = document.createElement('article');
+      card.className = 'coin-card coin-card-photo';
+      card.id = `photo-${photo.id}`;
+      card.dataset.galleryCoin = photo.id;
+      card.dataset.sortName = photo.name;
+      card.dataset.sortYear = photo.year;
+      card.dataset.sortPrice = '';
+      const link = document.createElement('a');
+      link.className = 'coin-image-wrapper';
+      link.href = photo.image;
+      link.setAttribute('aria-label', photo.name);
+      link.append(window.arkiansCreatePhotoFrame(photo));
+      const name = document.createElement('h3');
+      name.className = 'coin-card-title';
+      name.textContent = photo.name;
+      const meta = document.createElement('p');
+      meta.className = 'coin-card-meta';
+      meta.append(translated('span', '', `country_${photo.country.toLowerCase()}`, photo.country), ` · ${photo.year} · `,
+        translated('span', '', 'variant_uncolored', 'Uncoloured'));
+      const price = translated('div', 'coin-card-price coin-stock-status', 'product_out_of_stock', 'Out of stock');
+      card.append(link, name, meta, price);
+      if (photo.image_edit === 'ai-retouched') {
+        const note = document.createElement('p');
+        note.className = 'coin-photo-note';
+        const original = translated('a', '', 'photo_original', 'Original photo');
+        original.href = photo.image_original;
+        note.append(translated('span', '', 'photo_retouched', 'AI retouch'), ' · ', original);
+        card.append(note);
+      }
+      const button = translated('button', 'add-cart-button', 'add_cart', 'Add to Cart');
+      button.type = 'button';
+      button.disabled = true;
+      button.dataset.i18nAria = 'product_out_of_stock';
+      button.setAttribute('aria-label', 'Out of stock');
+      card.append(button);
+      container.append(card);
+    }
   };
 })();
