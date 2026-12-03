@@ -97,3 +97,39 @@ Deno.test("a mixed cart cannot pay for available and unavailable items together"
   assert.equal((await handler(request())).status,409);
   assert.equal(captured.stripeCalls,0);
 });
+
+
+Deno.test("all 33 Greek uncoloured issues use the owner's explicit December prices", async () => {
+  // Independent transcription of the priced Greek rows, not derived from the catalogue.
+  const expected: Record<number, number> = {
+    44:300,65:300,73:450,74:350,
+    76:250,77:250,78:300,79:300,80:300,81:300,82:380,83:450,
+    84:550,85:550,86:550,87:550,88:650,89:500,90:700,91:700,
+    92:1100,93:700,94:1000,95:700,96:800,97:600,98:550,99:700,
+    100:650,101:600,102:600,103:500,104:350,
+  };
+  const products: Record<string, any> = catalogue.products;
+  const greek = Object.entries(products).filter(([,p])=>p.country === "Greece" && p.colored === false);
+  assert.equal(greek.length,33);
+  assert.deepEqual(greek.map(([id])=>Number(id)).sort((a,b)=>a-b),Object.keys(expected).map(Number).sort((a,b)=>a-b));
+  for (const [id,p] of greek) {
+    assert.equal(p.price_cents,expected[Number(id)],`Wrong owner price for Greek issue ${id}`);
+    assert.equal(p.availability,"InStock");
+    assert.ok(p.nameEl && /[Α-Ωα-ω]/.test(p.nameEl));
+  }
+  const cart = greek.map(([id])=>({coin_id:Number(id),quantity:1}));
+  const {handler,captured}=fixture(cart);
+  assert.equal((await handler(request({price_cents:1}))).status,200);
+  const params=captured.stripeParams!;
+  assert.equal(params.line_items.length,33);
+  for (const [index,item] of cart.entries()) {
+    assert.equal(params.line_items[index].price_data.unit_amount,expected[item.coin_id]);
+    assert.equal(params.line_items[index].quantity,1);
+    assert.ok(params.line_items[index].price_data.product_data.name.endsWith("(Uncoloured)"));
+  }
+  assert.equal(params.line_items.reduce((sum:number,item:any)=>sum+item.price_data.unit_amount*item.quantity,0),17530);
+  assert.equal(params.shipping_options[0].shipping_rate_data.fixed_amount.amount,300);
+  assert.equal(products[75].price_cents,1200,"Ireland set must retain its separately supplied price");
+  assert.equal(products[75].availability,"InStock");
+  for(const id of [12,17,23,27,35]) { assert.equal(products[id].price_cents,null); assert.equal(products[id].availability,"OutOfStock"); }
+});

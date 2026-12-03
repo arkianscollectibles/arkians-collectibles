@@ -308,6 +308,8 @@ function renderAllCoins(list) {
 
     card.className = "coin-card";
     card.dataset.productId = coin.id;
+    // Keep links to the former photograph cards valid after checkout activation.
+    if (coin.source_gallery_id) card.id = `photo-${coin.source_gallery_id}`;
     card.dataset.sortName = window.arkiansProductName(coin);
     card.dataset.sortYear = coin.year;
     card.dataset.sortPrice = coin.price_cents === null ? '' : String(coin.price_cents);
@@ -361,6 +363,10 @@ function renderAllCoins(list) {
         ${coinPriceMarkup(coin)}
       </div>
 
+
+      ${coin.source_gallery_id && coin.image_original && coin.image_edit === 'ai-retouched' ? `
+        <p class="coin-photo-note"><span data-i18n="photo_retouched">AI retouch</span> · <a href="${escapeCoinText(coin.image_original)}" data-i18n="photo_original">Original photo</a></p>
+      ` : ''}
 
       <button
         class="add-cart-button"

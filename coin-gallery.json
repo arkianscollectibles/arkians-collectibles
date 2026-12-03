@@ -41,7 +41,36 @@
     "34": "exodus-of-missolonghi",
     "35": "council-presidency",
     "36": "thermopylae",
-    "37": "erasmus"
+    "37": "erasmus",
+    "76": "academy-of-athens",
+    "77": "exodus-of-missolonghi",
+    "78": "mikis-theodorakis",
+    "79": "laskarina-bouboulina",
+    "80": "penelope-delta",
+    "81": "restoration-democracy",
+    "82": "greek-revolution",
+    "83": "andreas-kalvos",
+    "84": "kostis-palamas",
+    "85": "dodecanese",
+    "86": "nikos-kazantzakis",
+    "87": "philippi",
+    "88": "ionian-islands",
+    "89": "special-olympics",
+    "90": "marathon",
+    "91": "athens-olympics",
+    "92": "treaty-of-rome",
+    "93": "economic-monetary-union",
+    "94": "euro-cash",
+    "95": "crete-union",
+    "96": "platos-academy",
+    "97": "el-greco",
+    "98": "spyros-louis",
+    "99": "european-flag",
+    "100": "arkadi-monastery",
+    "101": "dimitri-mitropoulos",
+    "102": "manolis-andronicos",
+    "103": "thrace-union",
+    "104": "first-greek-constitution"
   },
   "images": [
     {
@@ -455,114 +484,6 @@
       "nameEl": "2 Ευρώ Άγιος Φραγκίσκος της Ασίζης"
     },
     {
-      "name": "2 Euro Academy of Athens",
-      "country": "Greece",
-      "year": 2026,
-      "file": "greece-2026-academy-of-athens-clean-465f26b8.png",
-      "source_file": "εικόνα_Viber_2026-10-13_09-11-03-904.jpg",
-      "sha256": "465f26b833f14e902e473f8f728f00f8288a450ecd69224250ca219a69a93adc",
-      "pixels": [
-        1155,
-        1362
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 70,
-        "right": 1155,
-        "bottom": 1241
-      },
-      "display": {
-        "width": 92.160813,
-        "left": 4.169593,
-        "top": -2.648004
-      },
-      "id": "greece-2026-academy-of-athens",
-      "feature": "academy-of-athens",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2026-academy-of-athens-clean-465f26b8.png",
-      "colored": false,
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
-      "official_name_verified": false,
-      "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
-      "image_original": "PRODUCT PHOTOS/COINS/2026/2-euro-academy-of-athens-2026.jpg",
-      "original_metadata": {
-        "file": "2-euro-academy-of-athens-2026.jpg",
-        "image": "PRODUCT PHOTOS/COINS/2026/2-euro-academy-of-athens-2026.jpg",
-        "pixels": [
-          1358,
-          1599
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 89,
-          "right": 1358,
-          "bottom": 1447
-        },
-        "display": {
-          "width": 93.4375,
-          "left": 3.53125,
-          "top": -3.186165
-        },
-        "sha256": "9adff46f8aee1d8dedf035094daff088025fa8fa2bcaeb1e92646a8b7c19d8a3"
-      },
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ Ακαδημία Αθηνών"
-    },
-    {
-      "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
-      "country": "Greece",
-      "year": 2026,
-      "file": "greece-2026-exodus-of-missolonghi-clean-11f00cf9.png",
-      "source_file": "εικόνα_Viber_2026-10-13_09-11-04-016.jpg",
-      "sha256": "11f00cf9c1910bf1616a3afc548c50300af89927afc0bb182aec2633df09435a",
-      "pixels": [
-        1211,
-        1299
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 45,
-        "right": 1204,
-        "bottom": 1260
-      },
-      "display": {
-        "width": 93.129887,
-        "left": 3.954218,
-        "top": -0.523148
-      },
-      "id": "greece-2026-exodus-of-missolonghi",
-      "feature": "exodus-of-missolonghi",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2026-exodus-of-missolonghi-clean-11f00cf9.png",
-      "colored": false,
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
-      "official_name_verified": false,
-      "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
-      "image_original": "PRODUCT PHOTOS/COINS/2026/2-euro-exodus-of-missolonghi-2026.jpg",
-      "original_metadata": {
-        "file": "2-euro-exodus-of-missolonghi-2026.jpg",
-        "image": "PRODUCT PHOTOS/COINS/2026/2-euro-exodus-of-missolonghi-2026.jpg",
-        "pixels": [
-          1490,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 60,
-          "right": 1490,
-          "bottom": 1551
-        },
-        "display": {
-          "width": 93.374832,
-          "left": 3.562584,
-          "top": -0.82256
-        },
-        "sha256": "4e47b00f4b68230e6934dcf3653eaa22a430e7b63fe662d6aaddb7d2bff2d733"
-      },
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 200 χρόνια από την Έξοδο του Μεσολογγίου"
-    },
-    {
       "name": "2 Euro Konrad Adenauer",
       "country": "Germany",
       "year": 2026,
@@ -942,120 +863,6 @@
       "image_edit": "ai-retouched",
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ 1100 χρόνια του Βασιλείου της Κροατίας και της στέψης του βασιλιά Τόμισλαβ"
-    },
-    {
-      "index": 2,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-31-493.jpg",
-      "country": "Greece",
-      "year": 2025,
-      "feature": "mikis-theodorakis",
-      "name": "2 Euro 100 years from the birth of Mikis Theodorakis",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
-      "official_name_verified": true,
-      "id": "greece-2025-mikis-theodorakis",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2025-mikis-theodorakis-clean-c7176641.png",
-      "colored": false,
-      "sha256": "c7176641371949f818265d24611f3397f6b1e4cac83bb3dbd92e3bebd17b36ac",
-      "pixels": [
-        1190,
-        1322
-      ],
-      "bounds": {
-        "left": 2,
-        "top": 68,
-        "right": 1175,
-        "bottom": 1252
-      },
-      "display": {
-        "width": 93.911001,
-        "left": 3.807459,
-        "top": -2.428843
-      },
-      "official_feature": "100 years from the birth of Mikis Theodorakis",
-      "searchAliases": [
-        "2 Euro 100th anniversary of the birth of Mikis Theodorakis"
-      ],
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-mikis-theodorakis.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-mikis-theodorakis.jpg",
-        "pixels": [
-          1441,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 84,
-          "right": 1441,
-          "bottom": 1526
-        },
-        "display": {
-          "width": 93.372703,
-          "left": 3.563649,
-          "top": -2.505461
-        },
-        "sha256": "bac7472ed7e13482dc34cabf21bedf8ceb15f990096a349dfc64746ba5ea8a57"
-      },
-      "file": "greece-2025-mikis-theodorakis-clean-c7176641.png",
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκη Θεοδωράκη"
-    },
-    {
-      "index": 3,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-31-546.jpg",
-      "country": "Greece",
-      "year": 2025,
-      "feature": "laskarina-bouboulina",
-      "name": "2 Euro 200 Years from the Death of Laskarina Bouboulina",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
-      "official_name_verified": true,
-      "id": "greece-2025-laskarina-bouboulina",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2025-laskarina-bouboulina-clean-8f868c95.png",
-      "colored": false,
-      "sha256": "8f868c95bba43db09c2c4d3feec203c1ee8e4402471a9e6b87faa3c44c33d85b",
-      "pixels": [
-        1178,
-        1335
-      ],
-      "bounds": {
-        "left": 1,
-        "top": 82,
-        "right": 1166,
-        "bottom": 1269
-      },
-      "display": {
-        "width": 92.729044,
-        "left": 4.318424,
-        "top": -3.517323
-      },
-      "official_feature": "200 Years from the Death of Laskarina Bouboulina",
-      "searchAliases": [
-        "2 Euro 200th anniversary of the death of Laskarina Bouboulina"
-      ],
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-laskarina-bouboulina.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-laskarina-bouboulina.jpg",
-        "pixels": [
-          1412,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 106,
-          "right": 1412,
-          "bottom": 1518
-        },
-        "display": {
-          "width": 93.4375,
-          "left": 3.53125,
-          "top": -4.07693
-        },
-        "sha256": "36f13001a1935c367a576ef8e7469230f99b0406ff16c29db9bb2e3554e2f00b"
-      },
-      "file": "greece-2025-laskarina-bouboulina-clean-8f868c95.png",
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 200 χρόνια από τον θάνατο της Λασκαρίνας Μπουμπουλίνας"
     },
     {
       "index": 4,
@@ -1543,120 +1350,6 @@
       "image_edit": "ai-retouched",
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ Πύργος του Άιφελ"
-    },
-    {
-      "index": 13,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-32-752.jpg",
-      "country": "Greece",
-      "year": 2024,
-      "feature": "penelope-delta",
-      "name": "2 Euro 150 years from the birth of Penelope Delta",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
-      "official_name_verified": true,
-      "id": "greece-2024-penelope-delta",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2024-penelope-delta-clean-4d0de828.png",
-      "colored": false,
-      "sha256": "4d0de82836e2af6210063077c25e400ec48a9b0e6363ece7f9f9a7ad18a0d782",
-      "pixels": [
-        1180,
-        1333
-      ],
-      "bounds": {
-        "left": 2,
-        "top": 63,
-        "right": 1176,
-        "bottom": 1251
-      },
-      "display": {
-        "width": 92.808291,
-        "left": 3.924505,
-        "top": -2.017519
-      },
-      "official_feature": "150 years from the birth of Penelope Delta",
-      "searchAliases": [
-        "2 Euro 150th anniversary of the birth of Penelope Delta"
-      ],
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-penelope-delta.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-penelope-delta.jpg",
-        "pixels": [
-          1416,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 80,
-          "right": 1416,
-          "bottom": 1497
-        },
-        "display": {
-          "width": 93.37156,
-          "left": 3.56422,
-          "top": -2.337729
-        },
-        "sha256": "2cf94fb90fd76b14186f2c5a4dcf76e8c6d1f54993605811e40e2ebaa1ace000"
-      },
-      "file": "greece-2024-penelope-delta-clean-4d0de828.png",
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση της Πηνελόπης Δέλτα"
-    },
-    {
-      "index": 14,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-32-937.jpg",
-      "country": "Greece",
-      "year": 2024,
-      "feature": "restoration-democracy",
-      "name": "2 Euro 50 years from the restoration of democracy in Greece",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
-      "official_name_verified": true,
-      "id": "greece-2024-restoration-democracy",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2024-restoration-democracy-clean-894b9533.png",
-      "colored": false,
-      "sha256": "894b9533169c516dcda8e83eeef3ad82be5b90a8cd5185f352256b55ed0b657e",
-      "pixels": [
-        1195,
-        1316
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 48,
-        "right": 1186,
-        "bottom": 1248
-      },
-      "display": {
-        "width": 93.048177,
-        "left": 4.076302,
-        "top": -0.8
-      },
-      "official_feature": "50 years from the restoration of democracy in Greece",
-      "searchAliases": [
-        "2 Euro 50th anniversary of the restoration of democracy"
-      ],
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-restoration-democracy.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-restoration-democracy.jpg",
-        "pixels": [
-          1453,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 59,
-          "right": 1453,
-          "bottom": 1513
-        },
-        "display": {
-          "width": 93.373238,
-          "left": 3.563381,
-          "top": -0.85398
-        },
-        "sha256": "fbe118c370ef5512f5a11df059a72625488c7568efd8baf2ef0fcf73ac84a54f"
-      },
-      "file": "greece-2024-restoration-democracy-clean-894b9533.png",
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 50 χρόνια από την αποκατάσταση της Δημοκρατίας στην Ελλάδα"
     },
     {
       "index": 15,
@@ -2616,63 +2309,6 @@
       "nameEl": "2 Ευρώ 100 χρόνια από τη σύσταση της Οικονομικής Ένωσης Βελγίου–Λουξεμβούργου"
     },
     {
-      "index": 34,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-36-472.jpg",
-      "country": "Greece",
-      "year": 2021,
-      "feature": "greek-revolution",
-      "name": "2 Euro 200 years since the Greek Revolution",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021.en.html",
-      "official_name_verified": true,
-      "id": "greece-2021-greek-revolution",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2021-greek-revolution-clean-47a8b1b9.png",
-      "colored": false,
-      "sha256": "47a8b1b98fecc9d2616c22540c94b868f2686cac8129873c7dca2d888ef02edd",
-      "pixels": [
-        1173,
-        1341
-      ],
-      "bounds": {
-        "left": 51,
-        "top": 76,
-        "right": 1116,
-        "bottom": 1137
-      },
-      "display": {
-        "width": 102.912852,
-        "left": -0.943222,
-        "top": -3.554871
-      },
-      "official_feature": "200 years since the Greek Revolution",
-      "searchAliases": [
-        "2 Euro 200th anniversary of the Greek Revolution"
-      ],
-      "file": "greece-2021-greek-revolution-clean-47a8b1b9.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2021/2-euro-greece-2021-greek-revolution.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2021/2-euro-greece-2021-greek-revolution.jpg",
-        "pixels": [
-          1399,
-          1600
-        ],
-        "bounds": {
-          "left": 72,
-          "top": 92,
-          "right": 1327,
-          "bottom": 1340
-        },
-        "display": {
-          "width": 104.158616,
-          "left": -1.829308,
-          "top": -3.651519
-        },
-        "sha256": "4320121359f500fa2c38ac4a380915c39089ce63d524876ca96437e0343f18ad"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 200 χρόνια από την Ελληνική Επανάσταση"
-    },
-    {
       "index": 35,
       "source_file": "εικόνα_Viber_2026-10-13_11-54-36-636.jpg",
       "country": "Latvia",
@@ -3291,63 +2927,6 @@
       "nameEl": "2 Ευρώ 150 χρόνια του Φεστιβάλ Τραγουδιού της Εσθονίας"
     },
     {
-      "index": 46,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-38-494.jpg",
-      "country": "Greece",
-      "year": 2019,
-      "feature": "andreas-kalvos",
-      "name": "2 Euro Andreas Kalvos — 150 years in memoriam",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
-      "official_name_verified": true,
-      "id": "greece-2019-andreas-kalvos",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2019-andreas-kalvos-clean-c72b0995.png",
-      "colored": false,
-      "sha256": "c72b0995da4e6f90d3742ff46ae69dcb9346d0bc132ff6463cb1368f4f2495c4",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 44,
-        "top": 41,
-        "right": 1205,
-        "bottom": 1209
-      },
-      "display": {
-        "width": 100.317316,
-        "left": 0.291337,
-        "top": -0.342412
-      },
-      "official_feature": "Andreas Kalvos — 150 years in memoriam",
-      "searchAliases": [
-        "2 Euro 150th anniversary of the death of Andreas Kalvos"
-      ],
-      "file": "greece-2019-andreas-kalvos-clean-c72b0995.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2019/2-euro-greece-2019-andreas-kalvos.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2019/2-euro-greece-2019-andreas-kalvos.jpg",
-        "pixels": [
-          1600,
-          1585
-        ],
-        "bounds": {
-          "left": 64,
-          "top": 56,
-          "right": 1540,
-          "bottom": 1535
-        },
-        "display": {
-          "width": 101.081812,
-          "left": -0.417258,
-          "top": -0.600363
-        },
-        "sha256": "a6bc749ab509dd2508c9f711eec1539d169653742e16f5078ac09f462acd6fb2"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 150 χρόνια από τον θάνατο του Ανδρέα Κάλβου"
-    },
-    {
       "index": 47,
       "source_file": "εικόνα_Viber_2026-10-13_11-54-38-565.jpg",
       "country": "Slovakia",
@@ -3517,120 +3096,6 @@
       },
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ 100 χρόνια από την ανεξαρτησία της Εσθονίας"
-    },
-    {
-      "index": 51,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-07-797.jpg",
-      "country": "Greece",
-      "year": 2018,
-      "feature": "kostis-palamas",
-      "name": "2 Euro Kostis Palamas – 75 years in memoriam",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
-      "official_name_verified": true,
-      "id": "greece-2018-kostis-palamas",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2018-kostis-palamas-clean-94dd648c.png",
-      "colored": false,
-      "sha256": "94dd648c831cb08d04e83b21fc7c6081f583d94b959644a328975126a1c4b600",
-      "pixels": [
-        1207,
-        1303
-      ],
-      "bounds": {
-        "left": 3,
-        "top": 53,
-        "right": 1195,
-        "bottom": 1268
-      },
-      "display": {
-        "width": 92.822274,
-        "left": 4.184928,
-        "top": -1.138374
-      },
-      "official_feature": "Kostis Palamas – 75 years in memoriam",
-      "searchAliases": [
-        "2 Euro 75th anniversary of the death of Kostis Palamas"
-      ],
-      "file": "greece-2018-kostis-palamas-clean-94dd648c.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-kostis-palamas.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-kostis-palamas.jpg",
-        "pixels": [
-          1485,
-          1601
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 70,
-          "right": 1485,
-          "bottom": 1556
-        },
-        "display": {
-          "width": 93.374621,
-          "left": 3.562689,
-          "top": -1.463997
-        },
-        "sha256": "f981ea97c0d4af69b79656a98507c031dac61db86dd77d88b74de36271f16841"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Κωστή Παλαμά"
-    },
-    {
-      "index": 52,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-07-924.jpg",
-      "country": "Greece",
-      "year": 2018,
-      "feature": "dodecanese",
-      "name": "2 Euro 70 years since the union of the Dodecanese",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
-      "official_name_verified": true,
-      "id": "greece-2018-dodecanese",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2018-dodecanese-clean-ffb3381b.png",
-      "colored": false,
-      "sha256": "ffb3381baeac3ae68202b5492c48e03ecf022a24e563a9518468fa7999e0efd2",
-      "pixels": [
-        1187,
-        1326
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 70,
-        "right": 1185,
-        "bottom": 1263
-      },
-      "display": {
-        "width": 92.967571,
-        "left": 3.844536,
-        "top": -2.545002
-      },
-      "official_feature": "70 years since the union of the Dodecanese",
-      "searchAliases": [
-        "2 Euro 70th anniversary of the union of the Dodecanese with Greece"
-      ],
-      "file": "greece-2018-dodecanese-clean-ffb3381b.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-dodecanese.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-dodecanese.jpg",
-        "pixels": [
-          1432,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 87,
-          "right": 1432,
-          "bottom": 1520
-        },
-        "display": {
-          "width": 93.372296,
-          "left": 3.563852,
-          "top": -2.735258
-        },
-        "sha256": "fe50b0f466f5152c0e174c193b1a4002c082134adac0bfee3fda5038b85b9a6c"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 70 χρόνια από την ενσωμάτωση των Δωδεκανήσων"
     },
     {
       "index": 53,
@@ -3970,117 +3435,6 @@
       },
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ Πάφος 2017 — Πολιτιστική Πρωτεύουσα της Ευρώπης"
-    },
-    {
-      "index": 60,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-705.jpg",
-      "country": "Greece",
-      "year": 2017,
-      "feature": "nikos-kazantzakis",
-      "name": "2 Euro 60 years in memoriam of Nikos Kazantzakis",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
-      "official_name_verified": true,
-      "id": "greece-2017-nikos-kazantzakis",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2017-nikos-kazantzakis-clean-484ae092.png",
-      "colored": false,
-      "sha256": "484ae092af960f1f1186298ff64c8e81b66c1e480aeb1653bc9c7b8a167c5eb3",
-      "pixels": [
-        1170,
-        1344
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 83,
-        "right": 1166,
-        "bottom": 1269
-      },
-      "display": {
-        "width": 92.17696,
-        "left": 4.319087,
-        "top": -3.601549
-      },
-      "official_feature": "60 years in memoriam of Nikos Kazantzakis",
-      "searchAliases": [
-        "2 Euro 60th anniversary of the death of Nikos Kazantzakis"
-      ],
-      "file": "greece-2017-nikos-kazantzakis-clean-484ae092.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-nikos-kazantzakis.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-nikos-kazantzakis.jpg",
-        "pixels": [
-          1394,
-          1601
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 107,
-          "right": 1394,
-          "bottom": 1502
-        },
-        "display": {
-          "width": 93.37052,
-          "left": 3.56474,
-          "top": -4.229391
-        },
-        "sha256": "389c33b9a38a2db6de4dc913b4165b6541b6f35a905b6cb61ecfe3cfde3c50df"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 60 χρόνια από τον θάνατο του Νίκου Καζαντζάκη"
-    },
-    {
-      "index": 61,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-750.jpg",
-      "country": "Greece",
-      "year": 2017,
-      "feature": "philippi",
-      "name": "2 Euro Archaeological site of Philippi",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
-      "official_name_verified": true,
-      "id": "greece-2017-philippi",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2017-philippi-clean-4695299b.png",
-      "colored": false,
-      "sha256": "4695299b92d0514100fd4c595bdbe6a040c018c604c99d1621b5dfcaf6585eb9",
-      "pixels": [
-        1184,
-        1328
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 49,
-        "right": 1182,
-        "bottom": 1246
-      },
-      "display": {
-        "width": 92.422723,
-        "left": 4.116698,
-        "top": -0.887427
-      },
-      "official_feature": "Archaeological site of Philippi",
-      "file": "greece-2017-philippi-clean-4695299b.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-philippi.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-philippi.jpg",
-        "pixels": [
-          1425,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 61,
-          "right": 1425,
-          "bottom": 1487
-        },
-        "display": {
-          "width": 93.371976,
-          "left": 3.564012,
-          "top": -1.059476
-        },
-        "sha256": "ee624c73ae3235f3f3f245ce3446243c23b1256d804bec91263abca50dcc9077"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ Αρχαιολογικός χώρος Φιλίππων"
     },
     {
       "index": 62,
@@ -4813,63 +4167,6 @@
       "nameEl": "2 Ευρώ Καταπολέμηση του έιτζ — Παγκόσμια Ημέρα κατά του έιτζ"
     },
     {
-      "index": 77,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-12-750.jpg",
-      "country": "Greece",
-      "year": 2014,
-      "feature": "ionian-islands",
-      "name": "2 Euro 150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
-      "official_name_verified": true,
-      "id": "greece-2014-ionian-islands",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2014-ionian-islands-clean-cc84b11d.png",
-      "colored": false,
-      "sha256": "cc84b11d43a6fc4ca0b5231ece103e24c5f2f229bdee25714ab8c1c2b8fb87fd",
-      "pixels": [
-        1218,
-        1292
-      ],
-      "bounds": {
-        "left": 6,
-        "top": 56,
-        "right": 1213,
-        "bottom": 1281
-      },
-      "display": {
-        "width": 92.903571,
-        "left": 3.760077,
-        "top": -1.333929
-      },
-      "official_feature": "150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
-      "searchAliases": [
-        "2 Euro 150th anniversary of the union of the Ionian Islands with Greece"
-      ],
-      "file": "greece-2014-ionian-islands-clean-cc84b11d.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2014/2-euro-greece-2014-ionian-islands.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2014/2-euro-greece-2014-ionian-islands.jpg",
-        "pixels": [
-          1509,
-          1600
-        ],
-        "bounds": {
-          "left": 9,
-          "top": 75,
-          "right": 1509,
-          "bottom": 1585
-        },
-        "display": {
-          "width": 93.375621,
-          "left": 3.283733,
-          "top": -1.703435
-        },
-        "sha256": "4560c53e8924a3bf29194fb072723f0e31f73797f675274d3ed63d4cb6d15656"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 150 χρόνια από την ένωση των Επτανήσων με την Ελλάδα (1864–2014)"
-    },
-    {
       "index": 78,
       "source_file": "εικόνα_Viber_2026-10-13_11-55-12-780.jpg",
       "country": "Netherlands",
@@ -5494,121 +4791,6 @@
       "nameEl": "2 Ευρώ Καθεδρικός Ναός του Μπούργος — Σειρά Παγκόσμιας Κληρονομιάς της ΟΥΝΕΣΚΟ"
     },
     {
-      "index": 90,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-13-982.jpg",
-      "country": "Greece",
-      "year": 2011,
-      "feature": "special-olympics",
-      "name": "2 Euro The Special Olympics World Summer Games — Athens 2011",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
-      "official_name_verified": true,
-      "id": "greece-2011-special-olympics",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2011-special-olympics-clean-a4e76c67.png",
-      "colored": false,
-      "sha256": "a4e76c674cb5679ef22d74f11639b72f97d6a8b898b4a4e39d26c44646368058",
-      "pixels": [
-        1178,
-        1335
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 109,
-        "right": 1178,
-        "bottom": 1297
-      },
-      "display": {
-        "width": 92.650989,
-        "left": 3.924505,
-        "top": -5.635469
-      },
-      "official_feature": "The Special Olympics World Summer Games — Athens 2011",
-      "searchAliases": [
-        "2 Euro Special Olympics World Summer Games – Athens 2011"
-      ],
-      "file": "greece-2011-special-olympics-clean-a4e76c67.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2011/2-euro-greece-2011-special-olympics.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2011/2-euro-greece-2011-special-olympics.jpg",
-        "pixels": [
-          1412,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 135,
-          "right": 1412,
-          "bottom": 1548
-        },
-        "display": {
-          "width": 93.371373,
-          "left": 3.564314,
-          "top": -5.98965
-        },
-        "sha256": "5f4d2d5d54074a173944421623f20f57b5096491bd1ef325eabcaaf61a8a8ddb"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ Παγκόσμιοι Θερινοί Αγώνες Σπέσιαλ Ολύμπικς — Αθήνα 2011"
-    },
-    {
-      "index": 92,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-14-352.jpg",
-      "country": "Greece",
-      "year": 2010,
-      "feature": "marathon",
-      "name": "2 Euro 2500th Anniversary of the Battle of Marathon",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
-      "official_name_verified": true,
-      "id": "greece-2010-marathon",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2010-marathon-clean-ff2e950c.png",
-      "colored": false,
-      "sha256": "ff2e950c89b2d8b1f917d73f93de198947b2c54f5f702a49f4d9372208f545c9",
-      "pixels": [
-        1190,
-        1322
-      ],
-      "bounds": {
-        "left": 2,
-        "top": 87,
-        "right": 1186,
-        "bottom": 1285
-      },
-      "display": {
-        "width": 92.813543,
-        "left": 3.921223,
-        "top": -3.848028
-      },
-      "official_feature": "2.500th anniversary of the Battle of Marathon",
-      "searchAliases": [
-        "2 Euro 2500th anniversary of the Battle of Marathon",
-        "2 Euro 2.500th anniversary of the Battle of Marathon"
-      ],
-      "file": "greece-2010-marathon-clean-ff2e950c.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2010/2-euro-greece-2010-marathon.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2010/2-euro-greece-2010-marathon.jpg",
-        "pixels": [
-          1441,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 109,
-          "right": 1441,
-          "bottom": 1551
-        },
-        "display": {
-          "width": 93.372703,
-          "left": 3.563649,
-          "top": -4.12539
-        },
-        "sha256": "6b6af1c76eee606524a80d61c28e9d585c41e03b1d51d6c347442c4292ad4d9d"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη του Μαραθώνα"
-    },
-    {
       "index": 93,
       "source_file": "εικόνα_Viber_2026-10-13_11-55-14-519.jpg",
       "country": "Belgium",
@@ -5720,63 +4902,6 @@
       "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη του Αυστριακού Κράτους"
     },
     {
-      "index": 95,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-14-837.jpg",
-      "country": "Greece",
-      "year": 2004,
-      "feature": "athens-olympics",
-      "name": "2 Euro Olympic Games in Athens 2004",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2004.en.html",
-      "official_name_verified": true,
-      "id": "greece-2004-athens-olympics",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2004-athens-olympics-clean-fe9cec1f.png",
-      "colored": false,
-      "sha256": "fe9cec1f55f557f033125f16319dd8689f2f3ac0b76fc123085c3f5829f97c86",
-      "pixels": [
-        1211,
-        1299
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 38,
-        "right": 1208,
-        "bottom": 1254
-      },
-      "display": {
-        "width": 93.0533,
-        "left": 3.83861,
-        "top": 0.017578
-      },
-      "official_feature": "Olympic Games in Athens 2004",
-      "searchAliases": [
-        "2 Euro Olympic Games – Athens 2004"
-      ],
-      "file": "greece-2004-athens-olympics-clean-fe9cec1f.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2004/2-euro-greece-2004-athens-olympics.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2004/2-euro-greece-2004-athens-olympics.jpg",
-        "pixels": [
-          1490,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 65,
-          "right": 1490,
-          "bottom": 1540
-        },
-        "display": {
-          "width": 93.4375,
-          "left": 3.53125,
-          "top": -0.66831
-        },
-        "sha256": "23014c957d784e90d64ea2eaa469cd2c62cd4bf8611a2cef64ea73a0fb465d72"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ Ολυμπιακοί Αγώνες Αθήνα 2004"
-    },
-    {
       "index": 96,
       "source_file": "υ.jpg",
       "country": "Spain",
@@ -5832,725 +4957,6 @@
       },
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ Ισπανική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
-    },
-    {
-      "id": "greece-2007-treaty-of-rome",
-      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
-      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
-      "searchAliases": [
-        "50 χρόνια από τη Συνθήκη της Ρώμης",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2007,
-      "feature": "treaty-of-rome",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
-      "official_feature": "50th Anniversary of the Treaty of Rome",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2007-treaty-of-rome-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "display": {
-        "width": 99.889706,
-        "left": 0.413603,
-        "top": 0.094975
-      },
-      "image_source_url": "https://www.bankofgreece.gr/RelatedDocuments/Euro_commemorative_coins_final.pdf#page=3",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
-        "pixels": [
-          306,
-          304
-        ]
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
-      "image_edit": "ai-retouched",
-      "bounds": {
-        "left": 48,
-        "top": 40,
-        "right": 1197,
-        "bottom": 1213
-      },
-      "file": "greece-2007-treaty-of-rome-retouched.png",
-      "sha256": "80b2ae1e6eba4965e3752a959157bc9379bf63ed0d0732b430ab1b75e41713b0",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2009-economic-monetary-union",
-      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
-      "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
-      "searchAliases": [
-        "10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2009,
-      "feature": "economic-monetary-union",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
-      "official_feature": "10th Anniversary of Economic and Monetary Union",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2009-economic-monetary-union-retouched.png",
-      "pixels": [
-        1263,
-        1246
-      ],
-      "display": {
-        "width": 102.61875,
-        "left": -0.903125,
-        "top": -0.13125
-      },
-      "image_source_url": "https://www.bankofgreece.gr/RelatedDocuments/Euro_commemorative_coins_final.pdf#page=2",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
-        "pixels": [
-          1800,
-          1272
-        ]
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
-      "image_edit": "ai-retouched",
-      "bounds": {
-        "left": 64,
-        "top": 42,
-        "right": 1189,
-        "bottom": 1192
-      },
-      "file": "greece-2009-economic-monetary-union-retouched.png",
-      "sha256": "e32139e43f4f649ecbdf9253ed2b48a23a06ffa177700f2cd5c68120b3abce03",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2012-euro-cash",
-      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
-      "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
-      "searchAliases": [
-        "10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2012,
-      "feature": "euro-cash",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
-      "official_feature": "10 Years of Euro Banknotes and Coins",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2012-euro-cash-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "display": {
-        "width": 101.8875,
-        "left": -0.578125,
-        "top": -1.025
-      },
-      "image_source_url": "https://mint.bankofgreece.gr/media/ksmprc4g/937a.png",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
-        "pixels": [
-          510,
-          510
-        ]
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
-      "image_edit": "ai-retouched",
-      "bounds": {
-        "left": 55,
-        "top": 53,
-        "right": 1190,
-        "bottom": 1203
-      },
-      "file": "greece-2012-euro-cash-retouched.png",
-      "sha256": "4c5ac16fb4e2c47816ea7204671c73c49e6d722f1c851a593def7c5797b4fa10",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2013-crete-union",
-      "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
-      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
-      "searchAliases": [
-        "100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2013,
-      "feature": "crete-union",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
-      "official_feature": "100th Anniversary of the Union of Crete with Greece",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-crete-union-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 34,
-        "top": 31,
-        "right": 1211,
-        "bottom": 1224
-      },
-      "display": {
-        "width": 98.215109,
-        "left": 1.244892,
-        "top": 0.853285
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Greece.jpg",
-      "sha256": "b2fb998dd7248f18f0d66fee673cb29d83f7dcfb2c019626b5f5a6e16542d883",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
-        "pixels": [
-          270,
-          270
-        ],
-        "bounds": {
-          "left": 3,
-          "top": 1,
-          "right": 267,
-          "bottom": 269
-        },
-        "display": {
-          "width": 94.134795,
-          "left": 2.932603,
-          "top": 2.932603
-        },
-        "sha256": "d5ed5588e7478f9974072a7247cf819de270fab6882ff9753bee63f7f91075d8"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2013-crete-union-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2013-platos-academy",
-      "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
-      "nameEl": "2 Ευρώ 2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
-      "searchAliases": [
-        "2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2013,
-      "feature": "platos-academy",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
-      "official_feature": "2400th Anniversary of the Founding of Plato’s Academy",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-platos-academy-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 49,
-        "top": 43,
-        "right": 1195,
-        "bottom": 1210
-      },
-      "display": {
-        "width": 100.403278,
-        "left": 0.198693,
-        "top": -0.161606
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Greece_Plato.jpg",
-      "sha256": "78f17f5f0a1df9e59bb871b20e81809e246e061a5a6a0c74b1f6e82448fd2239",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
-        "pixels": [
-          270,
-          270
-        ],
-        "bounds": {
-          "left": 3,
-          "top": 1,
-          "right": 267,
-          "bottom": 269
-        },
-        "display": {
-          "width": 94.134795,
-          "left": 2.932603,
-          "top": 2.932603
-        },
-        "sha256": "34f95dc81bade143e59c3e72c826a8905ef1c2cfb81c0a568ed9822206b059b2"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2013-platos-academy-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2014-el-greco",
-      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
-      "nameEl": "2 Ευρώ 400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
-      "searchAliases": [
-        "400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2014,
-      "feature": "el-greco",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
-      "official_feature": "400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2014-el-greco-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 42,
-        "top": 39,
-        "right": 1201,
-        "bottom": 1211
-      },
-      "display": {
-        "width": 99.974936,
-        "left": 0.451019,
-        "top": 0.171982
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014/comm_2014_Greece_2.jpg",
-      "sha256": "6e1479ed5918aebf1b4666d687ca9a5f7ec10d5025131c603396f664cc92e173",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 9,
-          "top": 3,
-          "right": 533,
-          "bottom": 538
-        },
-        "display": {
-          "width": 94.310748,
-          "left": 2.669977,
-          "top": 2.757301
-        },
-        "sha256": "75a787f7b5b70234c7b8a0d0258b406099999c5266b159b82083483deee8cd63"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2014-el-greco-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2015-spyros-louis",
-      "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
-      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Σπύρου Λούη",
-      "searchAliases": [
-        "75 χρόνια από τον θάνατο του Σπύρου Λούη",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2015,
-      "feature": "spyros-louis",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
-      "official_feature": "75 Years in Memoriam of Spyros Louis",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-spyros-louis-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 44,
-        "top": 34,
-        "right": 1205,
-        "bottom": 1218
-      },
-      "display": {
-        "width": 98.961677,
-        "left": 0.716454,
-        "top": 0.598079
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Greece.jpg",
-      "sha256": "b6965fd36a241ece5e6fb78439cdae4e555994df00c43ec6c46ebe78543138eb",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 8,
-          "top": 4,
-          "right": 525,
-          "bottom": 537
-        },
-        "display": {
-          "width": 94.664634,
-          "left": 3.28125,
-          "top": 2.58003
-        },
-        "sha256": "5886cefd9822af81fb870339c5df2778d86bba768a4150bb794adc6ae3921523"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2015-spyros-louis-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2015-european-flag",
-      "name": "2 Euro 30th Anniversary of the European Flag",
-      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
-      "searchAliases": [
-        "30 χρόνια ευρωπαϊκής σημαίας",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2015,
-      "feature": "european-flag",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
-      "official_feature": "30th Anniversary of the European Flag",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-european-flag-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "display": {
-        "width": 102.871488,
-        "left": -1.18964,
-        "top": -1.148623
-      },
-      "image_source_url": "https://mint.bankofgreece.gr/media/e41ghdno/983a.png",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
-        "pixels": [
-          510,
-          510
-        ]
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
-      "image_edit": "ai-retouched",
-      "bounds": {
-        "left": 62,
-        "top": 54,
-        "right": 1186,
-        "bottom": 1193
-      },
-      "file": "greece-2015-european-flag-retouched.png",
-      "sha256": "170273bd226aa7bcff91475571789ca50f6a185db362ac005f23afcc76ff8c24",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2016-arkadi-monastery",
-      "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
-      "nameEl": "2 Ευρώ 150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
-      "searchAliases": [
-        "150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2016,
-      "feature": "arkadi-monastery",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
-      "official_feature": "150th Anniversary of the Arkadi Monastery Torching",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-arkadi-monastery-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 38,
-        "top": 32,
-        "right": 1204,
-        "bottom": 1215
-      },
-      "display": {
-        "width": 99.04533,
-        "left": 0.951236,
-        "top": 0.753777
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_greece_monastery.jpg",
-      "sha256": "35e94c75e8006eb83896da220355bca92350f90746dc1f7fc1d1b87cc36e27d4",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 5,
-          "top": 5,
-          "right": 535,
-          "bottom": 535
-        },
-        "display": {
-          "width": 95.200472,
-          "left": 2.399764,
-          "top": 2.399764
-        },
-        "sha256": "5c22a0383757ed72accef951b431c4d7366260a54cf1a2479915f3676f4958e1"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2016-arkadi-monastery-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2016-dimitri-mitropoulos",
-      "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
-      "nameEl": "2 Ευρώ 120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
-      "searchAliases": [
-        "120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2016,
-      "feature": "dimitri-mitropoulos",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
-      "official_feature": "120th Anniversary of the Birth of Dimitri Mitropoulos",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-dimitri-mitropoulos-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 11,
-        "top": 8,
-        "right": 1230,
-        "bottom": 1241
-      },
-      "display": {
-        "width": 95.028893,
-        "left": 2.978128,
-        "top": 2.675005
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_greece_dimitri.jpg",
-      "sha256": "094fc64d4174205c7098376d8c6c96da51343a46dac816d7023b6a946f75401a",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 3,
-          "top": 3,
-          "right": 538,
-          "bottom": 536
-        },
-        "display": {
-          "width": 94.310748,
-          "left": 2.757301,
-          "top": 2.931951
-        },
-        "sha256": "25da252e1255061002b47bf4ac68967c2c856a3345c9da1e38c2d0042ee00da6"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2016-dimitri-mitropoulos-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2019-manolis-andronicos",
-      "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
-      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
-      "searchAliases": [
-        "100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2019,
-      "feature": "manolis-andronicos",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
-      "official_feature": "Centenary of the Birth of Manolis Andronicos",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2019-manolis-andronicos-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 5,
-        "top": 6,
-        "right": 1237,
-        "bottom": 1242
-      },
-      "display": {
-        "width": 94.79824,
-        "left": 3.05446,
-        "top": 2.82767
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_el_centbirthManAndr.jpg",
-      "sha256": "5dd410ede8f719275e6d6cf7ccb8ff48d5c6cc6526019595679718b2e2ab6b6a",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 0,
-          "right": 540,
-          "bottom": 540
-        },
-        "display": {
-          "width": 93.4375,
-          "left": 3.28125,
-          "top": 3.28125
-        },
-        "sha256": "bea0e6b2ee4586431c5df30c026b34816be4b3407ad51f98c2646245fa255a3e"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2019-manolis-andronicos-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2020-thrace-union",
-      "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
-      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
-      "searchAliases": [
-        "100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2020,
-      "feature": "thrace-union",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
-      "official_feature": "100th Anniversary of the Union of Thrace with Greece",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2020-thrace-union-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 26,
-        "top": 20,
-        "right": 1220,
-        "bottom": 1231
-      },
-      "display": {
-        "width": 96.755264,
-        "left": 1.930997,
-        "top": 1.738104
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_gr_union_thrace.jpg",
-      "sha256": "60960ad388e74e32b4112e11baf15deb5920d6cd1ea691f912ce2614aa7a057c",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 0,
-          "right": 540,
-          "bottom": 540
-        },
-        "display": {
-          "width": 93.4375,
-          "left": 3.28125,
-          "top": 3.28125
-        },
-        "sha256": "56ec17e39a6f8c9525eb310d476150a393e42c54b6ba0cbe0aa5a8d789232ffb"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2020-thrace-union-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
-    },
-    {
-      "id": "greece-2022-first-greek-constitution",
-      "name": "2 Euro 200 Years from the First Greek Constitution",
-      "nameEl": "2 Ευρώ 200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
-      "searchAliases": [
-        "200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
-        "Ελλάδα"
-      ],
-      "country": "Greece",
-      "year": 2022,
-      "feature": "first-greek-constitution",
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
-      "official_feature": "200 Years from the First Greek Constitution",
-      "official_name_verified": true,
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2022-first-greek-constitution-retouched.png",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 19,
-        "top": 19,
-        "right": 1228,
-        "bottom": 1238
-      },
-      "display": {
-        "width": 96.120283,
-        "left": 2.208137,
-        "top": 1.824882
-      },
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/0445-23r.jpg",
-      "sha256": "4812d301ff9deb6b0fdedcb8557ed2c926367dbd552d6696f595170341a317cb",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
-        "pixels": [
-          540,
-          540
-        ],
-        "bounds": {
-          "left": 4,
-          "top": 3,
-          "right": 536,
-          "bottom": 538
-        },
-        "display": {
-          "width": 94.310748,
-          "left": 2.844626,
-          "top": 2.757301
-        },
-        "sha256": "150075da16033097e66e6c3f988a4fd5b0cd7a54f46337eb18fed452c062c3e7"
-      },
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
-      "image_edit": "ai-retouched",
-      "file": "greece-2022-first-greek-constitution-retouched.png",
-      "retouch_reference": "greece-2026-academy-of-athens",
-      "retouched_on": "2026-12-02"
     }
   ],
   "skipped_images": [
@@ -6650,5 +5056,1717 @@
       2026
     ],
     "checked_on": "2026-10-13"
-  }
+  },
+  "converted_products": [
+    {
+      "name": "2 Euro Academy of Athens",
+      "country": "Greece",
+      "year": 2026,
+      "file": "greece-2026-academy-of-athens-clean-465f26b8.png",
+      "source_file": "εικόνα_Viber_2026-10-13_09-11-03-904.jpg",
+      "sha256": "465f26b833f14e902e473f8f728f00f8288a450ecd69224250ca219a69a93adc",
+      "pixels": [
+        1155,
+        1362
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 70,
+        "right": 1155,
+        "bottom": 1241
+      },
+      "display": {
+        "width": 92.160813,
+        "left": 4.169593,
+        "top": -2.648004
+      },
+      "id": "greece-2026-academy-of-athens",
+      "feature": "academy-of-athens",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2026-academy-of-athens-clean-465f26b8.png",
+      "colored": false,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
+      "official_name_verified": false,
+      "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
+      "image_original": "PRODUCT PHOTOS/COINS/2026/2-euro-academy-of-athens-2026.jpg",
+      "original_metadata": {
+        "file": "2-euro-academy-of-athens-2026.jpg",
+        "image": "PRODUCT PHOTOS/COINS/2026/2-euro-academy-of-athens-2026.jpg",
+        "pixels": [
+          1358,
+          1599
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 89,
+          "right": 1358,
+          "bottom": 1447
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.53125,
+          "top": -3.186165
+        },
+        "sha256": "9adff46f8aee1d8dedf035094daff088025fa8fa2bcaeb1e92646a8b7c19d8a3"
+      },
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ακαδημία Αθηνών",
+      "product_id": 76,
+      "converted_on": "2026-12-03",
+      "price_cents": 250
+    },
+    {
+      "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
+      "country": "Greece",
+      "year": 2026,
+      "file": "greece-2026-exodus-of-missolonghi-clean-11f00cf9.png",
+      "source_file": "εικόνα_Viber_2026-10-13_09-11-04-016.jpg",
+      "sha256": "11f00cf9c1910bf1616a3afc548c50300af89927afc0bb182aec2633df09435a",
+      "pixels": [
+        1211,
+        1299
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 45,
+        "right": 1204,
+        "bottom": 1260
+      },
+      "display": {
+        "width": 93.129887,
+        "left": 3.954218,
+        "top": -0.523148
+      },
+      "id": "greece-2026-exodus-of-missolonghi",
+      "feature": "exodus-of-missolonghi",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2026-exodus-of-missolonghi-clean-11f00cf9.png",
+      "colored": false,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
+      "official_name_verified": false,
+      "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
+      "image_original": "PRODUCT PHOTOS/COINS/2026/2-euro-exodus-of-missolonghi-2026.jpg",
+      "original_metadata": {
+        "file": "2-euro-exodus-of-missolonghi-2026.jpg",
+        "image": "PRODUCT PHOTOS/COINS/2026/2-euro-exodus-of-missolonghi-2026.jpg",
+        "pixels": [
+          1490,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 60,
+          "right": 1490,
+          "bottom": 1551
+        },
+        "display": {
+          "width": 93.374832,
+          "left": 3.562584,
+          "top": -0.82256
+        },
+        "sha256": "4e47b00f4b68230e6934dcf3653eaa22a430e7b63fe662d6aaddb7d2bff2d733"
+      },
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Έξοδο του Μεσολογγίου",
+      "product_id": 77,
+      "converted_on": "2026-12-03",
+      "price_cents": 250
+    },
+    {
+      "index": 2,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-31-493.jpg",
+      "country": "Greece",
+      "year": 2025,
+      "feature": "mikis-theodorakis",
+      "name": "2 Euro 100 years from the birth of Mikis Theodorakis",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "official_name_verified": true,
+      "id": "greece-2025-mikis-theodorakis",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2025-mikis-theodorakis-clean-c7176641.png",
+      "colored": false,
+      "sha256": "c7176641371949f818265d24611f3397f6b1e4cac83bb3dbd92e3bebd17b36ac",
+      "pixels": [
+        1190,
+        1322
+      ],
+      "bounds": {
+        "left": 2,
+        "top": 68,
+        "right": 1175,
+        "bottom": 1252
+      },
+      "display": {
+        "width": 93.911001,
+        "left": 3.807459,
+        "top": -2.428843
+      },
+      "official_feature": "100 years from the birth of Mikis Theodorakis",
+      "searchAliases": [
+        "2 Euro 100th anniversary of the birth of Mikis Theodorakis"
+      ],
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-mikis-theodorakis.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-mikis-theodorakis.jpg",
+        "pixels": [
+          1441,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 84,
+          "right": 1441,
+          "bottom": 1526
+        },
+        "display": {
+          "width": 93.372703,
+          "left": 3.563649,
+          "top": -2.505461
+        },
+        "sha256": "bac7472ed7e13482dc34cabf21bedf8ceb15f990096a349dfc64746ba5ea8a57"
+      },
+      "file": "greece-2025-mikis-theodorakis-clean-c7176641.png",
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκη Θεοδωράκη",
+      "product_id": 78,
+      "converted_on": "2026-12-03",
+      "price_cents": 300
+    },
+    {
+      "index": 3,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-31-546.jpg",
+      "country": "Greece",
+      "year": 2025,
+      "feature": "laskarina-bouboulina",
+      "name": "2 Euro 200 Years from the Death of Laskarina Bouboulina",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "official_name_verified": true,
+      "id": "greece-2025-laskarina-bouboulina",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2025-laskarina-bouboulina-clean-8f868c95.png",
+      "colored": false,
+      "sha256": "8f868c95bba43db09c2c4d3feec203c1ee8e4402471a9e6b87faa3c44c33d85b",
+      "pixels": [
+        1178,
+        1335
+      ],
+      "bounds": {
+        "left": 1,
+        "top": 82,
+        "right": 1166,
+        "bottom": 1269
+      },
+      "display": {
+        "width": 92.729044,
+        "left": 4.318424,
+        "top": -3.517323
+      },
+      "official_feature": "200 Years from the Death of Laskarina Bouboulina",
+      "searchAliases": [
+        "2 Euro 200th anniversary of the death of Laskarina Bouboulina"
+      ],
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-laskarina-bouboulina.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-greece-2025-laskarina-bouboulina.jpg",
+        "pixels": [
+          1412,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 106,
+          "right": 1412,
+          "bottom": 1518
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.53125,
+          "top": -4.07693
+        },
+        "sha256": "36f13001a1935c367a576ef8e7469230f99b0406ff16c29db9bb2e3554e2f00b"
+      },
+      "file": "greece-2025-laskarina-bouboulina-clean-8f868c95.png",
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από τον θάνατο της Λασκαρίνας Μπουμπουλίνας",
+      "product_id": 79,
+      "converted_on": "2026-12-03",
+      "price_cents": 300
+    },
+    {
+      "index": 13,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-32-752.jpg",
+      "country": "Greece",
+      "year": 2024,
+      "feature": "penelope-delta",
+      "name": "2 Euro 150 years from the birth of Penelope Delta",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "official_name_verified": true,
+      "id": "greece-2024-penelope-delta",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2024-penelope-delta-clean-4d0de828.png",
+      "colored": false,
+      "sha256": "4d0de82836e2af6210063077c25e400ec48a9b0e6363ece7f9f9a7ad18a0d782",
+      "pixels": [
+        1180,
+        1333
+      ],
+      "bounds": {
+        "left": 2,
+        "top": 63,
+        "right": 1176,
+        "bottom": 1251
+      },
+      "display": {
+        "width": 92.808291,
+        "left": 3.924505,
+        "top": -2.017519
+      },
+      "official_feature": "150 years from the birth of Penelope Delta",
+      "searchAliases": [
+        "2 Euro 150th anniversary of the birth of Penelope Delta"
+      ],
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-penelope-delta.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-penelope-delta.jpg",
+        "pixels": [
+          1416,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 80,
+          "right": 1416,
+          "bottom": 1497
+        },
+        "display": {
+          "width": 93.37156,
+          "left": 3.56422,
+          "top": -2.337729
+        },
+        "sha256": "2cf94fb90fd76b14186f2c5a4dcf76e8c6d1f54993605811e40e2ebaa1ace000"
+      },
+      "file": "greece-2024-penelope-delta-clean-4d0de828.png",
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση της Πηνελόπης Δέλτα",
+      "product_id": 80,
+      "converted_on": "2026-12-03",
+      "price_cents": 300
+    },
+    {
+      "index": 14,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-32-937.jpg",
+      "country": "Greece",
+      "year": 2024,
+      "feature": "restoration-democracy",
+      "name": "2 Euro 50 years from the restoration of democracy in Greece",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "official_name_verified": true,
+      "id": "greece-2024-restoration-democracy",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2024-restoration-democracy-clean-894b9533.png",
+      "colored": false,
+      "sha256": "894b9533169c516dcda8e83eeef3ad82be5b90a8cd5185f352256b55ed0b657e",
+      "pixels": [
+        1195,
+        1316
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 48,
+        "right": 1186,
+        "bottom": 1248
+      },
+      "display": {
+        "width": 93.048177,
+        "left": 4.076302,
+        "top": -0.8
+      },
+      "official_feature": "50 years from the restoration of democracy in Greece",
+      "searchAliases": [
+        "2 Euro 50th anniversary of the restoration of democracy"
+      ],
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-restoration-democracy.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-greece-2024-restoration-democracy.jpg",
+        "pixels": [
+          1453,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 59,
+          "right": 1453,
+          "bottom": 1513
+        },
+        "display": {
+          "width": 93.373238,
+          "left": 3.563381,
+          "top": -0.85398
+        },
+        "sha256": "fbe118c370ef5512f5a11df059a72625488c7568efd8baf2ef0fcf73ac84a54f"
+      },
+      "file": "greece-2024-restoration-democracy-clean-894b9533.png",
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 50 χρόνια από την αποκατάσταση της Δημοκρατίας στην Ελλάδα",
+      "product_id": 81,
+      "converted_on": "2026-12-03",
+      "price_cents": 300
+    },
+    {
+      "index": 34,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-36-472.jpg",
+      "country": "Greece",
+      "year": 2021,
+      "feature": "greek-revolution",
+      "name": "2 Euro 200 years since the Greek Revolution",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021.en.html",
+      "official_name_verified": true,
+      "id": "greece-2021-greek-revolution",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2021-greek-revolution-clean-47a8b1b9.png",
+      "colored": false,
+      "sha256": "47a8b1b98fecc9d2616c22540c94b868f2686cac8129873c7dca2d888ef02edd",
+      "pixels": [
+        1173,
+        1341
+      ],
+      "bounds": {
+        "left": 51,
+        "top": 76,
+        "right": 1116,
+        "bottom": 1137
+      },
+      "display": {
+        "width": 102.912852,
+        "left": -0.943222,
+        "top": -3.554871
+      },
+      "official_feature": "200 years since the Greek Revolution",
+      "searchAliases": [
+        "2 Euro 200th anniversary of the Greek Revolution"
+      ],
+      "file": "greece-2021-greek-revolution-clean-47a8b1b9.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2021/2-euro-greece-2021-greek-revolution.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2021/2-euro-greece-2021-greek-revolution.jpg",
+        "pixels": [
+          1399,
+          1600
+        ],
+        "bounds": {
+          "left": 72,
+          "top": 92,
+          "right": 1327,
+          "bottom": 1340
+        },
+        "display": {
+          "width": 104.158616,
+          "left": -1.829308,
+          "top": -3.651519
+        },
+        "sha256": "4320121359f500fa2c38ac4a380915c39089ce63d524876ca96437e0343f18ad"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Ελληνική Επανάσταση",
+      "product_id": 82,
+      "converted_on": "2026-12-03",
+      "price_cents": 380
+    },
+    {
+      "index": 46,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-38-494.jpg",
+      "country": "Greece",
+      "year": 2019,
+      "feature": "andreas-kalvos",
+      "name": "2 Euro Andreas Kalvos — 150 years in memoriam",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "official_name_verified": true,
+      "id": "greece-2019-andreas-kalvos",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2019-andreas-kalvos-clean-c72b0995.png",
+      "colored": false,
+      "sha256": "c72b0995da4e6f90d3742ff46ae69dcb9346d0bc132ff6463cb1368f4f2495c4",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 44,
+        "top": 41,
+        "right": 1205,
+        "bottom": 1209
+      },
+      "display": {
+        "width": 100.317316,
+        "left": 0.291337,
+        "top": -0.342412
+      },
+      "official_feature": "Andreas Kalvos — 150 years in memoriam",
+      "searchAliases": [
+        "2 Euro 150th anniversary of the death of Andreas Kalvos"
+      ],
+      "file": "greece-2019-andreas-kalvos-clean-c72b0995.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2019/2-euro-greece-2019-andreas-kalvos.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2019/2-euro-greece-2019-andreas-kalvos.jpg",
+        "pixels": [
+          1600,
+          1585
+        ],
+        "bounds": {
+          "left": 64,
+          "top": 56,
+          "right": 1540,
+          "bottom": 1535
+        },
+        "display": {
+          "width": 101.081812,
+          "left": -0.417258,
+          "top": -0.600363
+        },
+        "sha256": "a6bc749ab509dd2508c9f711eec1539d169653742e16f5078ac09f462acd6fb2"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τον θάνατο του Ανδρέα Κάλβου",
+      "product_id": 83,
+      "converted_on": "2026-12-03",
+      "price_cents": 450
+    },
+    {
+      "index": 51,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-07-797.jpg",
+      "country": "Greece",
+      "year": 2018,
+      "feature": "kostis-palamas",
+      "name": "2 Euro Kostis Palamas – 75 years in memoriam",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+      "official_name_verified": true,
+      "id": "greece-2018-kostis-palamas",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2018-kostis-palamas-clean-94dd648c.png",
+      "colored": false,
+      "sha256": "94dd648c831cb08d04e83b21fc7c6081f583d94b959644a328975126a1c4b600",
+      "pixels": [
+        1207,
+        1303
+      ],
+      "bounds": {
+        "left": 3,
+        "top": 53,
+        "right": 1195,
+        "bottom": 1268
+      },
+      "display": {
+        "width": 92.822274,
+        "left": 4.184928,
+        "top": -1.138374
+      },
+      "official_feature": "Kostis Palamas – 75 years in memoriam",
+      "searchAliases": [
+        "2 Euro 75th anniversary of the death of Kostis Palamas"
+      ],
+      "file": "greece-2018-kostis-palamas-clean-94dd648c.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-kostis-palamas.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-kostis-palamas.jpg",
+        "pixels": [
+          1485,
+          1601
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 70,
+          "right": 1485,
+          "bottom": 1556
+        },
+        "display": {
+          "width": 93.374621,
+          "left": 3.562689,
+          "top": -1.463997
+        },
+        "sha256": "f981ea97c0d4af69b79656a98507c031dac61db86dd77d88b74de36271f16841"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Κωστή Παλαμά",
+      "product_id": 84,
+      "converted_on": "2026-12-03",
+      "price_cents": 550
+    },
+    {
+      "index": 52,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-07-924.jpg",
+      "country": "Greece",
+      "year": 2018,
+      "feature": "dodecanese",
+      "name": "2 Euro 70 years since the union of the Dodecanese",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+      "official_name_verified": true,
+      "id": "greece-2018-dodecanese",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2018-dodecanese-clean-ffb3381b.png",
+      "colored": false,
+      "sha256": "ffb3381baeac3ae68202b5492c48e03ecf022a24e563a9518468fa7999e0efd2",
+      "pixels": [
+        1187,
+        1326
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 70,
+        "right": 1185,
+        "bottom": 1263
+      },
+      "display": {
+        "width": 92.967571,
+        "left": 3.844536,
+        "top": -2.545002
+      },
+      "official_feature": "70 years since the union of the Dodecanese",
+      "searchAliases": [
+        "2 Euro 70th anniversary of the union of the Dodecanese with Greece"
+      ],
+      "file": "greece-2018-dodecanese-clean-ffb3381b.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-dodecanese.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-greece-2018-dodecanese.jpg",
+        "pixels": [
+          1432,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 87,
+          "right": 1432,
+          "bottom": 1520
+        },
+        "display": {
+          "width": 93.372296,
+          "left": 3.563852,
+          "top": -2.735258
+        },
+        "sha256": "fe50b0f466f5152c0e174c193b1a4002c082134adac0bfee3fda5038b85b9a6c"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 70 χρόνια από την ενσωμάτωση των Δωδεκανήσων",
+      "product_id": 85,
+      "converted_on": "2026-12-03",
+      "price_cents": 550
+    },
+    {
+      "index": 60,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-705.jpg",
+      "country": "Greece",
+      "year": 2017,
+      "feature": "nikos-kazantzakis",
+      "name": "2 Euro 60 years in memoriam of Nikos Kazantzakis",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+      "official_name_verified": true,
+      "id": "greece-2017-nikos-kazantzakis",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2017-nikos-kazantzakis-clean-484ae092.png",
+      "colored": false,
+      "sha256": "484ae092af960f1f1186298ff64c8e81b66c1e480aeb1653bc9c7b8a167c5eb3",
+      "pixels": [
+        1170,
+        1344
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 83,
+        "right": 1166,
+        "bottom": 1269
+      },
+      "display": {
+        "width": 92.17696,
+        "left": 4.319087,
+        "top": -3.601549
+      },
+      "official_feature": "60 years in memoriam of Nikos Kazantzakis",
+      "searchAliases": [
+        "2 Euro 60th anniversary of the death of Nikos Kazantzakis"
+      ],
+      "file": "greece-2017-nikos-kazantzakis-clean-484ae092.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-nikos-kazantzakis.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-nikos-kazantzakis.jpg",
+        "pixels": [
+          1394,
+          1601
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 107,
+          "right": 1394,
+          "bottom": 1502
+        },
+        "display": {
+          "width": 93.37052,
+          "left": 3.56474,
+          "top": -4.229391
+        },
+        "sha256": "389c33b9a38a2db6de4dc913b4165b6541b6f35a905b6cb61ecfe3cfde3c50df"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 60 χρόνια από τον θάνατο του Νίκου Καζαντζάκη",
+      "product_id": 86,
+      "converted_on": "2026-12-03",
+      "price_cents": 550
+    },
+    {
+      "index": 61,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-750.jpg",
+      "country": "Greece",
+      "year": 2017,
+      "feature": "philippi",
+      "name": "2 Euro Archaeological site of Philippi",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+      "official_name_verified": true,
+      "id": "greece-2017-philippi",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2017-philippi-clean-4695299b.png",
+      "colored": false,
+      "sha256": "4695299b92d0514100fd4c595bdbe6a040c018c604c99d1621b5dfcaf6585eb9",
+      "pixels": [
+        1184,
+        1328
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 49,
+        "right": 1182,
+        "bottom": 1246
+      },
+      "display": {
+        "width": 92.422723,
+        "left": 4.116698,
+        "top": -0.887427
+      },
+      "official_feature": "Archaeological site of Philippi",
+      "file": "greece-2017-philippi-clean-4695299b.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-philippi.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-greece-2017-philippi.jpg",
+        "pixels": [
+          1425,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 61,
+          "right": 1425,
+          "bottom": 1487
+        },
+        "display": {
+          "width": 93.371976,
+          "left": 3.564012,
+          "top": -1.059476
+        },
+        "sha256": "ee624c73ae3235f3f3f245ce3446243c23b1256d804bec91263abca50dcc9077"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Αρχαιολογικός χώρος Φιλίππων",
+      "product_id": 87,
+      "converted_on": "2026-12-03",
+      "price_cents": 550
+    },
+    {
+      "index": 77,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-12-750.jpg",
+      "country": "Greece",
+      "year": 2014,
+      "feature": "ionian-islands",
+      "name": "2 Euro 150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+      "official_name_verified": true,
+      "id": "greece-2014-ionian-islands",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2014-ionian-islands-clean-cc84b11d.png",
+      "colored": false,
+      "sha256": "cc84b11d43a6fc4ca0b5231ece103e24c5f2f229bdee25714ab8c1c2b8fb87fd",
+      "pixels": [
+        1218,
+        1292
+      ],
+      "bounds": {
+        "left": 6,
+        "top": 56,
+        "right": 1213,
+        "bottom": 1281
+      },
+      "display": {
+        "width": 92.903571,
+        "left": 3.760077,
+        "top": -1.333929
+      },
+      "official_feature": "150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
+      "searchAliases": [
+        "2 Euro 150th anniversary of the union of the Ionian Islands with Greece"
+      ],
+      "file": "greece-2014-ionian-islands-clean-cc84b11d.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2014/2-euro-greece-2014-ionian-islands.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2014/2-euro-greece-2014-ionian-islands.jpg",
+        "pixels": [
+          1509,
+          1600
+        ],
+        "bounds": {
+          "left": 9,
+          "top": 75,
+          "right": 1509,
+          "bottom": 1585
+        },
+        "display": {
+          "width": 93.375621,
+          "left": 3.283733,
+          "top": -1.703435
+        },
+        "sha256": "4560c53e8924a3bf29194fb072723f0e31f73797f675274d3ed63d4cb6d15656"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από την ένωση των Επτανήσων με την Ελλάδα (1864–2014)",
+      "product_id": 88,
+      "converted_on": "2026-12-03",
+      "price_cents": 650
+    },
+    {
+      "index": 90,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-13-982.jpg",
+      "country": "Greece",
+      "year": 2011,
+      "feature": "special-olympics",
+      "name": "2 Euro The Special Olympics World Summer Games — Athens 2011",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
+      "official_name_verified": true,
+      "id": "greece-2011-special-olympics",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2011-special-olympics-clean-a4e76c67.png",
+      "colored": false,
+      "sha256": "a4e76c674cb5679ef22d74f11639b72f97d6a8b898b4a4e39d26c44646368058",
+      "pixels": [
+        1178,
+        1335
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 109,
+        "right": 1178,
+        "bottom": 1297
+      },
+      "display": {
+        "width": 92.650989,
+        "left": 3.924505,
+        "top": -5.635469
+      },
+      "official_feature": "The Special Olympics World Summer Games — Athens 2011",
+      "searchAliases": [
+        "2 Euro Special Olympics World Summer Games – Athens 2011"
+      ],
+      "file": "greece-2011-special-olympics-clean-a4e76c67.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2011/2-euro-greece-2011-special-olympics.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2011/2-euro-greece-2011-special-olympics.jpg",
+        "pixels": [
+          1412,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 135,
+          "right": 1412,
+          "bottom": 1548
+        },
+        "display": {
+          "width": 93.371373,
+          "left": 3.564314,
+          "top": -5.98965
+        },
+        "sha256": "5f4d2d5d54074a173944421623f20f57b5096491bd1ef325eabcaaf61a8a8ddb"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Παγκόσμιοι Θερινοί Αγώνες Σπέσιαλ Ολύμπικς — Αθήνα 2011",
+      "product_id": 89,
+      "converted_on": "2026-12-03",
+      "price_cents": 500
+    },
+    {
+      "index": 92,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-14-352.jpg",
+      "country": "Greece",
+      "year": 2010,
+      "feature": "marathon",
+      "name": "2 Euro 2500th Anniversary of the Battle of Marathon",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
+      "official_name_verified": true,
+      "id": "greece-2010-marathon",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2010-marathon-clean-ff2e950c.png",
+      "colored": false,
+      "sha256": "ff2e950c89b2d8b1f917d73f93de198947b2c54f5f702a49f4d9372208f545c9",
+      "pixels": [
+        1190,
+        1322
+      ],
+      "bounds": {
+        "left": 2,
+        "top": 87,
+        "right": 1186,
+        "bottom": 1285
+      },
+      "display": {
+        "width": 92.813543,
+        "left": 3.921223,
+        "top": -3.848028
+      },
+      "official_feature": "2.500th anniversary of the Battle of Marathon",
+      "searchAliases": [
+        "2 Euro 2500th anniversary of the Battle of Marathon",
+        "2 Euro 2.500th anniversary of the Battle of Marathon"
+      ],
+      "file": "greece-2010-marathon-clean-ff2e950c.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2010/2-euro-greece-2010-marathon.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2010/2-euro-greece-2010-marathon.jpg",
+        "pixels": [
+          1441,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 109,
+          "right": 1441,
+          "bottom": 1551
+        },
+        "display": {
+          "width": 93.372703,
+          "left": 3.563649,
+          "top": -4.12539
+        },
+        "sha256": "6b6af1c76eee606524a80d61c28e9d585c41e03b1d51d6c347442c4292ad4d9d"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη του Μαραθώνα",
+      "product_id": 90,
+      "converted_on": "2026-12-03",
+      "price_cents": 700
+    },
+    {
+      "index": 95,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-14-837.jpg",
+      "country": "Greece",
+      "year": 2004,
+      "feature": "athens-olympics",
+      "name": "2 Euro Olympic Games in Athens 2004",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2004.en.html",
+      "official_name_verified": true,
+      "id": "greece-2004-athens-olympics",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/greece-2004-athens-olympics-clean-fe9cec1f.png",
+      "colored": false,
+      "sha256": "fe9cec1f55f557f033125f16319dd8689f2f3ac0b76fc123085c3f5829f97c86",
+      "pixels": [
+        1211,
+        1299
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 38,
+        "right": 1208,
+        "bottom": 1254
+      },
+      "display": {
+        "width": 93.0533,
+        "left": 3.83861,
+        "top": 0.017578
+      },
+      "official_feature": "Olympic Games in Athens 2004",
+      "searchAliases": [
+        "2 Euro Olympic Games – Athens 2004"
+      ],
+      "file": "greece-2004-athens-olympics-clean-fe9cec1f.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2004/2-euro-greece-2004-athens-olympics.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2004/2-euro-greece-2004-athens-olympics.jpg",
+        "pixels": [
+          1490,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 65,
+          "right": 1490,
+          "bottom": 1540
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.53125,
+          "top": -0.66831
+        },
+        "sha256": "23014c957d784e90d64ea2eaa469cd2c62cd4bf8611a2cef64ea73a0fb465d72"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ολυμπιακοί Αγώνες Αθήνα 2004",
+      "product_id": 91,
+      "converted_on": "2026-12-03",
+      "price_cents": 700
+    },
+    {
+      "id": "greece-2007-treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
+      "searchAliases": [
+        "50 χρόνια από τη Συνθήκη της Ρώμης",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2007,
+      "feature": "treaty-of-rome",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+      "official_feature": "50th Anniversary of the Treaty of Rome",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2007-treaty-of-rome-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "display": {
+        "width": 99.889706,
+        "left": 0.413603,
+        "top": 0.094975
+      },
+      "image_source_url": "https://www.bankofgreece.gr/RelatedDocuments/Euro_commemorative_coins_final.pdf#page=3",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
+        "pixels": [
+          306,
+          304
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2007-treaty-of-rome.jpg",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 48,
+        "top": 40,
+        "right": 1197,
+        "bottom": 1213
+      },
+      "file": "greece-2007-treaty-of-rome-retouched.png",
+      "sha256": "80b2ae1e6eba4965e3752a959157bc9379bf63ed0d0732b430ab1b75e41713b0",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 92,
+      "converted_on": "2026-12-03",
+      "price_cents": 1100
+    },
+    {
+      "id": "greece-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+      "searchAliases": [
+        "10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2009,
+      "feature": "economic-monetary-union",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "official_feature": "10th Anniversary of Economic and Monetary Union",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2009-economic-monetary-union-retouched.png",
+      "pixels": [
+        1263,
+        1246
+      ],
+      "display": {
+        "width": 102.61875,
+        "left": -0.903125,
+        "top": -0.13125
+      },
+      "image_source_url": "https://www.bankofgreece.gr/RelatedDocuments/Euro_commemorative_coins_final.pdf#page=2",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
+        "pixels": [
+          1800,
+          1272
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2009-economic-monetary-union.png",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 64,
+        "top": 42,
+        "right": 1189,
+        "bottom": 1192
+      },
+      "file": "greece-2009-economic-monetary-union-retouched.png",
+      "sha256": "e32139e43f4f649ecbdf9253ed2b48a23a06ffa177700f2cd5c68120b3abce03",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 93,
+      "converted_on": "2026-12-03",
+      "price_cents": 700
+    },
+    {
+      "id": "greece-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+      "searchAliases": [
+        "10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2012,
+      "feature": "euro-cash",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+      "official_feature": "10 Years of Euro Banknotes and Coins",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2012-euro-cash-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "display": {
+        "width": 101.8875,
+        "left": -0.578125,
+        "top": -1.025
+      },
+      "image_source_url": "https://mint.bankofgreece.gr/media/ksmprc4g/937a.png",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
+        "pixels": [
+          510,
+          510
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2012-euro-cash.png",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 55,
+        "top": 53,
+        "right": 1190,
+        "bottom": 1203
+      },
+      "file": "greece-2012-euro-cash-retouched.png",
+      "sha256": "4c5ac16fb4e2c47816ea7204671c73c49e6d722f1c851a593def7c5797b4fa10",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 94,
+      "converted_on": "2026-12-03",
+      "price_cents": 1000
+    },
+    {
+      "id": "greece-2013-crete-union",
+      "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
+      "searchAliases": [
+        "100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2013,
+      "feature": "crete-union",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+      "official_feature": "100th Anniversary of the Union of Crete with Greece",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-crete-union-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 34,
+        "top": 31,
+        "right": 1211,
+        "bottom": 1224
+      },
+      "display": {
+        "width": 98.215109,
+        "left": 1.244892,
+        "top": 0.853285
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Greece.jpg",
+      "sha256": "b2fb998dd7248f18f0d66fee673cb29d83f7dcfb2c019626b5f5a6e16542d883",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+        "pixels": [
+          270,
+          270
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 1,
+          "right": 267,
+          "bottom": 269
+        },
+        "display": {
+          "width": 94.134795,
+          "left": 2.932603,
+          "top": 2.932603
+        },
+        "sha256": "d5ed5588e7478f9974072a7247cf819de270fab6882ff9753bee63f7f91075d8"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-crete-union.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2013-crete-union-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 95,
+      "converted_on": "2026-12-03",
+      "price_cents": 700
+    },
+    {
+      "id": "greece-2013-platos-academy",
+      "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
+      "nameEl": "2 Ευρώ 2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
+      "searchAliases": [
+        "2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2013,
+      "feature": "platos-academy",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+      "official_feature": "2400th Anniversary of the Founding of Plato’s Academy",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2013-platos-academy-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 49,
+        "top": 43,
+        "right": 1195,
+        "bottom": 1210
+      },
+      "display": {
+        "width": 100.403278,
+        "left": 0.198693,
+        "top": -0.161606
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Greece_Plato.jpg",
+      "sha256": "78f17f5f0a1df9e59bb871b20e81809e246e061a5a6a0c74b1f6e82448fd2239",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+        "pixels": [
+          270,
+          270
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 1,
+          "right": 267,
+          "bottom": 269
+        },
+        "display": {
+          "width": 94.134795,
+          "left": 2.932603,
+          "top": 2.932603
+        },
+        "sha256": "34f95dc81bade143e59c3e72c826a8905ef1c2cfb81c0a568ed9822206b059b2"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2013-platos-academy.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2013-platos-academy-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 96,
+      "converted_on": "2026-12-03",
+      "price_cents": 800
+    },
+    {
+      "id": "greece-2014-el-greco",
+      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+      "nameEl": "2 Ευρώ 400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
+      "searchAliases": [
+        "400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2014,
+      "feature": "el-greco",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+      "official_feature": "400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2014-el-greco-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 42,
+        "top": 39,
+        "right": 1201,
+        "bottom": 1211
+      },
+      "display": {
+        "width": 99.974936,
+        "left": 0.451019,
+        "top": 0.171982
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014/comm_2014_Greece_2.jpg",
+      "sha256": "6e1479ed5918aebf1b4666d687ca9a5f7ec10d5025131c603396f664cc92e173",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 9,
+          "top": 3,
+          "right": 533,
+          "bottom": 538
+        },
+        "display": {
+          "width": 94.310748,
+          "left": 2.669977,
+          "top": 2.757301
+        },
+        "sha256": "75a787f7b5b70234c7b8a0d0258b406099999c5266b159b82083483deee8cd63"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2014-el-greco.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2014-el-greco-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 97,
+      "converted_on": "2026-12-03",
+      "price_cents": 600
+    },
+    {
+      "id": "greece-2015-spyros-louis",
+      "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
+      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Σπύρου Λούη",
+      "searchAliases": [
+        "75 χρόνια από τον θάνατο του Σπύρου Λούη",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2015,
+      "feature": "spyros-louis",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_feature": "75 Years in Memoriam of Spyros Louis",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-spyros-louis-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 44,
+        "top": 34,
+        "right": 1205,
+        "bottom": 1218
+      },
+      "display": {
+        "width": 98.961677,
+        "left": 0.716454,
+        "top": 0.598079
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Greece.jpg",
+      "sha256": "b6965fd36a241ece5e6fb78439cdae4e555994df00c43ec6c46ebe78543138eb",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 8,
+          "top": 4,
+          "right": 525,
+          "bottom": 537
+        },
+        "display": {
+          "width": 94.664634,
+          "left": 3.28125,
+          "top": 2.58003
+        },
+        "sha256": "5886cefd9822af81fb870339c5df2778d86bba768a4150bb794adc6ae3921523"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-spyros-louis.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2015-spyros-louis-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 98,
+      "converted_on": "2026-12-03",
+      "price_cents": 550
+    },
+    {
+      "id": "greece-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+      "searchAliases": [
+        "30 χρόνια ευρωπαϊκής σημαίας",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2015,
+      "feature": "european-flag",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_feature": "30th Anniversary of the European Flag",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2015-european-flag-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "display": {
+        "width": 102.871488,
+        "left": -1.18964,
+        "top": -1.148623
+      },
+      "image_source_url": "https://mint.bankofgreece.gr/media/e41ghdno/983a.png",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
+        "pixels": [
+          510,
+          510
+        ]
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2015-european-flag.png",
+      "image_edit": "ai-retouched",
+      "bounds": {
+        "left": 62,
+        "top": 54,
+        "right": 1186,
+        "bottom": 1193
+      },
+      "file": "greece-2015-european-flag-retouched.png",
+      "sha256": "170273bd226aa7bcff91475571789ca50f6a185db362ac005f23afcc76ff8c24",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 99,
+      "converted_on": "2026-12-03",
+      "price_cents": 700
+    },
+    {
+      "id": "greece-2016-arkadi-monastery",
+      "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
+      "nameEl": "2 Ευρώ 150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
+      "searchAliases": [
+        "150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2016,
+      "feature": "arkadi-monastery",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "official_feature": "150th Anniversary of the Arkadi Monastery Torching",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-arkadi-monastery-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 38,
+        "top": 32,
+        "right": 1204,
+        "bottom": 1215
+      },
+      "display": {
+        "width": 99.04533,
+        "left": 0.951236,
+        "top": 0.753777
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_greece_monastery.jpg",
+      "sha256": "35e94c75e8006eb83896da220355bca92350f90746dc1f7fc1d1b87cc36e27d4",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 5,
+          "top": 5,
+          "right": 535,
+          "bottom": 535
+        },
+        "display": {
+          "width": 95.200472,
+          "left": 2.399764,
+          "top": 2.399764
+        },
+        "sha256": "5c22a0383757ed72accef951b431c4d7366260a54cf1a2479915f3676f4958e1"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-arkadi-monastery.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2016-arkadi-monastery-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 100,
+      "converted_on": "2026-12-03",
+      "price_cents": 650
+    },
+    {
+      "id": "greece-2016-dimitri-mitropoulos",
+      "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
+      "nameEl": "2 Ευρώ 120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
+      "searchAliases": [
+        "120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2016,
+      "feature": "dimitri-mitropoulos",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "official_feature": "120th Anniversary of the Birth of Dimitri Mitropoulos",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2016-dimitri-mitropoulos-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 11,
+        "top": 8,
+        "right": 1230,
+        "bottom": 1241
+      },
+      "display": {
+        "width": 95.028893,
+        "left": 2.978128,
+        "top": 2.675005
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_greece_dimitri.jpg",
+      "sha256": "094fc64d4174205c7098376d8c6c96da51343a46dac816d7023b6a946f75401a",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 3,
+          "right": 538,
+          "bottom": 536
+        },
+        "display": {
+          "width": 94.310748,
+          "left": 2.757301,
+          "top": 2.931951
+        },
+        "sha256": "25da252e1255061002b47bf4ac68967c2c856a3345c9da1e38c2d0042ee00da6"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2016-dimitri-mitropoulos.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2016-dimitri-mitropoulos-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 101,
+      "converted_on": "2026-12-03",
+      "price_cents": 600
+    },
+    {
+      "id": "greece-2019-manolis-andronicos",
+      "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
+      "searchAliases": [
+        "100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2019,
+      "feature": "manolis-andronicos",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "official_feature": "Centenary of the Birth of Manolis Andronicos",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2019-manolis-andronicos-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 5,
+        "top": 6,
+        "right": 1237,
+        "bottom": 1242
+      },
+      "display": {
+        "width": 94.79824,
+        "left": 3.05446,
+        "top": 2.82767
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_el_centbirthManAndr.jpg",
+      "sha256": "5dd410ede8f719275e6d6cf7ccb8ff48d5c6cc6526019595679718b2e2ab6b6a",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 540,
+          "bottom": 540
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.28125,
+          "top": 3.28125
+        },
+        "sha256": "bea0e6b2ee4586431c5df30c026b34816be4b3407ad51f98c2646245fa255a3e"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2019-manolis-andronicos.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2019-manolis-andronicos-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 102,
+      "converted_on": "2026-12-03",
+      "price_cents": 600
+    },
+    {
+      "id": "greece-2020-thrace-union",
+      "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
+      "searchAliases": [
+        "100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2020,
+      "feature": "thrace-union",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+      "official_feature": "100th Anniversary of the Union of Thrace with Greece",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2020-thrace-union-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 26,
+        "top": 20,
+        "right": 1220,
+        "bottom": 1231
+      },
+      "display": {
+        "width": 96.755264,
+        "left": 1.930997,
+        "top": 1.738104
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_gr_union_thrace.jpg",
+      "sha256": "60960ad388e74e32b4112e11baf15deb5920d6cd1ea691f912ce2614aa7a057c",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 0,
+          "right": 540,
+          "bottom": 540
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.28125,
+          "top": 3.28125
+        },
+        "sha256": "56ec17e39a6f8c9525eb310d476150a393e42c54b6ba0cbe0aa5a8d789232ffb"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2020-thrace-union.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2020-thrace-union-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 103,
+      "converted_on": "2026-12-03",
+      "price_cents": 500
+    },
+    {
+      "id": "greece-2022-first-greek-constitution",
+      "name": "2 Euro 200 Years from the First Greek Constitution",
+      "nameEl": "2 Ευρώ 200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
+      "searchAliases": [
+        "200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
+        "Ελλάδα"
+      ],
+      "country": "Greece",
+      "year": 2022,
+      "feature": "first-greek-constitution",
+      "colored": false,
+      "availability": "InStock",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "official_feature": "200 Years from the First Greek Constitution",
+      "official_name_verified": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/GREECE-ADDITIONS/greece-2022-first-greek-constitution-retouched.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 19,
+        "top": 19,
+        "right": 1228,
+        "bottom": 1238
+      },
+      "display": {
+        "width": 96.120283,
+        "left": 2.208137,
+        "top": 1.824882
+      },
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/0445-23r.jpg",
+      "sha256": "4812d301ff9deb6b0fdedcb8557ed2c926367dbd552d6696f595170341a317cb",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+        "pixels": [
+          540,
+          540
+        ],
+        "bounds": {
+          "left": 4,
+          "top": 3,
+          "right": 536,
+          "bottom": 538
+        },
+        "display": {
+          "width": 94.310748,
+          "left": 2.844626,
+          "top": 2.757301
+        },
+        "sha256": "150075da16033097e66e6c3f988a4fd5b0cd7a54f46337eb18fed452c062c3e7"
+      },
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/GREECE/greece-2022-first-greek-constitution.jpg",
+      "image_edit": "ai-retouched",
+      "file": "greece-2022-first-greek-constitution-retouched.png",
+      "retouch_reference": "greece-2026-academy-of-athens",
+      "retouched_on": "2026-12-02",
+      "product_id": 104,
+      "converted_on": "2026-12-03",
+      "price_cents": 350
+    }
+  ]
 }

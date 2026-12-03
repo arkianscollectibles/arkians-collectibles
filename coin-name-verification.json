@@ -80,7 +80,8 @@
       "year": 2026,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
       "official_name_verified": false,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 76
     },
     {
       "id": "greece-2026-exodus-of-missolonghi",
@@ -89,7 +90,8 @@
       "year": 2026,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
       "official_name_verified": false,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 77
     },
     {
       "id": "germany-2026-konrad-adenauer",
@@ -163,7 +165,8 @@
       "official_feature": "100 years from the birth of Mikis Theodorakis",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 78
     },
     {
       "id": "greece-2025-laskarina-bouboulina",
@@ -173,7 +176,8 @@
       "official_feature": "200 Years from the Death of Laskarina Bouboulina",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 79
     },
     {
       "id": "italy-2025-amerigo-vespucci",
@@ -273,7 +277,8 @@
       "official_feature": "150 years from the birth of Penelope Delta",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 80
     },
     {
       "id": "greece-2024-restoration-democracy",
@@ -283,7 +288,8 @@
       "official_feature": "50 years from the restoration of democracy in Greece",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 81
     },
     {
       "id": "italy-2024-rita-levi-montalcini",
@@ -463,7 +469,8 @@
       "official_feature": "200 years since the Greek Revolution",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 82
     },
     {
       "id": "latvia-2021-de-jure-recognition",
@@ -583,7 +590,8 @@
       "official_feature": "Andreas Kalvos — 150 years in memoriam",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 83
     },
     {
       "id": "slovakia-2019-milan-rastislav-stefanik",
@@ -623,7 +631,8 @@
       "official_feature": "Kostis Palamas – 75 years in memoriam",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 84
     },
     {
       "id": "greece-2018-dodecanese",
@@ -633,7 +642,8 @@
       "official_feature": "70 years since the union of the Dodecanese",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 85
     },
     {
       "id": "latvia-2018-zemgale",
@@ -703,7 +713,8 @@
       "official_feature": "60 years in memoriam of Nikos Kazantzakis",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 86
     },
     {
       "id": "greece-2017-philippi",
@@ -713,7 +724,8 @@
       "official_feature": "Archaeological site of Philippi",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 87
     },
     {
       "id": "latvia-2017-kurzeme",
@@ -853,7 +865,8 @@
       "official_feature": "150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 88
     },
     {
       "id": "netherlands-2014-double-portrait",
@@ -973,7 +986,8 @@
       "official_feature": "The Special Olympics World Summer Games — Athens 2011",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 89
     },
     {
       "id": "greece-2010-marathon",
@@ -983,7 +997,8 @@
       "official_feature": "2.500th anniversary of the Battle of Marathon",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 90
     },
     {
       "id": "belgium-2006-atomium",
@@ -1013,7 +1028,8 @@
       "official_feature": "Olympic Games in Athens 2004",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2004.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 91
     },
     {
       "id": "spain-2023-council-presidency",
@@ -1680,7 +1696,8 @@
       "year": 2007,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 92
     },
     {
       "id": "greece-2009-economic-monetary-union",
@@ -1689,7 +1706,8 @@
       "year": 2009,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 93
     },
     {
       "id": "greece-2012-euro-cash",
@@ -1698,7 +1716,8 @@
       "year": 2012,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 94
     },
     {
       "id": "greece-2013-crete-union",
@@ -1707,7 +1726,8 @@
       "year": 2013,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 95
     },
     {
       "id": "greece-2013-platos-academy",
@@ -1716,7 +1736,8 @@
       "year": 2013,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 96
     },
     {
       "id": "greece-2014-el-greco",
@@ -1725,7 +1746,8 @@
       "year": 2014,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 97
     },
     {
       "id": "greece-2015-spyros-louis",
@@ -1734,7 +1756,8 @@
       "year": 2015,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 98
     },
     {
       "id": "greece-2015-european-flag",
@@ -1743,7 +1766,8 @@
       "year": 2015,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 99
     },
     {
       "id": "greece-2016-arkadi-monastery",
@@ -1752,7 +1776,8 @@
       "year": 2016,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 100
     },
     {
       "id": "greece-2016-dimitri-mitropoulos",
@@ -1761,7 +1786,8 @@
       "year": 2016,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 101
     },
     {
       "id": "greece-2019-manolis-andronicos",
@@ -1770,7 +1796,8 @@
       "year": 2019,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 102
     },
     {
       "id": "greece-2020-thrace-union",
@@ -1779,7 +1806,8 @@
       "year": 2020,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 103
     },
     {
       "id": "greece-2022-first-greek-constitution",
@@ -1788,7 +1816,8 @@
       "year": 2022,
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
       "official_name_verified": true,
-      "kind": "photo"
+      "kind": "product",
+      "product_id": 104
     }
   ]
 }

@@ -4,8 +4,9 @@ Authoritative file: `supabase/functions/_shared/product-prices.json`.
 
 - Prices are euro cents: `100` = €1.00, `1499` = €14.99, `1999` = €19.99.
 - `shipping_cents` is the shipping charge per order (currently `300`, i.e. €3.00 for every supported destination).
-- Product IDs match `app.js`. All 67 current products are included: 37 coloured coins and 30 matching uncoloured editions. Uncoloured IDs are their coloured counterpart's ID plus 37; the 7 remaining IDs are reserved but inactive until genuine images are acquired.
-- Latest owner workbook: 31 priced name/edition rows map to 32 catalogue products (one shared Erasmus title matches two IDs). Thirty products are €10.00 and two are €14.00. The other 35 catalogue products have `availability: "OutOfStock"` and `price_cents: null`; all 104 photo-gallery entries are also unavailable. Cards/Proof remain display-only templates.
+- The catalogue now has 97 real products: 37 coloured editions, 59 uncoloured coins and the Ireland 2002 eight-coin set. IDs already assigned to products are preserved. IDs 76–104 activate 29 former Greek photo-only entries, together with the four existing Greek IDs 44, 65, 73 and 74.
+- Owner price table, 2026-12-03: all 33 Greek uncoloured commemorative €2 issues have explicit prices and are InStock. Thirty coloured products cost €10 and two cost €14 (IDs 9 and 31); coloured IDs 12, 17, 23, 27 and 35 are unavailable with no price. The Ireland set (ID 75) remains €12. Overall: 66 available products, 31 unavailable/unpriced products, plus 88 unavailable/unpriced photo-only entries. Cards/Proof remain display-only templates.
+- Duplicate rows in the supplied table are matched to the same edition. A non-blank explicit price is used when an earlier occurrence is blank. RNOT IN STOCK is interpreted as NOT IN STOCK. Country/edition distinguishes common designs; the existing two coloured Erasmus country entries both retain the supplied €10 price.
 - Stripe receives the price from the server catalogue and the quantity from the authenticated user's database cart. Request-body prices are ignored.
 
 After changing a price, run from the repository root:
@@ -42,3 +43,9 @@ deno test --lock=supabase/deno.lock --frozen supabase/functions/create-checkout-
 ```
 
 Tests use fake Supabase/Stripe clients and create no real payment sessions. Check the real integration using Stripe test mode and a separate test customer account after deployment; do not treat unit checks as proof of live Stripe payment completion. The order-verification/webhook functions were not provided and are unchanged.
+
+## Greek photo entries activated for checkout
+
+`coin-gallery.json` keeps the 29 source records under `converted_products`; they no longer appear in its display-only `images` list. Their originals and retouched image paths are preserved in the product catalogue, with `source_gallery_id` and the same framing. Old `coins.html#photo-*` links still resolve to the activated product cards. Do not copy converted records back into the gallery; this would duplicate the same coin.
+
+Before enabling the new products live, deploy the generated standalone function in Supabase → Edge Functions → create-checkout-function → Code. Then publish the matching website changes. No manual Stripe Product/Price creation is needed: the function supplies each server-authoritative amount in `price_data` when it creates a checkout session.

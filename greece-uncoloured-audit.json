@@ -10,7 +10,10 @@
       "year": 2007,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 92,
+      "price_cents": 1100,
+      "availability": "InStock"
     },
     {
       "id": "greece-2009-economic-monetary-union",
@@ -19,7 +22,10 @@
       "year": 2009,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 93,
+      "price_cents": 700,
+      "availability": "InStock"
     },
     {
       "id": "greece-2012-euro-cash",
@@ -28,7 +34,10 @@
       "year": 2012,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 94,
+      "price_cents": 1000,
+      "availability": "InStock"
     },
     {
       "id": "greece-2013-crete-union",
@@ -37,7 +46,10 @@
       "year": 2013,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 95,
+      "price_cents": 700,
+      "availability": "InStock"
     },
     {
       "id": "greece-2013-platos-academy",
@@ -46,7 +58,10 @@
       "year": 2013,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 96,
+      "price_cents": 800,
+      "availability": "InStock"
     },
     {
       "id": "greece-2014-el-greco",
@@ -55,7 +70,10 @@
       "year": 2014,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 97,
+      "price_cents": 600,
+      "availability": "InStock"
     },
     {
       "id": "greece-2015-spyros-louis",
@@ -64,7 +82,10 @@
       "year": 2015,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 98,
+      "price_cents": 550,
+      "availability": "InStock"
     },
     {
       "id": "greece-2015-european-flag",
@@ -73,7 +94,10 @@
       "year": 2015,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 99,
+      "price_cents": 700,
+      "availability": "InStock"
     },
     {
       "id": "greece-2016-arkadi-monastery",
@@ -82,7 +106,10 @@
       "year": 2016,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 100,
+      "price_cents": 650,
+      "availability": "InStock"
     },
     {
       "id": "greece-2016-dimitri-mitropoulos",
@@ -91,7 +118,10 @@
       "year": 2016,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 101,
+      "price_cents": 600,
+      "availability": "InStock"
     },
     {
       "id": "greece-2019-manolis-andronicos",
@@ -100,7 +130,10 @@
       "year": 2019,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 102,
+      "price_cents": 600,
+      "availability": "InStock"
     },
     {
       "id": "greece-2020-thrace-union",
@@ -109,7 +142,10 @@
       "year": 2020,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 103,
+      "price_cents": 500,
+      "availability": "InStock"
     },
     {
       "id": "greece-2022-first-greek-constitution",
@@ -118,207 +154,342 @@
       "year": 2022,
       "image_status": "ai-retouched-from-official-source",
       "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
-      "retouched_on": "2026-12-02"
+      "retouched_on": "2026-12-02",
+      "product_id": 104,
+      "price_cents": 350,
+      "availability": "InStock"
     }
   ],
   "catalogue": [
     {
-      "id": "greece-2004-athens-olympics",
+      "id": 91,
+      "feature": "athens-olympics",
       "name": "2 Euro Olympic Games in Athens 2004",
+      "nameEl": "2 Ευρώ Ολυμπιακοί Αγώνες Αθήνα 2004",
       "year": 2004,
-      "kind": "gallery"
+      "price_cents": 700,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2004-athens-olympics"
     },
     {
-      "id": "greece-2007-treaty-of-rome",
+      "id": 92,
+      "feature": "treaty-of-rome",
       "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
       "year": 2007,
-      "kind": "gallery"
+      "price_cents": 1100,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2007-treaty-of-rome"
     },
     {
-      "id": "greece-2009-economic-monetary-union",
+      "id": 93,
+      "feature": "economic-monetary-union",
       "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
       "year": 2009,
-      "kind": "gallery"
+      "price_cents": 700,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2009-economic-monetary-union"
     },
     {
-      "id": "greece-2010-marathon",
-      "name": "2 Euro 2.500th anniversary of the Battle of Marathon",
+      "id": 90,
+      "feature": "marathon",
+      "name": "2 Euro 2500th Anniversary of the Battle of Marathon",
+      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη του Μαραθώνα",
       "year": 2010,
-      "kind": "gallery"
+      "price_cents": 700,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2010-marathon"
     },
     {
-      "id": "greece-2011-special-olympics",
+      "id": 89,
+      "feature": "special-olympics",
       "name": "2 Euro The Special Olympics World Summer Games — Athens 2011",
+      "nameEl": "2 Ευρώ Παγκόσμιοι Θερινοί Αγώνες Σπέσιαλ Ολύμπικς — Αθήνα 2011",
       "year": 2011,
-      "kind": "gallery"
+      "price_cents": 500,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2011-special-olympics"
     },
     {
-      "id": "greece-2012-euro-cash",
+      "id": 94,
+      "feature": "euro-cash",
       "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
       "year": 2012,
-      "kind": "gallery"
+      "price_cents": 1000,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2012-euro-cash"
     },
     {
-      "id": "greece-2013-crete-union",
+      "id": 95,
+      "feature": "crete-union",
       "name": "2 Euro 100th Anniversary of the Union of Crete with Greece",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Κρήτης με την Ελλάδα",
       "year": 2013,
-      "kind": "gallery"
+      "price_cents": 700,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2013-crete-union"
     },
     {
-      "id": "greece-2013-platos-academy",
+      "id": 96,
+      "feature": "platos-academy",
       "name": "2 Euro 2400th Anniversary of the Founding of Plato’s Academy",
+      "nameEl": "2 Ευρώ 2400 χρόνια από την ίδρυση της Ακαδημίας Πλάτωνος",
       "year": 2013,
-      "kind": "gallery"
+      "price_cents": 800,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2013-platos-academy"
     },
     {
-      "id": "greece-2014-el-greco",
-      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
-      "year": 2014,
-      "kind": "gallery"
-    },
-    {
-      "id": "greece-2014-ionian-islands",
+      "id": 88,
+      "feature": "ionian-islands",
       "name": "2 Euro 150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
+      "nameEl": "2 Ευρώ 150 χρόνια από την ένωση των Επτανήσων με την Ελλάδα (1864–2014)",
       "year": 2014,
-      "kind": "gallery"
+      "price_cents": 650,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2014-ionian-islands"
     },
     {
-      "id": "greece-2015-european-flag",
-      "name": "2 Euro 30th Anniversary of the European Flag",
-      "year": 2015,
-      "kind": "gallery"
+      "id": 97,
+      "feature": "el-greco",
+      "name": "2 Euro 400th Anniversary of the Death of Domenikos Theotokopoulos (El Greco)",
+      "nameEl": "2 Ευρώ 400 χρόνια από τον θάνατο του Δομήνικου Θεοτοκόπουλου (Ελ Γκρέκο)",
+      "year": 2014,
+      "price_cents": 600,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2014-el-greco"
     },
     {
-      "id": "greece-2015-spyros-louis",
+      "id": 98,
+      "feature": "spyros-louis",
       "name": "2 Euro 75 Years in Memoriam of Spyros Louis",
+      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Σπύρου Λούη",
       "year": 2015,
-      "kind": "gallery"
+      "price_cents": 550,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2015-spyros-louis"
     },
     {
-      "id": "greece-2016-arkadi-monastery",
+      "id": 99,
+      "feature": "european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+      "year": 2015,
+      "price_cents": 700,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2015-european-flag"
+    },
+    {
+      "id": 100,
+      "feature": "arkadi-monastery",
       "name": "2 Euro 150th Anniversary of the Arkadi Monastery Torching",
+      "nameEl": "2 Ευρώ 150 χρόνια από το Ολοκαύτωμα της Μονής Αρκαδίου",
       "year": 2016,
-      "kind": "gallery"
+      "price_cents": 650,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2016-arkadi-monastery"
     },
     {
-      "id": "greece-2016-dimitri-mitropoulos",
+      "id": 101,
+      "feature": "dimitri-mitropoulos",
       "name": "2 Euro 120th Anniversary of the Birth of Dimitri Mitropoulos",
+      "nameEl": "2 Ευρώ 120 χρόνια από τη γέννηση του Δημήτρη Μητρόπουλου",
       "year": 2016,
-      "kind": "gallery"
+      "price_cents": 600,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2016-dimitri-mitropoulos"
     },
     {
-      "id": "greece-2017-nikos-kazantzakis",
+      "id": 86,
+      "feature": "nikos-kazantzakis",
       "name": "2 Euro 60 years in memoriam of Nikos Kazantzakis",
+      "nameEl": "2 Ευρώ 60 χρόνια από τον θάνατο του Νίκου Καζαντζάκη",
       "year": 2017,
-      "kind": "gallery"
+      "price_cents": 550,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2017-nikos-kazantzakis"
     },
     {
-      "id": "greece-2017-philippi",
+      "id": 87,
+      "feature": "philippi",
       "name": "2 Euro Archaeological site of Philippi",
+      "nameEl": "2 Ευρώ Αρχαιολογικός χώρος Φιλίππων",
       "year": 2017,
-      "kind": "gallery"
+      "price_cents": 550,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2017-philippi"
     },
     {
-      "id": "greece-2018-dodecanese",
-      "name": "2 Euro 70 years since the union of the Dodecanese",
-      "year": 2018,
-      "kind": "gallery"
-    },
-    {
-      "id": "greece-2018-kostis-palamas",
+      "id": 84,
+      "feature": "kostis-palamas",
       "name": "2 Euro Kostis Palamas – 75 years in memoriam",
+      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Κωστή Παλαμά",
       "year": 2018,
-      "kind": "gallery"
+      "price_cents": 550,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2018-kostis-palamas"
     },
     {
-      "id": "greece-2019-andreas-kalvos",
+      "id": 85,
+      "feature": "dodecanese",
+      "name": "2 Euro 70 years since the union of the Dodecanese",
+      "nameEl": "2 Ευρώ 70 χρόνια από την ενσωμάτωση των Δωδεκανήσων",
+      "year": 2018,
+      "price_cents": 550,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2018-dodecanese"
+    },
+    {
+      "id": 83,
+      "feature": "andreas-kalvos",
       "name": "2 Euro Andreas Kalvos — 150 years in memoriam",
+      "nameEl": "2 Ευρώ 150 χρόνια από τον θάνατο του Ανδρέα Κάλβου",
       "year": 2019,
-      "kind": "gallery"
+      "price_cents": 450,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2019-andreas-kalvos"
     },
     {
-      "id": "greece-2019-manolis-andronicos",
+      "id": 102,
+      "feature": "manolis-andronicos",
       "name": "2 Euro Centenary of the Birth of Manolis Andronicos",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μανόλη Ανδρόνικου",
       "year": 2019,
-      "kind": "gallery"
+      "price_cents": 600,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2019-manolis-andronicos"
     },
     {
-      "id": "73",
+      "id": 73,
+      "feature": "thermopylae",
       "name": "2 Euro 2 500 years since the Battle of Thermopylae",
+      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη των Θερμοπυλών",
       "year": 2020,
-      "kind": "product"
+      "price_cents": 450,
+      "availability": "InStock",
+      "source_gallery_id": null
     },
     {
-      "id": "greece-2020-thrace-union",
+      "id": 103,
+      "feature": "thrace-union",
       "name": "2 Euro 100th Anniversary of the Union of Thrace with Greece",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ένωση της Θράκης με την Ελλάδα",
       "year": 2020,
-      "kind": "gallery"
+      "price_cents": 500,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2020-thrace-union"
     },
     {
-      "id": "greece-2021-greek-revolution",
+      "id": 82,
+      "feature": "greek-revolution",
       "name": "2 Euro 200 years since the Greek Revolution",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Ελληνική Επανάσταση",
       "year": 2021,
-      "kind": "gallery"
+      "price_cents": 380,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2021-greek-revolution"
     },
     {
-      "id": "74",
+      "id": 74,
+      "feature": "erasmus",
       "name": "2 Euro 35 years of the Erasmus programme",
+      "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
       "year": 2022,
-      "kind": "product"
+      "price_cents": 350,
+      "availability": "InStock",
+      "source_gallery_id": null
     },
     {
-      "id": "greece-2022-first-greek-constitution",
+      "id": 104,
+      "feature": "first-greek-constitution",
       "name": "2 Euro 200 Years from the First Greek Constitution",
+      "nameEl": "2 Ευρώ 200 χρόνια από το πρώτο ελληνικό Σύνταγμα",
       "year": 2022,
-      "kind": "gallery"
+      "price_cents": 350,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2022-first-greek-constitution"
     },
     {
-      "id": "44",
+      "id": 44,
+      "feature": "maria-callas",
       "name": "2 Euro 100 years from the birth of Maria Callas",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση της Μαρίας Κάλλας",
       "year": 2023,
-      "kind": "product"
+      "price_cents": 300,
+      "availability": "InStock",
+      "source_gallery_id": null
     },
     {
-      "id": "65",
+      "id": 65,
+      "feature": "caratheodory",
       "name": "2 Euro 150 years from the birth of Constantin Carathéodory",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Κωνσταντίνου Καραθεοδωρή",
       "year": 2023,
-      "kind": "product"
+      "price_cents": 300,
+      "availability": "InStock",
+      "source_gallery_id": null
     },
     {
-      "id": "greece-2024-penelope-delta",
+      "id": 80,
+      "feature": "penelope-delta",
       "name": "2 Euro 150 years from the birth of Penelope Delta",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση της Πηνελόπης Δέλτα",
       "year": 2024,
-      "kind": "gallery"
+      "price_cents": 300,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2024-penelope-delta"
     },
     {
-      "id": "greece-2024-restoration-democracy",
+      "id": 81,
+      "feature": "restoration-democracy",
       "name": "2 Euro 50 years from the restoration of democracy in Greece",
+      "nameEl": "2 Ευρώ 50 χρόνια από την αποκατάσταση της Δημοκρατίας στην Ελλάδα",
       "year": 2024,
-      "kind": "gallery"
+      "price_cents": 300,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2024-restoration-democracy"
     },
     {
-      "id": "greece-2025-laskarina-bouboulina",
-      "name": "2 Euro 200 Years from the Death of Laskarina Bouboulina",
-      "year": 2025,
-      "kind": "gallery"
-    },
-    {
-      "id": "greece-2025-mikis-theodorakis",
+      "id": 78,
+      "feature": "mikis-theodorakis",
       "name": "2 Euro 100 years from the birth of Mikis Theodorakis",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκη Θεοδωράκη",
       "year": 2025,
-      "kind": "gallery"
+      "price_cents": 300,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2025-mikis-theodorakis"
     },
     {
-      "id": "greece-2026-academy-of-athens",
+      "id": 79,
+      "feature": "laskarina-bouboulina",
+      "name": "2 Euro 200 Years from the Death of Laskarina Bouboulina",
+      "nameEl": "2 Ευρώ 200 χρόνια από τον θάνατο της Λασκαρίνας Μπουμπουλίνας",
+      "year": 2025,
+      "price_cents": 300,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2025-laskarina-bouboulina"
+    },
+    {
+      "id": 76,
+      "feature": "academy-of-athens",
       "name": "2 Euro Academy of Athens",
+      "nameEl": "2 Ευρώ Ακαδημία Αθηνών",
       "year": 2026,
-      "kind": "gallery"
+      "price_cents": 250,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2026-academy-of-athens"
     },
     {
-      "id": "greece-2026-exodus-of-missolonghi",
+      "id": 77,
+      "feature": "exodus-of-missolonghi",
       "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Έξοδο του Μεσολογγίου",
       "year": 2026,
-      "kind": "gallery"
+      "price_cents": 250,
+      "availability": "InStock",
+      "source_gallery_id": "greece-2026-exodus-of-missolonghi"
     }
   ],
   "common_issue_source": "https://mint.bankofgreece.gr/el/sullektes",
@@ -346,5 +517,6 @@
     "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
     "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
     "https://minfin.gov.gr/en/fiscal-policy/numismatic-programme/numismatic-programme-2026/"
-  ]
+  ],
+  "prices_updated_on": "2026-12-03"
 }
