@@ -10,6 +10,33 @@
   };
   let language = storedLanguage();
   let queued = false;
+  // Product names have their own bilingual data; never translate them by guessing
+  // or changing the canonical English name used by the server catalogue.
+  const escapeNameAttribute = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  window.arkiansProductName = (product, lang = document.documentElement.lang) =>
+    lang === 'el' ? product.nameEl || product.name : product.name;
+  window.arkiansProductNameAttributes = (product, target = 'textContent') =>
+    `data-product-name-en="${escapeNameAttribute(product.name)}" data-product-name-el="${escapeNameAttribute(product.nameEl || product.name)}" data-product-name-target="${target}"`;
+  window.arkiansBindProductName = (element, product, target = 'textContent') => {
+    element.dataset.productNameEn = product.name;
+    element.dataset.productNameEl = product.nameEl || product.name;
+    element.dataset.productNameTarget = target;
+    const value = window.arkiansProductName(product);
+    if (target === 'textContent') element.textContent = value;
+    else element.setAttribute(target, value);
+  };
+  function translateProductNames(root) {
+    root.querySelectorAll('[data-product-name-en]').forEach(element => {
+      const value = language === 'el' ? element.dataset.productNameEl : element.dataset.productNameEn;
+      const target = element.dataset.productNameTarget || 'textContent';
+      if (target === 'textContent') {
+        if (element.textContent !== value) element.textContent = value;
+        const card = element.closest('.coin-card');
+        if (card && element.closest('.coin-card-title')) card.dataset.sortName = value;
+      } else if (['alt', 'aria-label'].includes(target) && element.getAttribute(target) !== value) element.setAttribute(target, value);
+    });
+  }
+
   const originalTitle = document.title;
   function translateRawText(strings) {
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -61,6 +88,7 @@
     }
     translateRawText(strings);
     if (document.documentElement.lang !== language) document.documentElement.lang = language;
+    translateProductNames(root);
     document.querySelectorAll('.language-option').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.language === language));
     });

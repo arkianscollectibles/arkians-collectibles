@@ -27,8 +27,8 @@
     PreSale: ['product_pre_sale', 'Available for pre-sale', 'Διαθέσιμο για προπώληση'],
   };
   const onlineOffers = new Set(['InStock', 'LimitedAvailability', 'OnlineOnly', 'BackOrder', 'PreOrder', 'PreSale']);
-  const name = product => `${product.name} (${product.colored === false ? 'Uncoloured' : 'Coloured'})`;
-  const description = product => product.description ||
+  const name = (product, language = 'en') => `${language === 'el' ? product.nameEl || product.name : product.name} (${language === 'el' ? (product.colored === false ? 'Μη έγχρωμο' : 'Έγχρωμο') : (product.colored === false ? 'Uncoloured' : 'Coloured')})`;
+  const description = (product, language = 'en') => language === 'el' && product.descriptionEl ? product.descriptionEl : product.description ||
     `A collectible ${product.colored === false ? 'uncoloured' : 'coloured'} €2 coin from ${product.country}, issued in ${product.year}.`;
   const title = product => `${name(product)} | ${brand}`;
   const url = id => {

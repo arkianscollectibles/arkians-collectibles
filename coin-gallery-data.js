@@ -3,6 +3,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2026-ivan-cankar",
     "name": "2 Euro Ivan Cankar",
+    "nameEl": "2 Ευρώ Ίβαν Τσάνκαρ",
     "country": "Slovenia",
     "year": 2026,
     "colored": false,
@@ -23,6 +24,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2026-european-football-championship",
     "name": "2 Euro European Football Championship",
+    "nameEl": "2 Ευρώ Ευρωπαϊκό Πρωτάθλημα Ποδοσφαίρου",
     "country": "Slovakia",
     "year": 2026,
     "colored": false,
@@ -43,6 +45,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2026-trencin",
     "name": "2 Euro Trenčín - European Capital of Culture",
+    "nameEl": "2 Ευρώ Τρέντσιν — Πολιτιστική Πρωτεύουσα της Ευρώπης",
     "country": "Slovakia",
     "year": 2026,
     "colored": false,
@@ -63,6 +66,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2026-rotary",
     "name": "2 Euro Rotary",
+    "nameEl": "2 Ευρώ Ρόταρυ",
     "country": "Portugal",
     "year": 2026,
     "colored": false,
@@ -83,6 +87,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "lithuania-2026-energy-independence",
     "name": "2 Euro Energy Independence",
+    "nameEl": "2 Ευρώ Ενεργειακή ανεξαρτησία",
     "country": "Lithuania",
     "year": 2026,
     "colored": false,
@@ -103,6 +108,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "ireland-2026-council-presidency",
     "name": "2 Euro Ireland Presidency of the Council of the EU",
+    "nameEl": "2 Ευρώ Ιρλανδική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
     "country": "Ireland",
     "year": 2026,
     "colored": false,
@@ -123,6 +129,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "italy-2026-carlo-collodi-pinocchio",
     "name": "2 Euro Carlo Collodi - Pinocchio",
+    "nameEl": "2 Ευρώ Κάρλο Κολόντι — Πινόκιο",
     "country": "Italy",
     "year": 2026,
     "colored": false,
@@ -141,6 +148,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "italy-2026-saint-francis-of-assisi",
     "name": "2 Euro Saint Francis of Assisi",
+    "nameEl": "2 Ευρώ Άγιος Φραγκίσκος της Ασίζης",
     "country": "Italy",
     "year": 2026,
     "colored": false,
@@ -161,6 +169,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2026-academy-of-athens",
     "name": "2 Euro Academy of Athens",
+    "nameEl": "2 Ευρώ Ακαδημία Αθηνών",
     "country": "Greece",
     "year": 2026,
     "colored": false,
@@ -181,6 +190,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2026-exodus-of-missolonghi",
     "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
+    "nameEl": "2 Ευρώ 200 χρόνια από την Έξοδο του Μεσολογγίου",
     "country": "Greece",
     "year": 2026,
     "colored": false,
@@ -201,6 +211,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "germany-2026-konrad-adenauer",
     "name": "2 Euro Konrad Adenauer",
+    "nameEl": "2 Ευρώ Κόνραντ Αντενάουερ",
     "country": "Germany",
     "year": 2026,
     "colored": false,
@@ -221,6 +232,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "estonia-2026-sipsik",
     "name": "2 Euro Sipsik",
+    "nameEl": "2 Ευρώ Σίπσικ",
     "country": "Estonia",
     "year": 2026,
     "colored": false,
@@ -241,6 +253,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "cyprus-2026-council-presidency",
     "name": "2 Euro Cyprus Presidency of the Council of the EU",
+    "nameEl": "2 Ευρώ Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
     "country": "Cyprus",
     "year": 2026,
     "colored": false,
@@ -261,6 +274,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "croatia-2026-croatian-radiotelevision",
     "name": "2 Euro Croatian Radiotelevision",
+    "nameEl": "2 Ευρώ Κροατική Ραδιοτηλεόραση",
     "country": "Croatia",
     "year": 2026,
     "colored": false,
@@ -281,6 +295,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2026-monastery-of-poblet",
     "name": "2 Euro Monastery of Poblet",
+    "nameEl": "2 Ευρώ Μονή Πομπλέτ",
     "country": "Spain",
     "year": 2026,
     "colored": false,
@@ -301,6 +316,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "belgium-2026-belgian-railways",
     "name": "2 Euro Belgian Railways",
+    "nameEl": "2 Ευρώ Βελγικοί Σιδηρόδρομοι",
     "country": "Belgium",
     "year": 2026,
     "colored": false,
@@ -321,6 +337,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "croatia-2025-king-tomislav",
     "name": "2 Euro The 1100th anniversary of the Croatian Kingdom and coronation of King Tomislav",
+    "nameEl": "2 Ευρώ 1100 χρόνια του Βασιλείου της Κροατίας και της στέψης του βασιλιά Τόμισλαβ",
     "searchAliases": [
       "2 Euro 1100th anniversary of the coronation of King Tomislav"
     ],
@@ -344,6 +361,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2025-mikis-theodorakis",
     "name": "2 Euro 100 years from the birth of Mikis Theodorakis",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκη Θεοδωράκη",
     "searchAliases": [
       "2 Euro 100th anniversary of the birth of Mikis Theodorakis"
     ],
@@ -367,6 +385,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2025-laskarina-bouboulina",
     "name": "2 Euro 200 Years from the Death of Laskarina Bouboulina",
+    "nameEl": "2 Ευρώ 200 χρόνια από τον θάνατο της Λασκαρίνας Μπουμπουλίνας",
     "searchAliases": [
       "2 Euro 200th anniversary of the death of Laskarina Bouboulina"
     ],
@@ -389,9 +408,11 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "italy-2025-amerigo-vespucci",
-    "name": "2 Euro Amerigo Vespucci Tour Mondiale 2023-2025",
+    "name": "2 Euro Amerigo Vespucci World Tour 2023–2025",
+    "nameEl": "2 Ευρώ Παγκόσμιος περίπλους του Αμέρικο Βεσπούτσι 2023–2025",
     "searchAliases": [
-      "2 Euro Amerigo Vespucci"
+      "2 Euro Amerigo Vespucci",
+      "2 Euro Amerigo Vespucci Tour Mondiale 2023-2025"
     ],
     "country": "Italy",
     "year": 2025,
@@ -413,6 +434,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "italy-2025-jubilee",
     "name": "2 Euro Jubilee 2025",
+    "nameEl": "2 Ευρώ Ιωβηλαίο 2025",
     "country": "Italy",
     "year": 2025,
     "colored": false,
@@ -433,6 +455,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "latvia-2025-selija",
     "name": "2 Euro Sēlija",
+    "nameEl": "2 Ευρώ Σελία",
     "country": "Latvia",
     "year": 2025,
     "colored": false,
@@ -453,6 +476,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "lithuania-2025-national-defence",
     "name": "2 Euro Defence",
+    "nameEl": "2 Ευρώ Άμυνα",
     "searchAliases": [
       "2 Euro National defence"
     ],
@@ -475,9 +499,11 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "lithuania-2025-lithuania-minor",
-    "name": "2 Euro Lithuanian Ethnographic Regions – Lithuanian Minor",
+    "name": "2 Euro Lithuanian Ethnographic Regions — Lithuania Minor",
+    "nameEl": "2 Ευρώ Εθνογραφικές περιοχές της Λιθουανίας — Μικρή Λιθουανία",
     "searchAliases": [
-      "2 Euro Lithuania Minor"
+      "2 Euro Lithuania Minor",
+      "2 Euro Lithuanian Ethnographic Regions – Lithuanian Minor"
     ],
     "country": "Lithuania",
     "year": 2025,
@@ -499,6 +525,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2025-miki-muster",
     "name": "2 Euro The 100th anniversary of birth of Miki Muster",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκι Μούστερ",
     "searchAliases": [
       "2 Euro 100th anniversary of the birth of Miki Muster"
     ],
@@ -520,6 +547,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2025-salamanca",
     "name": "2 Euro The recognition of Salamanca as a UNESCO World Heritage Site",
+    "nameEl": "2 Ευρώ Σαλαμάνκα — Μνημείο Παγκόσμιας Κληρονομιάς της ΟΥΝΕΣΚΟ",
     "searchAliases": [
       "2 Euro Old City of Salamanca"
     ],
@@ -543,6 +571,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "belgium-2024-fight-against-cancer",
     "name": "2 Euro Fight against cancer in Belgium",
+    "nameEl": "2 Ευρώ Καταπολέμηση του καρκίνου στο Βέλγιο",
     "searchAliases": [
       "2 Euro Fight against cancer"
     ],
@@ -566,6 +595,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "france-2024-paris-olympics",
     "name": "2 Euro The Eiffel Tower",
+    "nameEl": "2 Ευρώ Πύργος του Άιφελ",
     "searchAliases": [
       "2 Euro Paris 2024 Olympic and Paralympic Games"
     ],
@@ -589,6 +619,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2024-penelope-delta",
     "name": "2 Euro 150 years from the birth of Penelope Delta",
+    "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση της Πηνελόπης Δέλτα",
     "searchAliases": [
       "2 Euro 150th anniversary of the birth of Penelope Delta"
     ],
@@ -612,6 +643,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2024-restoration-democracy",
     "name": "2 Euro 50 years from the restoration of democracy in Greece",
+    "nameEl": "2 Ευρώ 50 χρόνια από την αποκατάσταση της Δημοκρατίας στην Ελλάδα",
     "searchAliases": [
       "2 Euro 50th anniversary of the restoration of democracy"
     ],
@@ -635,6 +667,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "italy-2024-rita-levi-montalcini",
     "name": "2 Euro Rita Levi-Montalcini",
+    "nameEl": "2 Ευρώ Ρίτα Λέβι-Μονταλτσίνι",
     "country": "Italy",
     "year": 2024,
     "colored": false,
@@ -655,6 +688,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "italy-2024-guardia-di-finanza",
     "name": "2 Euro The 250th anniversary of the foundation of the Guardia di Finanza Corps",
+    "nameEl": "2 Ευρώ 250 χρόνια από την ίδρυση της Ιταλικής Οικονομικής Αστυνομίας",
     "searchAliases": [
       "2 Euro 250th anniversary of the Guardia di Finanza"
     ],
@@ -678,6 +712,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "lithuania-2024-straw-gardens",
     "name": "2 Euro Lithuanian tradition of straw gardens inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity",
+    "nameEl": "2 Ευρώ Λιθουανικοί αχυρένιοι κήποι — Άυλη Πολιτιστική Κληρονομιά της ΟΥΝΕΣΚΟ",
     "searchAliases": [
       "2 Euro Straw gardens"
     ],
@@ -701,6 +736,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2024-carnation-revolution",
     "name": "2 Euro The 50th anniversary of the 25th of April 1974",
+    "nameEl": "2 Ευρώ 50 χρόνια από την 25η Απριλίου 1974",
     "searchAliases": [
       "2 Euro 50th anniversary of the Carnation Revolution"
     ],
@@ -724,6 +760,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2024-paris-olympics",
     "name": "2 Euro Portugal’s participation in the 33rd Olympic Games",
+    "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους 33ους Ολυμπιακούς Αγώνες",
     "searchAliases": [
       "2 Euro Portuguese participation in the 2024 Olympic Games"
     ],
@@ -747,6 +784,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2024-national-university-library",
     "name": "2 Euro 250 years of National and University Library (Narodna in univerzitetna knjižnica)",
+    "nameEl": "2 Ευρώ 250 χρόνια της Εθνικής και Πανεπιστημιακής Βιβλιοθήκης της Σλοβενίας",
     "searchAliases": [
       "2 Euro 250th anniversary of the National and University Library"
     ],
@@ -770,6 +808,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "cyprus-2023-central-bank",
     "name": "2 Euro The 60th anniversary of the foundation of the Central Bank of Cyprus",
+    "nameEl": "2 Ευρώ 60 χρόνια από την ίδρυση της Κεντρικής Τράπεζας της Κύπρου",
     "searchAliases": [
       "2 Euro 60th anniversary of the Central Bank of Cyprus"
     ],
@@ -793,6 +832,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "estonia-2023-barn-swallow",
     "name": "2 Euro Estonian national bird – the barn swallow",
+    "nameEl": "2 Ευρώ Σταβλοχελίδονο — Το εθνικό πτηνό της Εσθονίας",
     "searchAliases": [
       "2 Euro The barn swallow – Estonia's national bird"
     ],
@@ -816,6 +856,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "italy-2023-air-force",
     "name": "2 Euro The 100th anniversary of the Air Force",
+    "nameEl": "2 Ευρώ 100 χρόνια της Ιταλικής Πολεμικής Αεροπορίας",
     "searchAliases": [
       "2 Euro 100th anniversary of the Italian Air Force"
     ],
@@ -839,6 +880,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "lithuania-2023-together-with-ukraine",
     "name": "2 Euro Together with Ukraine",
+    "nameEl": "2 Ευρώ Μαζί με την Ουκρανία",
     "country": "Lithuania",
     "year": 2023,
     "colored": false,
@@ -859,6 +901,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2023-peace",
     "name": "2 Euro Peace",
+    "nameEl": "2 Ευρώ Ειρήνη",
     "country": "Portugal",
     "year": 2023,
     "colored": false,
@@ -879,6 +922,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2023-world-youth-day",
     "name": "2 Euro World Youth Day",
+    "nameEl": "2 Ευρώ Παγκόσμια Ημέρα Νεολαίας",
     "searchAliases": [
       "2 Euro World Youth Day Lisbon 2023"
     ],
@@ -902,6 +946,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2023-blood-transfusion",
     "name": "2 Euro The 100th anniversary of the first blood transfusion in Slovakia",
+    "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη μετάγγιση αίματος στη Σλοβακία",
     "searchAliases": [
       "2 Euro 100th anniversary of the first blood transfusion in Slovakia"
     ],
@@ -925,6 +970,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2023-josip-plemelj",
     "name": "2 Euro The 150th anniversary of the birth of Josip Plemelj (mathematician and astronomer)",
+    "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Γιόσιπ Πλέμελι, μαθηματικού και αστρονόμου",
     "searchAliases": [
       "2 Euro 150th anniversary of the birth of Josip Plemelj"
     ],
@@ -948,6 +994,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2023-caceres",
     "name": "2 Euro UNESCO: Cáceres",
+    "nameEl": "2 Ευρώ ΟΥΝΕΣΚΟ — Κάθερες",
     "searchAliases": [
       "2 Euro Old Town of Cáceres"
     ],
@@ -971,6 +1018,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "austria-2022-erasmus",
     "name": "2 Euro 35 years of the Erasmus programme",
+    "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
     "country": "Austria",
     "year": 2022,
     "colored": false,
@@ -991,6 +1039,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "belgium-2021-belgium-luxembourg-union",
     "name": "2 Euro The 100th anniversary of the constitution of the Belgium-Luxembourg Economic Union (BLEU)",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη σύσταση της Οικονομικής Ένωσης Βελγίου–Λουξεμβούργου",
     "searchAliases": [
       "2 Euro 100th anniversary of the Belgium–Luxembourg Economic Union"
     ],
@@ -1014,6 +1063,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2021-greek-revolution",
     "name": "2 Euro 200 years since the Greek Revolution",
+    "nameEl": "2 Ευρώ 200 χρόνια από την Ελληνική Επανάσταση",
     "searchAliases": [
       "2 Euro 200th anniversary of the Greek Revolution"
     ],
@@ -1037,6 +1087,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "latvia-2021-de-jure-recognition",
     "name": "2 Euro The 100th anniversary of Latvia’s international recognition de iure",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη διεθνή νομική αναγνώριση της Λετονίας",
     "searchAliases": [
       "2 Euro 100th anniversary of Latvia's de jure recognition"
     ],
@@ -1060,6 +1111,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "monaco-2021-princely-wedding",
     "name": "2 Euro 10th anniversary of the marriage of Prince Albert II and Princess Charlene",
+    "nameEl": "2 Ευρώ 10 χρόνια από τον γάμο του πρίγκιπα Αλβέρτου Β΄ και της πριγκίπισσας Σαρλίν",
     "searchAliases": [
       "2 Euro 10th anniversary of the wedding of Prince Albert II and Princess Charlene"
     ],
@@ -1083,6 +1135,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2021-tokyo-olympics",
     "name": "2 Euro Portugal’s participation in the 2020 Tokyo Olympics",
+    "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους Ολυμπιακούς Αγώνες του Τόκιο 2020",
     "searchAliases": [
       "2 Euro Portuguese participation in the Tokyo Olympic Games"
     ],
@@ -1106,6 +1159,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2021-alexander-dubcek",
     "name": "2 Euro The 100th anniversary of the birth of Alexander Dubček",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Αλεξάντερ Ντούμπτσεκ",
     "searchAliases": [
       "2 Euro 100th anniversary of the birth of Alexander Dubček"
     ],
@@ -1129,6 +1183,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "estonia-2020-antarctica",
     "name": "2 Euro The bicentenary of the discovery of Antarctica",
+    "nameEl": "2 Ευρώ 200 χρόνια από την ανακάλυψη της Ανταρκτικής",
     "searchAliases": [
       "2 Euro 200th anniversary of the discovery of Antarctica"
     ],
@@ -1152,6 +1207,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "france-2020-charles-de-gaulle",
     "name": "2 Euro Charles de Gaulle",
+    "nameEl": "2 Ευρώ Σαρλ ντε Γκωλ",
     "country": "France",
     "year": 2020,
     "colored": false,
@@ -1172,6 +1228,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "latvia-2020-latgalian-ceramics",
     "name": "2 Euro Latgalian ceramics",
+    "nameEl": "2 Ευρώ Κεραμική της Λατγαλίας",
     "country": "Latvia",
     "year": 2020,
     "colored": false,
@@ -1192,6 +1249,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2020-united-nations",
     "name": "2 Euro 75th anniversary of the United Nations",
+    "nameEl": "2 Ευρώ 75 χρόνια των Ηνωμένων Εθνών",
     "country": "Portugal",
     "year": 2020,
     "colored": false,
@@ -1212,6 +1270,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2020-oecd",
     "name": "2 Euro 20th anniversary of Slovakia’s accession to the Organisation for Economic Co-operation and Development (OECD)",
+    "nameEl": "2 Ευρώ 20 χρόνια από την ένταξη της Σλοβακίας στον Οργανισμό Οικονομικής Συνεργασίας και Ανάπτυξης",
     "searchAliases": [
       "2 Euro 20th anniversary of Slovakia's accession to the OECD"
     ],
@@ -1235,6 +1294,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2020-aragon-mudejar",
     "name": "2 Euro UNESCO’s World Cultural and Natural Heritage Sites – Aragón and the Aragonese Mudejar architecture",
+    "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Αραγονία και αρχιτεκτονική Μουδέχαρ",
     "searchAliases": [
       "2 Euro Mudéjar architecture of Aragon"
     ],
@@ -1258,6 +1318,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "estonia-2019-song-celebration",
     "name": "2 Euro Song Festival’s 150-year anniversary",
+    "nameEl": "2 Ευρώ 150 χρόνια του Φεστιβάλ Τραγουδιού της Εσθονίας",
     "searchAliases": [
       "2 Euro 150th anniversary of the Estonian Song Celebration"
     ],
@@ -1281,6 +1342,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2019-andreas-kalvos",
     "name": "2 Euro Andreas Kalvos — 150 years in memoriam",
+    "nameEl": "2 Ευρώ 150 χρόνια από τον θάνατο του Ανδρέα Κάλβου",
     "searchAliases": [
       "2 Euro 150th anniversary of the death of Andreas Kalvos"
     ],
@@ -1304,6 +1366,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2019-milan-rastislav-stefanik",
     "name": "2 Euro The 100th anniversary of the death of Milan Rastislav Štefánik",
+    "nameEl": "2 Ευρώ 100 χρόνια από τον θάνατο του Μίλαν Ράστισλαβ Στέφανικ",
     "searchAliases": [
       "2 Euro 100th anniversary of the death of Milan Rastislav Štefánik"
     ],
@@ -1327,6 +1390,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2019-avila",
     "name": "2 Euro Unesco’s World Cultural and Natural Heritage Sites — the old town of Avila and its churches outside the walls",
+    "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Παλιά πόλη της Άβιλα και εκκλησίες εκτός των τειχών",
     "searchAliases": [
       "2 Euro Old Town of Ávila"
     ],
@@ -1350,6 +1414,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "estonia-2018-estonian-republic",
     "name": "2 Euro The centennial of the independence of Estonia",
+    "nameEl": "2 Ευρώ 100 χρόνια από την ανεξαρτησία της Εσθονίας",
     "searchAliases": [
       "2 Euro 100th anniversary of the Republic of Estonia"
     ],
@@ -1373,6 +1438,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2018-kostis-palamas",
     "name": "2 Euro Kostis Palamas – 75 years in memoriam",
+    "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Κωστή Παλαμά",
     "searchAliases": [
       "2 Euro 75th anniversary of the death of Kostis Palamas"
     ],
@@ -1396,6 +1462,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2018-dodecanese",
     "name": "2 Euro 70 years since the union of the Dodecanese",
+    "nameEl": "2 Ευρώ 70 χρόνια από την ενσωμάτωση των Δωδεκανήσων",
     "searchAliases": [
       "2 Euro 70th anniversary of the union of the Dodecanese with Greece"
     ],
@@ -1419,6 +1486,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "latvia-2018-zemgale",
     "name": "2 Euro Zemgale",
+    "nameEl": "2 Ευρώ Ζέμγκαλε",
     "country": "Latvia",
     "year": 2018,
     "colored": false,
@@ -1439,6 +1507,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2018-national-printing-office",
     "name": "2 Euro 250 years of the Official Printing Works (‘Imprensa Nacional’)",
+    "nameEl": "2 Ευρώ 250 χρόνια του Εθνικού Τυπογραφείου της Πορτογαλίας",
     "searchAliases": [
       "2 Euro 250th anniversary of the National Printing Office"
     ],
@@ -1462,6 +1531,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2018-ajuda-botanical-garden",
     "name": "2 Euro 250 years of the Ajuda Botanical Garden (‘Jardim Botânico da Ajuda’)",
+    "nameEl": "2 Ευρώ 250 χρόνια του Βοτανικού Κήπου Αζούντα",
     "searchAliases": [
       "2 Euro 250th anniversary of the Ajuda Botanical Garden"
     ],
@@ -1485,6 +1555,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2018-slovak-republic",
     "name": "2 Euro The 25th anniversary of the establishment of the Slovak Republic",
+    "nameEl": "2 Ευρώ 25 χρόνια από την ίδρυση της Σλοβακικής Δημοκρατίας",
     "searchAliases": [
       "2 Euro 25th anniversary of the Slovak Republic"
     ],
@@ -1508,6 +1579,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2018-world-bee-day",
     "name": "2 Euro Slovenia World Day of Bees",
+    "nameEl": "2 Ευρώ Σλοβενία — Παγκόσμια Ημέρα Μέλισσας",
     "searchAliases": [
       "2 Euro World Bee Day"
     ],
@@ -1531,6 +1603,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "cyprus-2017-pafos",
     "name": "2 Euro Paphos 2017 – European Capital of Culture",
+    "nameEl": "2 Ευρώ Πάφος 2017 — Πολιτιστική Πρωτεύουσα της Ευρώπης",
     "searchAliases": [
       "2 Euro Pafos – European Capital of Culture 2017"
     ],
@@ -1554,6 +1627,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2017-nikos-kazantzakis",
     "name": "2 Euro 60 years in memoriam of Nikos Kazantzakis",
+    "nameEl": "2 Ευρώ 60 χρόνια από τον θάνατο του Νίκου Καζαντζάκη",
     "searchAliases": [
       "2 Euro 60th anniversary of the death of Nikos Kazantzakis"
     ],
@@ -1577,6 +1651,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2017-philippi",
     "name": "2 Euro Archaeological site of Philippi",
+    "nameEl": "2 Ευρώ Αρχαιολογικός χώρος Φιλίππων",
     "country": "Greece",
     "year": 2017,
     "colored": false,
@@ -1597,6 +1672,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "latvia-2017-kurzeme",
     "name": "2 Euro Kurzeme",
+    "nameEl": "2 Ευρώ Κουρζέμε",
     "country": "Latvia",
     "year": 2017,
     "colored": false,
@@ -1617,6 +1693,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2017-public-security-police",
     "name": "2 Euro 150 Years of Public Security",
+    "nameEl": "2 Ευρώ 150 χρόνια της Πορτογαλικής Αστυνομίας Δημόσιας Ασφάλειας",
     "searchAliases": [
       "2 Euro 150th anniversary of the Public Security Police"
     ],
@@ -1640,6 +1717,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2017-euro-introduction",
     "name": "2 Euro The 10th anniversary of the euro in Slovenia",
+    "nameEl": "2 Ευρώ 10 χρόνια του ευρώ στη Σλοβενία",
     "searchAliases": [
       "2 Euro 10th anniversary of the introduction of the euro"
     ],
@@ -1663,6 +1741,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2017-asturias-monuments",
     "name": "2 Euro Unesco’s World Cultural and Natural Heritage Sites – Churches of the Kingdom of Asturias",
+    "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Εκκλησίες του Βασιλείου των Αστουριών",
     "searchAliases": [
       "2 Euro Monuments of Oviedo and the Kingdom of the Asturias"
     ],
@@ -1686,6 +1765,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2017-raul-brandao",
     "name": "2 Euro 150 years of the birth of writer Raul Brandão",
+    "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του συγγραφέα Ραούλ Μπραντάο",
     "searchAliases": [
       "2 Euro 150th anniversary of the birth of Raul Brandão"
     ],
@@ -1709,6 +1789,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2016-independence",
     "name": "2 Euro The 25th anniversary of independence of the Republic of Slovenia",
+    "nameEl": "2 Ευρώ 25 χρόνια από την ανεξαρτησία της Σλοβενίας",
     "searchAliases": [
       "2 Euro 25th anniversary of Slovenia's independence"
     ],
@@ -1732,6 +1813,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2016-council-presidency",
     "name": "2 Euro The first Slovak Presidency of the Council of the European Union",
+    "nameEl": "2 Ευρώ Πρώτη Σλοβακική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
     "searchAliases": [
       "2 Euro Slovak Presidency of the Council of the European Union"
     ],
@@ -1754,9 +1836,11 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "spain-2016-segovia",
-    "name": "2 Euro Unesco’s World Cultural and and Natural Heritage Sites – Segovia",
+    "name": "2 Euro UNESCO World Cultural and Natural Heritage Sites — Segovia",
+    "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Σεγκόβια",
     "searchAliases": [
-      "2 Euro Old Town of Segovia and its Aqueduct"
+      "2 Euro Old Town of Segovia and its Aqueduct",
+      "2 Euro Unesco’s World Cultural and and Natural Heritage Sites – Segovia"
     ],
     "country": "Spain",
     "year": 2016,
@@ -1778,6 +1862,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "latvia-2015-council-presidency",
     "name": "2 Euro Latvian Presidency of the Council of the European Union",
+    "nameEl": "2 Ευρώ Λετονική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
     "country": "Latvia",
     "year": 2015,
     "colored": false,
@@ -1798,6 +1883,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "lithuania-2015-lithuanian-language",
     "name": "2 Euro The Lithuanian language",
+    "nameEl": "2 Ευρώ Λιθουανική γλώσσα",
     "country": "Lithuania",
     "year": 2015,
     "colored": false,
@@ -1818,6 +1904,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "monaco-2015-fortress",
     "name": "2 Euro 800th anniversary of the construction of the first Castle on the rock",
+    "nameEl": "2 Ευρώ 800 χρόνια από την κατασκευή του πρώτου κάστρου στον Βράχο του Μονακό",
     "searchAliases": [
       "2 Euro 800th anniversary of the construction of the first fortress on the rock"
     ],
@@ -1841,6 +1928,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2015-ludovit-stur",
     "name": "2 Euro 200th anniversary of the birth of Ľudovít Štúr",
+    "nameEl": "2 Ευρώ 200 χρόνια από τη γέννηση του Λιούντοβιτ Στουρ",
     "country": "Slovakia",
     "year": 2015,
     "colored": false,
@@ -1861,6 +1949,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "france-2014-world-aids-day",
     "name": "2 Euro The fight against AIDS by way of World AIDS Day",
+    "nameEl": "2 Ευρώ Καταπολέμηση του έιτζ — Παγκόσμια Ημέρα κατά του έιτζ",
     "searchAliases": [
       "2 Euro World AIDS Day"
     ],
@@ -1884,6 +1973,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2014-ionian-islands",
     "name": "2 Euro 150th anniversary of the union of the Ionian Islands with Greece (1864-2014)",
+    "nameEl": "2 Ευρώ 150 χρόνια από την ένωση των Επτανήσων με την Ελλάδα (1864–2014)",
     "searchAliases": [
       "2 Euro 150th anniversary of the union of the Ionian Islands with Greece"
     ],
@@ -1907,6 +1997,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "netherlands-2014-double-portrait",
     "name": "2 Euro The official farewell to the former Queen Beatrix",
+    "nameEl": "2 Ευρώ Επίσημος αποχαιρετισμός στην πρώην βασίλισσα Βεατρίκη",
     "searchAliases": [
       "2 Euro King Willem-Alexander and Princess Beatrix"
     ],
@@ -1930,6 +2021,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2014-carnation-revolution",
     "name": "2 Euro 40th Anniversary of the 25th April Revolution",
+    "nameEl": "2 Ευρώ 40 χρόνια από την Επανάσταση της 25ης Απριλίου",
     "searchAliases": [
       "2 Euro 40th anniversary of the Carnation Revolution"
     ],
@@ -1953,6 +2045,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2014-family-farming",
     "name": "2 Euro The International Year of Family Farming",
+    "nameEl": "2 Ευρώ Διεθνές Έτος Οικογενειακής Γεωργίας",
     "searchAliases": [
       "2 Euro International Year of Family Farming"
     ],
@@ -1976,6 +2069,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2014-king-felipe-vi",
     "name": "2 Euro Change of the Head of State",
+    "nameEl": "2 Ευρώ Αλλαγή αρχηγού κράτους",
     "searchAliases": [
       "2 Euro Proclamation of King Felipe VI"
     ],
@@ -1999,6 +2093,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "belgium-2013-royal-meteorological-institute",
     "name": "2 Euro 100th anniversary of the creation of the Royal Meteorological Institute (Koninklijk Meteorologisch Instituut/Institut Royal Météorologique)",
+    "nameEl": "2 Ευρώ 100 χρόνια από την ίδρυση του Βασιλικού Μετεωρολογικού Ινστιτούτου του Βελγίου",
     "searchAliases": [
       "2 Euro 100th anniversary of the creation of the Royal Meteorological Institute"
     ],
@@ -2022,6 +2117,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "netherlands-2013-queen-beatrix-abdication",
     "name": "2 Euro The announcement of the abdication of the throne by Her Majesty Queen Beatrix",
+    "nameEl": "2 Ευρώ Ανακοίνωση της παραίτησης της βασίλισσας Βεατρίκης από τον θρόνο",
     "searchAliases": [
       "2 Euro Announcement of Queen Beatrix's abdication"
     ],
@@ -2045,6 +2141,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2013-clerigos-tower",
     "name": "2 Euro The 250th anniversary of the construction of ‘Torre dos Clérigos’",
+    "nameEl": "2 Ευρώ 250 χρόνια από την κατασκευή του Πύργου των Κληρικών",
     "searchAliases": [
       "2 Euro 250th anniversary of the Clérigos Tower"
     ],
@@ -2068,6 +2165,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovakia-2013-cyril-methodius",
     "name": "2 Euro 1150th anniversary of the advent of the mission of Constantine and Methodius to Great Moravia",
+    "nameEl": "2 Ευρώ 1150 χρόνια από την αποστολή των Κυρίλλου και Μεθοδίου στη Μεγάλη Μοραβία",
     "searchAliases": [
       "2 Euro 1150th anniversary of the arrival of Saints Cyril and Methodius"
     ],
@@ -2091,6 +2189,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "slovenia-2013-postojna-cave",
     "name": "2 Euro 800th anniversary of visits to Postojna Cave",
+    "nameEl": "2 Ευρώ 800 χρόνια επισκέψεων στο σπήλαιο Ποστόινα",
     "country": "Slovenia",
     "year": 2013,
     "colored": false,
@@ -2111,6 +2210,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "belgium-2012-euro-cash",
     "name": "2 Euro Ten years of the euro",
+    "nameEl": "2 Ευρώ 10 χρόνια του ευρώ",
     "searchAliases": [
       "2 Euro 10 years of euro banknotes and coins"
     ],
@@ -2134,6 +2234,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2012-burgos",
     "name": "2 Euro Burgos Cathedral – UNESCO World Heritage series",
+    "nameEl": "2 Ευρώ Καθεδρικός Ναός του Μπούργος — Σειρά Παγκόσμιας Κληρονομιάς της ΟΥΝΕΣΚΟ",
     "searchAliases": [
       "2 Euro Burgos Cathedral"
     ],
@@ -2157,6 +2258,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2011-special-olympics",
     "name": "2 Euro The Special Olympics World Summer Games — Athens 2011",
+    "nameEl": "2 Ευρώ Παγκόσμιοι Θερινοί Αγώνες Σπέσιαλ Ολύμπικς — Αθήνα 2011",
     "searchAliases": [
       "2 Euro Special Olympics World Summer Games – Athens 2011"
     ],
@@ -2179,9 +2281,11 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "greece-2010-marathon",
-    "name": "2 Euro 2.500th anniversary of the Battle of Marathon",
+    "name": "2 Euro 2500th Anniversary of the Battle of Marathon",
+    "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη του Μαραθώνα",
     "searchAliases": [
-      "2 Euro 2500th anniversary of the Battle of Marathon"
+      "2 Euro 2500th anniversary of the Battle of Marathon",
+      "2 Euro 2.500th anniversary of the Battle of Marathon"
     ],
     "country": "Greece",
     "year": 2010,
@@ -2203,6 +2307,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "belgium-2006-atomium",
     "name": "2 Euro Atomium",
+    "nameEl": "2 Ευρώ Ατόμιουμ",
     "searchAliases": [
       "2 Euro The Atomium"
     ],
@@ -2226,6 +2331,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "austria-2005-state-treaty",
     "name": "2 Euro 50th anniversary of the Austrian State Treaty",
+    "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη του Αυστριακού Κράτους",
     "country": "Austria",
     "year": 2005,
     "colored": false,
@@ -2246,6 +2352,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "greece-2004-athens-olympics",
     "name": "2 Euro Olympic Games in Athens 2004",
+    "nameEl": "2 Ευρώ Ολυμπιακοί Αγώνες Αθήνα 2004",
     "searchAliases": [
       "2 Euro Olympic Games – Athens 2004"
     ],
@@ -2269,6 +2376,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "spain-2023-council-presidency",
     "name": "2 Euro The Spanish Presidency of the Council of the EU",
+    "nameEl": "2 Ευρώ Ισπανική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
     "searchAliases": [
       "2 Euro Spanish Presidency of the Council of the European Union"
     ],

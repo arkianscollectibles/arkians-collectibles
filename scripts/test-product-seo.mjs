@@ -155,6 +155,8 @@ function page({ id, query = '', staticSchema, imageState = 'loaded', pathname = 
     },
   };
   const context = { URL, URLSearchParams, document, location: { pathname, search: query, href }, ARKIANS_PRICES: pageCatalog };
+  context.addEventListener = (event, callback) => handlers.set(`window:${event}`, callback);
+  context.MutationObserver = class { observe() {} };
   context.window = context;
   runInNewContext(helperSource, context);
   runInNewContext(runtimeSource, context);
@@ -163,6 +165,7 @@ function page({ id, query = '', staticSchema, imageState = 'loaded', pathname = 
     schema: () => JSON.parse(head.find(item => item.id === 'productStructuredData')?.textContent || 'null'),
     meta: (attribute, key) => document.head.querySelector(`meta[${attribute}="${key}"]`)?.content,
     event(event) { assert.ok(handlers.has(event)); handlers.get(event)(); },
+    setLanguage(language) { document.documentElement.lang = language; handlers.get('window:arkians:language-change')?.(); },
   };
 }
 const legacy = page({ query: '?id=1' });
@@ -204,3 +207,17 @@ for (const query of ['', '?id=1.0', '?id=01', '?id=-1', '?id=1x']) {
   assert.equal(invalid.schema(), null);
 }
 console.log(`Product SEO verified: ${Object.keys(catalog.products).length} catalogue products, standard shipping policy, checkout/policy agreement, all 10 availability states in English/Greek, and browser/image fallback integration.`);
+
+// Language changes update visible/search metadata without changing commerce data.
+const bilingual = page({id: 1});
+const originalOffer = JSON.stringify(bilingual.schema().offers);
+bilingual.setLanguage('el');
+assert.equal(bilingual.schema().name, seo.name(product, 'el'));
+assert.equal(bilingual.schema().description, seo.description(product, 'el'));
+assert.ok(bilingual.document.title.includes(product.nameEl));
+assert.equal(bilingual.meta('property', 'og:title'), bilingual.document.title);
+assert.equal(JSON.stringify(bilingual.schema().offers), originalOffer);
+bilingual.setLanguage('en');
+assert.equal(bilingual.schema().name, seo.name(product, 'en'));
+assert.equal(JSON.stringify(bilingual.schema().offers), originalOffer);
+console.log('PASS bilingual product metadata switches both ways without changing price, stock or canonical URL.');

@@ -243,7 +243,7 @@ function renderNewArrivals() {
         <img
           class="coin-card-image"
           src="${coin.image}"
-          alt="${escapeCoinText(coin.name)}"
+          alt="${escapeCoinText(window.arkiansProductName(coin))}" ${window.arkiansProductNameAttributes(coin, 'alt')}
         >
       </a>
 
@@ -251,7 +251,7 @@ function renderNewArrivals() {
         href="${window.arkiansProductUrl(coin.id)}"
         class="coin-card-title coin-product-link"
       >
-        ${escapeCoinText(coin.name)}
+        <span ${window.arkiansProductNameAttributes(coin)}>${escapeCoinText(window.arkiansProductName(coin))}</span>
       </a>
 
       <div class="coin-card-meta">
@@ -308,7 +308,7 @@ function renderAllCoins(list) {
 
     card.className = "coin-card";
     card.dataset.productId = coin.id;
-    card.dataset.sortName = coin.name;
+    card.dataset.sortName = window.arkiansProductName(coin);
     card.dataset.sortYear = coin.year;
     card.dataset.sortPrice = coin.price_cents === null ? '' : String(coin.price_cents);
 
@@ -323,7 +323,7 @@ function renderAllCoins(list) {
           <img
             class="coin-card-image"
             src="${coin.image}"
-            alt="${escapeCoinText(coin.name)}"
+            alt="${escapeCoinText(window.arkiansProductName(coin))}" ${window.arkiansProductNameAttributes(coin, 'alt')}
           >
         </a>
 
@@ -348,7 +348,7 @@ function renderAllCoins(list) {
         href="${window.arkiansProductUrl(coin.id)}"
         class="coin-card-title coin-product-link"
       >
-        ${escapeCoinText(coin.name)}
+        <span ${window.arkiansProductNameAttributes(coin)}>${escapeCoinText(window.arkiansProductName(coin))}</span>
       </a>
 
 
@@ -645,7 +645,7 @@ async function renderWishlistPage() {
         >
           <img
             src="${coin.image}"
-            alt="${escapeCoinText(coin.name)}"
+            alt="${escapeCoinText(window.arkiansProductName(coin))}" ${window.arkiansProductNameAttributes(coin, 'alt')}
           >
         </a>
 
@@ -667,7 +667,7 @@ async function renderWishlistPage() {
           href="${window.arkiansProductUrl(coin.id)}"
           class="coin-product-link"
         >
-          ${escapeCoinText(coin.name)}
+          <span ${window.arkiansProductNameAttributes(coin)}>${escapeCoinText(window.arkiansProductName(coin))}</span>
         </a>
       </h3>
 
@@ -941,7 +941,7 @@ async function renderCartPage() {
         <img
           class="cart-card-image"
           src="${coin.image}"
-          alt="${escapeCoinText(coin.name)}"
+          alt="${escapeCoinText(window.arkiansProductName(coin))}" ${window.arkiansProductNameAttributes(coin, 'alt')}
         >
       </a>
 
@@ -953,7 +953,7 @@ async function renderCartPage() {
             href="${window.arkiansProductUrl(coin.id)}"
             class="coin-product-link"
           >
-            ${escapeCoinText(coin.name)}
+            <span ${window.arkiansProductNameAttributes(coin)}>${escapeCoinText(window.arkiansProductName(coin))}</span>
           </a>
         </h3>
 
@@ -1205,7 +1205,7 @@ function renderRelatedProducts(currentCoin) {
         <img
           class="coin-card-image"
           src="${coin.image}"
-          alt="${escapeCoinText(coin.name)}"
+          alt="${escapeCoinText(window.arkiansProductName(coin))}" ${window.arkiansProductNameAttributes(coin, 'alt')}
         >
       </a>
 
@@ -1214,7 +1214,7 @@ function renderRelatedProducts(currentCoin) {
         href="${window.arkiansProductUrl(coin.id)}"
         class="coin-card-title coin-product-link"
       >
-        ${escapeCoinText(coin.name)}
+        <span ${window.arkiansProductNameAttributes(coin)}>${escapeCoinText(window.arkiansProductName(coin))}</span>
       </a>
 
 
@@ -1309,12 +1309,14 @@ async function renderProductPage() {
 
   if (productImage) {
     productImage.src = coin.image;
-    productImage.alt = coin.name;
+    window.arkiansBindProductName(productImage, coin, 'alt');
   }
 
 
-  productName.textContent =
-    window.ARKIANS_PRODUCT_SEO?.name(coin) || coin.name;
+  window.arkiansBindProductName(productName, {
+    name: window.ARKIANS_PRODUCT_SEO.name(coin, 'en'),
+    nameEl: window.ARKIANS_PRODUCT_SEO.name(coin, 'el')
+  });
 
 
   if (productMeta) {
@@ -1330,9 +1332,10 @@ async function renderProductPage() {
 
 
   if (productDescription) {
-    productDescription.textContent =
-      window.ARKIANS_PRODUCT_SEO?.description(coin) || coin.description ||
-      `A collectible €2 coin from ${coin.country}, issued in ${coin.year}.`;
+    window.arkiansBindProductName(productDescription, {
+      name: window.ARKIANS_PRODUCT_SEO.description(coin, 'en'),
+      nameEl: window.ARKIANS_PRODUCT_SEO.description(coin, 'el')
+    });
   }
 
   const shippingInfo = document.getElementById('productShipping');
@@ -1742,6 +1745,7 @@ async function renderOrderHistory() {
           );
 
 
+        const displayProduct = coin || {name: item.product_name || "Product", nameEl: item.product_name || "Προϊόν"};
         const image =
           coin?.image || "";
 
@@ -1757,13 +1761,13 @@ async function renderOrderHistory() {
             <img
               class="order-item-image"
               src="${image}"
-              alt="${escapeCoinText(item.product_name || coin?.name || "Product")}"
+              alt="${escapeCoinText(window.arkiansProductName(displayProduct))}" ${window.arkiansProductNameAttributes(displayProduct, 'alt')}
             >
 
             <div>
 
               <div class="order-item-name">
-                ${escapeCoinText(item.product_name || coin?.name || "Product")}
+                <span ${window.arkiansProductNameAttributes(displayProduct)}>${escapeCoinText(window.arkiansProductName(displayProduct))}</span>
               </div>
 
               <div class="order-item-meta">

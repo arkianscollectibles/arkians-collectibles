@@ -62,18 +62,18 @@
     products.forEach(product => {
       const card = document.createElement('div');
       card.className = 'coin-card template-product';
-      card.dataset.sortName = product.name;
+      card.dataset.sortName = window.arkiansProductName(product);
       card.dataset.sortYear = product.year;
       card.dataset.sortPrice = '';
       if (product.id) card.id = `product-${product.id}`;
       const image = document.createElement('img');
       image.className = 'coin-card-image';
-      image.alt = product.name;
+      window.arkiansBindProductName(image, product, 'alt');
       image.addEventListener('error', () => { image.src = 'PRODUCT PHOTOS/product-placeholder.svg'; }, {once:true});
       image.src = product.image;
       const name = document.createElement('div');
       name.className = 'coin-card-title';
-      name.textContent = product.name;
+      window.arkiansBindProductName(name, product);
       const meta = document.createElement('div');
       meta.className = 'coin-card-meta';
       const country = document.createElement('span');

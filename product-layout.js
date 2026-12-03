@@ -89,6 +89,10 @@
       document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
     });
   }
+  window.addEventListener('arkians:language-change', () => {
+    const container = document.getElementById('allCoins');
+    if (container) window.arkiansSortCatalogue(container);
+  });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();

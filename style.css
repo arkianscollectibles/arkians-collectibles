@@ -4243,10 +4243,10 @@ html:lang(el) :is(h1, h2, h3, h4, h5, h6) [data-i18n] {
   font-style: normal;
 }
 
-/* Barlow Condensed is used only for product/coin names. */
+/* All product and coin names use Manrope in both languages. */
 :is(.coin-card-title, #productName, .wishlist-card h3, .cart-card-info h3, .order-item-name),
 :is(.coin-card-title, #productName, .wishlist-card h3, .cart-card-info h3, .order-item-name) * {
-  font-family: "Barlow Condensed", "Manrope", sans-serif !important;
+  font-family: "Manrope", sans-serif !important;
   font-weight: 500;
 }
 

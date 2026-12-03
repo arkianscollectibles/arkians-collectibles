@@ -44,10 +44,10 @@
         : type === 'coins' ? window.arkiansProductUrl(product.id)
         : `${category.url}#product-${encodeURIComponent(product.id)}`;
       const image = document.createElement('img');
-      image.className = 'coin-card-image'; image.alt = product.name;
+      image.className = 'coin-card-image'; window.arkiansBindProductName(image, product, 'alt');
       image.addEventListener('error', () => { image.src = 'PRODUCT PHOTOS/product-placeholder.svg'; }, {once:true});
       image.src = product.image;
-      const title = document.createElement('div'); title.className = 'coin-card-title'; title.textContent = product.name;
+      const title = document.createElement('div'); title.className = 'coin-card-title'; window.arkiansBindProductName(title, product);
       const label = document.createElement('div'); label.className = 'coin-card-meta'; label.dataset.i18n = category.key;
       const meta = document.createElement('div'); meta.className = 'coin-card-meta';
       const country = document.createElement('span');

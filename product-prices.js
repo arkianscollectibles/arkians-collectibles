@@ -15,7 +15,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Barbara of Celje"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 600 χρόνια από τη στέψη της Μπάρμπαρα Τσέλσκα",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2014. 600 χρόνια από τη στέψη της Μπάρμπαρα Τσέλσκα."
     },
     "2": {
       "name": "2 Euro Sipsik",
@@ -26,7 +28,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/002.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Σίπσικ",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2026. Σίπσικ."
     },
     "3": {
       "name": "2 Euro The 100th anniversary of the foundation of the University of Ljubljana",
@@ -41,7 +45,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros University of Ljubljana"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ίδρυση του Πανεπιστημίου της Λιουμπλιάνας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2019. 100 χρόνια από την ίδρυση του Πανεπιστημίου της Λιουμπλιάνας."
     },
     "4": {
       "name": "2 Euro 170th Anniversary of the foundation of the Italian National Police",
@@ -56,7 +62,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Italian National Police"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 170 χρόνια από την ίδρυση της Ιταλικής Αστυνομίας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ιταλία, έκδοσης 2022. 170 χρόνια από την ίδρυση της Ιταλικής Αστυνομίας."
     },
     "5": {
       "name": "2 Euro Academy of Athens",
@@ -67,7 +75,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/005.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ακαδημία Αθηνών",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2026. Ακαδημία Αθηνών."
     },
     "6": {
       "name": "2 Euro Monastery of Poblet",
@@ -78,7 +88,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/006.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Μονή Πομπλέτ",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ισπανία, έκδοσης 2026. Μονή Πομπλέτ."
     },
     "7": {
       "name": "2 Euro 100 years from the birth of Maria Callas",
@@ -93,7 +105,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Maria Callas"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση της Μαρίας Κάλλας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2023. 100 χρόνια από τη γέννηση της Μαρίας Κάλλας."
     },
     "8": {
       "name": "2 Euro Rotary",
@@ -104,7 +118,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/008.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ρόταρυ",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2026. Ρόταρυ."
     },
     "9": {
       "name": "2 Euro First flight from Malta",
@@ -119,7 +135,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros First Flight from Malta"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Πρώτη πτήση από τη Μάλτα",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Μάλτα, έκδοσης 2015. Πρώτη πτήση από τη Μάλτα."
     },
     "10": {
       "name": "2 Euro Portuguese Presidency of the Council of the European Union",
@@ -134,7 +152,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Presidency European Union"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Πορτογαλική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2021. Πορτογαλική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης."
     },
     "11": {
       "name": "2 Euro 100 years of basketball in Lithuania",
@@ -149,7 +169,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Basketball in Lithuania"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 100 χρόνια καλαθοσφαίρισης στη Λιθουανία",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Λιθουανία, έκδοσης 2022. 100 χρόνια καλαθοσφαίρισης στη Λιθουανία."
     },
     "12": {
       "name": "2 Euro The Belgian presidency of the Council of the EU",
@@ -164,7 +186,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Belgian Presidency of the Council of the EU"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από το Βέλγιο, έκδοσης 2024. Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης."
     },
     "13": {
       "name": "2 Euro 500th anniversary of Primož Trubar's birth",
@@ -179,7 +203,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Primož Trubar"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Πρίμοζ Τρούμπαρ",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2008. 500 χρόνια από τη γέννηση του Πρίμοζ Τρούμπαρ."
     },
     "14": {
       "name": "2 Euro The 500th anniversary of the birth of Adam Bohorič",
@@ -194,7 +220,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Adam Bohorič"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Άνταμ Μπόχοριτς",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2020. 500 χρόνια από τη γέννηση του Άνταμ Μπόχοριτς."
     },
     "15": {
       "name": "2 Euro 200th anniversary of the Botanical Garden in Ljubljana",
@@ -209,7 +237,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Ljubljana Botanical Garden"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 200 χρόνια του Βοτανικού Κήπου της Λιουμπλιάνας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2010. 200 χρόνια του Βοτανικού Κήπου της Λιουμπλιάνας."
     },
     "16": {
       "name": "2 Euro Energy Independence",
@@ -220,7 +250,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/016.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ενεργειακή ανεξαρτησία",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Λιθουανία, έκδοσης 2026. Ενεργειακή ανεξαρτησία."
     },
     "17": {
       "name": "2 Euro Ukraine and Freedom",
@@ -235,7 +267,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Glory to Ukraine"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ουκρανία και ελευθερία",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2022. Ουκρανία και ελευθερία."
     },
     "18": {
       "name": "2 Euro European Capital of Culture 2012, the city of Guimarães in northern Portugal",
@@ -250,7 +284,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Guimarães"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Γκιμαράες — Πολιτιστική Πρωτεύουσα της Ευρώπης 2012",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2012. Γκιμαράες — Πολιτιστική Πρωτεύουσα της Ευρώπης 2012."
     },
     "19": {
       "name": "2 Euro Ivan Cankar",
@@ -261,7 +297,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/019.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ίβαν Τσάνκαρ",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2026. Ίβαν Τσάνκαρ."
     },
     "20": {
       "name": "2 Euro The 200th anniversary of the establishment of Provincial Museum for Carniola, the first museum in Slovenia",
@@ -276,7 +314,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Provincial Museum for Carniola"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την ίδρυση του Επαρχιακού Μουσείου της Καρνιόλα, του πρώτου μουσείου της Σλοβενίας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2021. 200 χρόνια από την ίδρυση του Επαρχιακού Μουσείου της Καρνιόλα, του πρώτου μουσείου της Σλοβενίας."
     },
     "21": {
       "name": "2 Euro 35 years of the Erasmus programme",
@@ -291,10 +331,12 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Erasmus Slovenia"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2022. 35 χρόνια του προγράμματος Έρασμος."
     },
     "22": {
-      "name": "2 Euro Marine Nationale 400ans",
+      "name": "2 Euro 400th Anniversary of the French Navy",
       "price_cents": 1000,
       "country": "France",
       "year": 2026,
@@ -302,7 +344,12 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/022.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 400 χρόνια του Γαλλικού Πολεμικού Ναυτικού",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Γαλλία, έκδοσης 2026. 400 χρόνια του Γαλλικού Πολεμικού Ναυτικού.",
+      "searchAliases": [
+        "2 Euro Marine Nationale 400ans"
+      ]
     },
     "23": {
       "name": "2 Euro 20th anniversary of the formation of the Visegrad Group",
@@ -317,7 +364,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Visegrad Group"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 20 χρόνια από τη συγκρότηση της Ομάδας του Βίσεγκραντ",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβακία, έκδοσης 2011. 20 χρόνια από τη συγκρότηση της Ομάδας του Βίσεγκραντ."
     },
     "24": {
       "name": "2 Euro The cornflower – Estonian national flower",
@@ -332,7 +381,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Centaurea Cyanus"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Κενταύρια — Το εθνικό άνθος της Εσθονίας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2024. Κενταύρια — Το εθνικό άνθος της Εσθονίας."
     },
     "25": {
       "name": "2 Euro The 500th anniversary of the first publication containing words in Estonian and the start of the Estonian literary language",
@@ -347,7 +398,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Raamat 500"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από την πρώτη έκδοση με εσθονικές λέξεις και την απαρχή της εσθονικής λογοτεχνικής γλώσσας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2025. 500 χρόνια από την πρώτη έκδοση με εσθονικές λέξεις και την απαρχή της εσθονικής λογοτεχνικής γλώσσας."
     },
     "26": {
       "name": "2 Euro 730th anniversary of the University of Coimbra",
@@ -362,10 +415,12 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros 730 years of the University of Coimbra"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 730 χρόνια του Πανεπιστημίου της Κοΐμπρα",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2020. 730 χρόνια του Πανεπιστημίου της Κοΐμπρα."
     },
     "27": {
-      "name": "2 Euro Bundesländer II - \"Bremen\"",
+      "name": "2 Euro Federal States II — Bremen",
       "price_cents": null,
       "country": "Germany",
       "year": 2026,
@@ -373,7 +428,12 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/027.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ομόσπονδα κρατίδια II — Βρέμη",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Γερμανία, έκδοσης 2026. Ομόσπονδα κρατίδια II — Βρέμη.",
+      "searchAliases": [
+        "2 Euro Bundesländer II - \"Bremen\""
+      ]
     },
     "28": {
       "name": "2 Euro 150 years from the birth of Constantin Carathéodory",
@@ -388,7 +448,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Constantin Caratheodory"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Κωνσταντίνου Καραθεοδωρή",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2023. 150 χρόνια από τη γέννηση του Κωνσταντίνου Καραθεοδωρή."
     },
     "29": {
       "name": "2 Euro Portuguese team participating in the Rio 2016 Olympic Games",
@@ -403,7 +465,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Joana Vasconcelos"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Συμμετοχή της πορτογαλικής ομάδας στους Ολυμπιακούς Αγώνες του Ρίο 2016",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2016. Συμμετοχή της πορτογαλικής ομάδας στους Ολυμπιακούς Αγώνες του Ρίο 2016."
     },
     "30": {
       "name": "2 Euro The Estonian national animal – the wolf",
@@ -418,7 +482,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Canis Lupus"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Λύκος — Το εθνικό ζώο της Εσθονίας",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2021. Λύκος — Το εθνικό ζώο της Εσθονίας."
     },
     "31": {
       "name": "2 Euro 500th anniversary of Fernão Mendes Pinto’s birth",
@@ -433,7 +499,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Fernao Mendes Pinto"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Φερνάο Μέντες Πίντο",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2011. 500 χρόνια από τη γέννηση του Φερνάο Μέντες Πίντο."
     },
     "32": {
       "name": "2 Euro 100th anniversary of the first international sports tournament in the territory of the Slovak Republic – the Ice Hockey European Championship",
@@ -448,7 +516,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Majstrovstva Europy V Hokeji"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη διεθνή αθλητική διοργάνωση στη Σλοβακία — Ευρωπαϊκό Πρωτάθλημα Χόκεϊ επί Πάγου",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβακία, έκδοσης 2025. 100 χρόνια από την πρώτη διεθνή αθλητική διοργάνωση στη Σλοβακία — Ευρωπαϊκό Πρωτάθλημα Χόκεϊ επί Πάγου."
     },
     "33": {
       "name": "2 Euro 10th anniversary of the accession of the Slovak Republic to the European Union",
@@ -463,7 +533,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros 10th Anniversary - Accession to the European Union"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 10 χρόνια από την ένταξη της Σλοβακίας στην Ευρωπαϊκή Ένωση",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από τη Σλοβακία, έκδοσης 2014. 10 χρόνια από την ένταξη της Σλοβακίας στην Ευρωπαϊκή Ένωση."
     },
     "34": {
       "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
@@ -474,7 +546,9 @@ globalThis.ARKIANS_PRICES = {
       "image": "PRODUCT PHOTOS/COINS/034.jpg",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Έξοδο του Μεσολογγίου",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2026. 200 χρόνια από την Έξοδο του Μεσολογγίου."
     },
     "35": {
       "name": "2 Euro Belgian Presidency of the Council of the European Union in 2010",
@@ -489,7 +563,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Belgian Presidency of the Council of the European Union"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης το 2010",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από το Βέλγιο, έκδοσης 2010. Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης το 2010."
     },
     "36": {
       "name": "2 Euro 2 500 years since the Battle of Thermopylae",
@@ -504,7 +580,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros 2500 years of the Battle of Thermopylae"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη των Θερμοπυλών",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2020. 2500 χρόνια από τη Μάχη των Θερμοπυλών."
     },
     "37": {
       "name": "2 Euro 35 years of the Erasmus programme",
@@ -519,7 +597,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Erasmus Greece"
       ],
-      "availability": "InStock"
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+      "descriptionEl": "Συλλεκτικό έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2022. 35 χρόνια του προγράμματος Έρασμος."
     },
     "38": {
       "name": "2 Euro The 600th anniversary of the crowning of Barbara Celjska",
@@ -553,7 +633,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Barbara of Celje"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 600 χρόνια από τη στέψη της Μπάρμπαρα Τσέλσκα",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2014. 600 χρόνια από τη στέψη της Μπάρμπαρα Τσέλσκα."
     },
     "40": {
       "name": "2 Euro The 100th anniversary of the foundation of the University of Ljubljana",
@@ -587,7 +669,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros University of Ljubljana"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ίδρυση του Πανεπιστημίου της Λιουμπλιάνας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2019. 100 χρόνια από την ίδρυση του Πανεπιστημίου της Λιουμπλιάνας."
     },
     "41": {
       "name": "2 Euro 170th Anniversary of the foundation of the Italian National Police",
@@ -621,7 +705,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Italian National Police"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 170 χρόνια από την ίδρυση της Ιταλικής Αστυνομίας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Ιταλία, έκδοσης 2022. 170 χρόνια από την ίδρυση της Ιταλικής Αστυνομίας."
     },
     "44": {
       "name": "2 Euro 100 years from the birth of Maria Callas",
@@ -655,7 +741,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Maria Callas"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση της Μαρίας Κάλλας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2023. 100 χρόνια από τη γέννηση της Μαρίας Κάλλας."
     },
     "46": {
       "name": "2 Euro First flight from Malta",
@@ -689,7 +777,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros First Flight from Malta"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Πρώτη πτήση από τη Μάλτα",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Μάλτα, έκδοσης 2015. Πρώτη πτήση από τη Μάλτα."
     },
     "47": {
       "name": "2 Euro Portuguese Presidency of the Council of the European Union",
@@ -723,7 +813,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Presidency European Union"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Πορτογαλική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2021. Πορτογαλική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης."
     },
     "48": {
       "name": "2 Euro 100 years of basketball in Lithuania",
@@ -757,7 +849,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Basketball in Lithuania"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια καλαθοσφαίρισης στη Λιθουανία",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Λιθουανία, έκδοσης 2022. 100 χρόνια καλαθοσφαίρισης στη Λιθουανία."
     },
     "49": {
       "name": "2 Euro The Belgian presidency of the Council of the EU",
@@ -791,7 +885,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Belgian Presidency of the Council of the EU"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από το Βέλγιο, έκδοσης 2024. Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης."
     },
     "50": {
       "name": "2 Euro 500th anniversary of Primož Trubar's birth",
@@ -825,7 +921,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Primož Trubar"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Πρίμοζ Τρούμπαρ",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2008. 500 χρόνια από τη γέννηση του Πρίμοζ Τρούμπαρ."
     },
     "51": {
       "name": "2 Euro The 500th anniversary of the birth of Adam Bohorič",
@@ -859,7 +957,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Adam Bohorič"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Άνταμ Μπόχοριτς",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2020. 500 χρόνια από τη γέννηση του Άνταμ Μπόχοριτς."
     },
     "52": {
       "name": "2 Euro 200th anniversary of the Botanical Garden in Ljubljana",
@@ -893,7 +993,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Ljubljana Botanical Garden"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια του Βοτανικού Κήπου της Λιουμπλιάνας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2010. 200 χρόνια του Βοτανικού Κήπου της Λιουμπλιάνας."
     },
     "54": {
       "name": "2 Euro Ukraine and Freedom",
@@ -927,7 +1029,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Glory to Ukraine"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ουκρανία και ελευθερία",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2022. Ουκρανία και ελευθερία."
     },
     "55": {
       "name": "2 Euro European Capital of Culture 2012, the city of Guimarães in northern Portugal",
@@ -961,7 +1065,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Guimarães"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Γκιμαράες — Πολιτιστική Πρωτεύουσα της Ευρώπης 2012",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2012. Γκιμαράες — Πολιτιστική Πρωτεύουσα της Ευρώπης 2012."
     },
     "57": {
       "name": "2 Euro The 200th anniversary of the establishment of Provincial Museum for Carniola, the first museum in Slovenia",
@@ -995,7 +1101,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Provincial Museum for Carniola"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την ίδρυση του Επαρχιακού Μουσείου της Καρνιόλα, του πρώτου μουσείου της Σλοβενίας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2021. 200 χρόνια από την ίδρυση του Επαρχιακού Μουσείου της Καρνιόλα, του πρώτου μουσείου της Σλοβενίας."
     },
     "58": {
       "name": "2 Euro 35 years of the Erasmus programme",
@@ -1029,10 +1137,12 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Erasmus Slovenia"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβενία, έκδοσης 2022. 35 χρόνια του προγράμματος Έρασμος."
     },
     "59": {
-      "name": "2 Euro Marine Nationale 400ans",
+      "name": "2 Euro 400th Anniversary of the French Navy",
       "price_cents": null,
       "country": "France",
       "year": 2026,
@@ -1060,7 +1170,12 @@ globalThis.ARKIANS_PRICES = {
       "image_color_reference": "017",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 400 χρόνια του Γαλλικού Πολεμικού Ναυτικού",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Γαλλία, έκδοσης 2026. 400 χρόνια του Γαλλικού Πολεμικού Ναυτικού.",
+      "searchAliases": [
+        "2 Euro Marine Nationale 400ans"
+      ]
     },
     "60": {
       "name": "2 Euro 20th anniversary of the formation of the Visegrad Group",
@@ -1094,7 +1209,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Visegrad Group"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 20 χρόνια από τη συγκρότηση της Ομάδας του Βίσεγκραντ",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβακία, έκδοσης 2011. 20 χρόνια από τη συγκρότηση της Ομάδας του Βίσεγκραντ."
     },
     "61": {
       "name": "2 Euro The cornflower – Estonian national flower",
@@ -1128,7 +1245,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Centaurea Cyanus"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κενταύρια — Το εθνικό άνθος της Εσθονίας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2024. Κενταύρια — Το εθνικό άνθος της Εσθονίας."
     },
     "62": {
       "name": "2 Euro The 500th anniversary of the first publication containing words in Estonian and the start of the Estonian literary language",
@@ -1162,7 +1281,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Raamat 500"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από την πρώτη έκδοση με εσθονικές λέξεις και την απαρχή της εσθονικής λογοτεχνικής γλώσσας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2025. 500 χρόνια από την πρώτη έκδοση με εσθονικές λέξεις και την απαρχή της εσθονικής λογοτεχνικής γλώσσας."
     },
     "63": {
       "name": "2 Euro 730th anniversary of the University of Coimbra",
@@ -1196,10 +1317,12 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros 730 years of the University of Coimbra"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 730 χρόνια του Πανεπιστημίου της Κοΐμπρα",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2020. 730 χρόνια του Πανεπιστημίου της Κοΐμπρα."
     },
     "64": {
-      "name": "2 Euro Bundesländer II - \"Bremen\"",
+      "name": "2 Euro Federal States II — Bremen",
       "price_cents": null,
       "country": "Germany",
       "year": 2026,
@@ -1227,7 +1350,12 @@ globalThis.ARKIANS_PRICES = {
       "image_color_reference": "017",
       "official_name_verified": false,
       "official_verification_note": "Verification against the 2026 issuer or EU Official Journal is pending.",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ομόσπονδα κρατίδια II — Βρέμη",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Γερμανία, έκδοσης 2026. Ομόσπονδα κρατίδια II — Βρέμη.",
+      "searchAliases": [
+        "2 Euro Bundesländer II - \"Bremen\""
+      ]
     },
     "65": {
       "name": "2 Euro 150 years from the birth of Constantin Carathéodory",
@@ -1261,7 +1389,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Constantin Caratheodory"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Κωνσταντίνου Καραθεοδωρή",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2023. 150 χρόνια από τη γέννηση του Κωνσταντίνου Καραθεοδωρή."
     },
     "66": {
       "name": "2 Euro Portuguese team participating in the Rio 2016 Olympic Games",
@@ -1295,7 +1425,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Joana Vasconcelos"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Συμμετοχή της πορτογαλικής ομάδας στους Ολυμπιακούς Αγώνες του Ρίο 2016",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2016. Συμμετοχή της πορτογαλικής ομάδας στους Ολυμπιακούς Αγώνες του Ρίο 2016."
     },
     "67": {
       "name": "2 Euro The Estonian national animal – the wolf",
@@ -1329,7 +1461,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Canis Lupus"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Λύκος — Το εθνικό ζώο της Εσθονίας",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Εσθονία, έκδοσης 2021. Λύκος — Το εθνικό ζώο της Εσθονίας."
     },
     "68": {
       "name": "2 Euro 500th anniversary of Fernão Mendes Pinto’s birth",
@@ -1363,7 +1497,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Fernao Mendes Pinto"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Φερνάο Μέντες Πίντο",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Πορτογαλία, έκδοσης 2011. 500 χρόνια από τη γέννηση του Φερνάο Μέντες Πίντο."
     },
     "69": {
       "name": "2 Euro 100th anniversary of the first international sports tournament in the territory of the Slovak Republic – the Ice Hockey European Championship",
@@ -1397,7 +1533,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Majstrovstva Europy V Hokeji"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη διεθνή αθλητική διοργάνωση στη Σλοβακία — Ευρωπαϊκό Πρωτάθλημα Χόκεϊ επί Πάγου",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβακία, έκδοσης 2025. 100 χρόνια από την πρώτη διεθνή αθλητική διοργάνωση στη Σλοβακία — Ευρωπαϊκό Πρωτάθλημα Χόκεϊ επί Πάγου."
     },
     "70": {
       "name": "2 Euro 10th anniversary of the accession of the Slovak Republic to the European Union",
@@ -1431,7 +1569,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros 10th Anniversary - Accession to the European Union"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 10 χρόνια από την ένταξη της Σλοβακίας στην Ευρωπαϊκή Ένωση",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από τη Σλοβακία, έκδοσης 2014. 10 χρόνια από την ένταξη της Σλοβακίας στην Ευρωπαϊκή Ένωση."
     },
     "72": {
       "name": "2 Euro Belgian Presidency of the Council of the European Union in 2010",
@@ -1465,7 +1605,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Belgian Presidency of the Council of the European Union"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης το 2010",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από το Βέλγιο, έκδοσης 2010. Βελγική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης το 2010."
     },
     "73": {
       "name": "2 Euro 2 500 years since the Battle of Thermopylae",
@@ -1499,7 +1641,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros 2500 years of the Battle of Thermopylae"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη των Θερμοπυλών",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2020. 2500 χρόνια από τη Μάχη των Θερμοπυλών."
     },
     "74": {
       "name": "2 Euro 35 years of the Erasmus programme",
@@ -1533,7 +1677,9 @@ globalThis.ARKIANS_PRICES = {
       "searchAliases": [
         "2 Euros Erasmus Greece"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+      "descriptionEl": "Συλλεκτικό μη έγχρωμο κέρμα 2 ευρώ από την Ελλάδα, έκδοσης 2022. 35 χρόνια του προγράμματος Έρασμος."
     },
     "75": {
       "name": "Ireland 2002 Euro Coin Set — 8 Coins (1 Cent–2 Euro)",

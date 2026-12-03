@@ -61,6 +61,24 @@
     }
     const renderSchema = () => { data.textContent = JSON.stringify(schema); };
     renderSchema();
+    const localiseMetadata = () => {
+      const language = document.documentElement.lang === 'el' ? 'el' : 'en';
+      const localName = helper.name(product, language);
+      const localDescription = helper.description(product, language);
+      const localTitle = `${localName} | Arkians Collectibles`;
+      document.title = localTitle;
+      setMeta('name', 'description', localDescription);
+      for (const [attribute, prefix] of [['property', 'og'], ['name', 'twitter']]) {
+        setMeta(attribute, `${prefix}:title`, localTitle);
+        setMeta(attribute, `${prefix}:description`, localDescription);
+      }
+      schema.name = localName;
+      schema.description = localDescription;
+      renderSchema();
+    };
+    localiseMetadata();
+    window.addEventListener('arkians:language-change', localiseMetadata);
+    new MutationObserver(localiseMetadata).observe(document.documentElement, {attributes: true, attributeFilter: ['lang']});
     // Only advertise the real product photo after it loads. A placeholder is
     // not a product image, and missing photos must not produce broken rich data.
     const image = document.getElementById('productImage');

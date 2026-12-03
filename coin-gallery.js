@@ -26,7 +26,7 @@
     const image = document.createElement('img');
     image.className = 'coin-card-image';
     image.src = photo.image;
-    image.alt = photo.name;
+    window.arkiansBindProductName(image, photo, 'alt');
     image.width = photo.pixels[0];
     image.height = photo.pixels[1];
     image.loading = 'lazy';
@@ -46,17 +46,17 @@
       card.className = 'coin-card coin-card-photo';
       card.id = `photo-${photo.id}`;
       card.dataset.galleryCoin = photo.id;
-      card.dataset.sortName = photo.name;
+      card.dataset.sortName = window.arkiansProductName(photo);
       card.dataset.sortYear = photo.year;
       card.dataset.sortPrice = '';
       const link = document.createElement('a');
       link.className = 'coin-image-wrapper';
       link.href = photo.image;
-      link.setAttribute('aria-label', photo.name);
+      window.arkiansBindProductName(link, photo, 'aria-label');
       link.append(window.arkiansCreatePhotoFrame(photo));
       const name = document.createElement('h3');
       name.className = 'coin-card-title';
-      name.textContent = photo.name;
+      window.arkiansBindProductName(name, photo);
       const meta = document.createElement('p');
       meta.className = 'coin-card-meta';
       meta.append(translated('span', '', `country_${photo.country.toLowerCase()}`, photo.country), ` · ${photo.year} · `,

@@ -27,6 +27,7 @@ const pages = {
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const money = cents => cents === null ? '' : `€${(cents / 100).toFixed(2)}`;
+const nameAttributes = (product, target = 'textContent') => `data-product-name-en="${escape(product.name)}" data-product-name-el="${escape(product.nameEl || product.name)}" data-product-name-target="${target}"`;
 const outputs = new Map();
 // Prepare all products before writing: a bad price, ID, identifier, stock value
 // or image path must fail without leaving a partially regenerated storefront.
@@ -66,7 +67,7 @@ const photoCards = '<div class="coin-grid">\n' + photographs.map(photo => {
           <a class="coin-gallery-image${photo.image_edit === 'ai-retouched' ? ' coin-gallery-image-retouched' : ''}" href="${escape(photo.image)}" aria-label="${escape(photo.name)}" style="${frame}">
             <img class="coin-card-image" src="${escape(photo.image)}" alt="${escape(photo.name)}" width="${photo.pixels[0]}" height="${photo.pixels[1]}" loading="lazy">
           </a>
-          <h3 class="coin-card-title">${escape(photo.name)}</h3>
+          <h3 class="coin-card-title" ${nameAttributes(photo)}>${escape(photo.name)}</h3>
           <p class="coin-stock-status" data-i18n="product_out_of_stock">Out of stock</p>
           <p class="coin-card-meta"><span data-i18n="country_${photo.country.toLowerCase()}">${escape(photo.country)}</span> · ${photo.year} · <span data-i18n="variant_uncolored">Uncoloured</span></p>
 ${photo.image_edit === 'ai-retouched' ? `          <p class="coin-photo-note"><span data-i18n="photo_retouched">AI retouch</span> · <a href="${escape(photo.image_original)}" data-i18n="photo_original">Original photo</a></p>` : ''}
@@ -178,10 +179,10 @@ for (const {id, product, actualImage, imageURL, productData, status} of prepared
   updated = updated.replace('<body>', `<body data-product-id="${id}">`);
   updated = updated.replace(/(<img\s+id="productImage"[\s\S]*?)src="[^"]*"([\s\S]*?)alt="[^"]*"/,
     (_match, before, middle) => `${before}src="${escape(actualImage || 'PRODUCT PHOTOS/product-placeholder.svg')}"${middle}alt="${escape(productData.name)}"`);
-  updated = updated.replace(/(<h1 id="productName">)[\s\S]*?(<\/h1>)/, (_match, start, end) => `${start}${escape(productData.name)}${end}`);
+  updated = updated.replace(/(<h1 id="productName">)[\s\S]*?(<\/h1>)/, (_match, start, end) => `${start.slice(0,-1)} ${nameAttributes({name: productData.name, nameEl: helper.name(product, 'el')})}>${escape(productData.name)}${end}`);
   updated = updated.replace(/(<div\s+id="productMeta"[\s\S]*?>)[\s\S]*?(<\/div>)/, (_match, start, end) => `${start}${escape(product.country)} · ${escape(product.year)}${end}`);
   updated = updated.replace(/(<div\s+id="productPrice"[\s\S]*?>)[\s\S]*?(<\/div>)/, (_match, start, end) => `${start}${money(product.price_cents)}${end}`);
-  updated = updated.replace(/(<p\s+id="productDescription"[\s\S]*?>)[\s\S]*?(<\/p>)/, (_match, start, end) => `${start}${escape(productData.description)}${end}`);
+  updated = updated.replace(/(<p\s+id="productDescription"[\s\S]*?>)[\s\S]*?(<\/p>)/, (_match, start, end) => `${start.slice(0,-1)} ${nameAttributes({name: productData.description, nameEl: helper.description(product, 'el')})}>${escape(productData.description)}${end}`);
   updated = updated.replace(/(<span id="productShipping">)[\s\S]*?(<\/span>)/, (_match, start, end) => `${start}${money(catalog.shipping_cents)}${end}`);
   updated = updated.replace(/<p id="productAvailability"[^>]*>[\s\S]*?<\/p>/, () => `<p id="productAvailability" data-i18n="${escape(status.key)}">${escape(status.en)}</p>`);
   if (!helper.canPurchase(product)) {

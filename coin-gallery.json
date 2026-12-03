@@ -95,7 +95,8 @@
         "sha256": "d8dde4a1a2b8e6fefea565e44e85a9c027b46b3afc953ecd7af19c3f43167501"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ίβαν Τσάνκαρ"
     },
     {
       "name": "2 Euro European Football Championship",
@@ -148,7 +149,8 @@
         "sha256": "a372234eddcfa271a9c41fd8bfffb8e031df3edb145bd0e30c9cf03a1fe3e003"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ευρωπαϊκό Πρωτάθλημα Ποδοσφαίρου"
     },
     {
       "name": "2 Euro Trenčín - European Capital of Culture",
@@ -201,7 +203,8 @@
         "sha256": "a65983af7926eeee67767fadff3cbe9f93f2ba723962d67717d77ab471d832eb"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Τρέντσιν — Πολιτιστική Πρωτεύουσα της Ευρώπης"
     },
     {
       "name": "2 Euro Rotary",
@@ -254,7 +257,8 @@
         "sha256": "8cab04878e599fd53d4aac2de63cd96e032c61c395026833d9d2a375e742af07"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ρόταρυ"
     },
     {
       "name": "2 Euro Energy Independence",
@@ -307,7 +311,8 @@
         "sha256": "c549611b868a26eb4d14a28e64e44f588a233ef0f3f1d3af9b315539bd17af1b"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ενεργειακή ανεξαρτησία"
     },
     {
       "name": "2 Euro Ireland Presidency of the Council of the EU",
@@ -360,7 +365,8 @@
         "sha256": "f8f66fcc47ef246943d164caaf850ca8a9b0ab81b00d623c57ad5551c2dcf4fa"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ιρλανδική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
     },
     {
       "name": "2 Euro Carlo Collodi - Pinocchio",
@@ -391,7 +397,8 @@
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
       "official_name_verified": false,
       "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κάρλο Κολόντι — Πινόκιο"
     },
     {
       "name": "2 Euro Saint Francis of Assisi",
@@ -444,7 +451,8 @@
         "sha256": "8cf748483c9b9331aff835c79eb7028b927b35607d5bfceeed24929b41f1ec53"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Άγιος Φραγκίσκος της Ασίζης"
     },
     {
       "name": "2 Euro Academy of Athens",
@@ -497,7 +505,8 @@
         "sha256": "9adff46f8aee1d8dedf035094daff088025fa8fa2bcaeb1e92646a8b7c19d8a3"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ακαδημία Αθηνών"
     },
     {
       "name": "2 Euro 200th Anniversary - Exodus of Missolonghi",
@@ -550,7 +559,8 @@
         "sha256": "4e47b00f4b68230e6934dcf3653eaa22a430e7b63fe662d6aaddb7d2bff2d733"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Έξοδο του Μεσολογγίου"
     },
     {
       "name": "2 Euro Konrad Adenauer",
@@ -603,7 +613,8 @@
         "sha256": "cffc7270f4a36c6ada5acb0c6ad14a2ab1e3a7e5d8c257d784b3f84392b6965f"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κόνραντ Αντενάουερ"
     },
     {
       "name": "2 Euro Sipsik",
@@ -656,7 +667,8 @@
         "sha256": "fb64260910c6bba1125af991061aba7f0dcbb7c8ae7c90c28ae31926b9eb1ffa"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Σίπσικ"
     },
     {
       "name": "2 Euro Cyprus Presidency of the Council of the EU",
@@ -709,7 +721,8 @@
         "sha256": "8744c1d23aca3bbd0da8eeac0e1cd09f3143ee291890e8da271a2afc4fcfdc88"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
     },
     {
       "name": "2 Euro Croatian Radiotelevision",
@@ -762,7 +775,8 @@
         "sha256": "b7dcab2b509bf4f388f6094b20896f85079a14d0ceb4c252cd68557ed6e5aea4"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κροατική Ραδιοτηλεόραση"
     },
     {
       "name": "2 Euro Monastery of Poblet",
@@ -815,7 +829,8 @@
         "sha256": "9db703ad9583b8af6dbe4bf73abf6cbc83d86b7b81aca8d5985919a36818288a"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Μονή Πομπλέτ"
     },
     {
       "name": "2 Euro Belgian Railways",
@@ -868,7 +883,8 @@
         "sha256": "bb9fcf92d22904cece22dbf9fadfaf1fde2eac1e03bbbfcfb6a72ce5b68582ea"
       },
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Βελγικοί Σιδηρόδρομοι"
     },
     {
       "index": 1,
@@ -924,7 +940,8 @@
       },
       "file": "croatia-2025-king-tomislav-clean-26bf5c83.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 1100 χρόνια του Βασιλείου της Κροατίας και της στέψης του βασιλιά Τόμισλαβ"
     },
     {
       "index": 2,
@@ -980,7 +997,8 @@
       },
       "file": "greece-2025-mikis-theodorakis-clean-c7176641.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκη Θεοδωράκη"
     },
     {
       "index": 3,
@@ -1036,7 +1054,8 @@
       },
       "file": "greece-2025-laskarina-bouboulina-clean-8f868c95.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από τον θάνατο της Λασκαρίνας Μπουμπουλίνας"
     },
     {
       "index": 4,
@@ -1044,7 +1063,7 @@
       "country": "Italy",
       "year": 2025,
       "feature": "amerigo-vespucci",
-      "name": "2 Euro Amerigo Vespucci Tour Mondiale 2023-2025",
+      "name": "2 Euro Amerigo Vespucci World Tour 2023–2025",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
       "official_name_verified": true,
       "id": "italy-2025-amerigo-vespucci",
@@ -1068,7 +1087,8 @@
       },
       "official_feature": "Amerigo Vespucci Tour Mondiale 2023-2025",
       "searchAliases": [
-        "2 Euro Amerigo Vespucci"
+        "2 Euro Amerigo Vespucci",
+        "2 Euro Amerigo Vespucci Tour Mondiale 2023-2025"
       ],
       "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-italy-2025-amerigo-vespucci.jpg",
       "original_metadata": {
@@ -1092,7 +1112,8 @@
       },
       "file": "italy-2025-amerigo-vespucci-clean-134b7060.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμιος περίπλους του Αμέρικο Βεσπούτσι 2023–2025"
     },
     {
       "index": 5,
@@ -1145,7 +1166,8 @@
       },
       "file": "italy-2025-jubilee-clean-82dcc67e.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ιωβηλαίο 2025"
     },
     {
       "index": 6,
@@ -1198,7 +1220,8 @@
       },
       "file": "latvia-2025-selija-clean-996d4ea0.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Σελία"
     },
     {
       "index": 7,
@@ -1254,7 +1277,8 @@
       },
       "file": "lithuania-2025-national-defence-clean-14b7b365.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Άμυνα"
     },
     {
       "index": 8,
@@ -1262,7 +1286,7 @@
       "country": "Lithuania",
       "year": 2025,
       "feature": "lithuania-minor",
-      "name": "2 Euro Lithuanian Ethnographic Regions – Lithuanian Minor",
+      "name": "2 Euro Lithuanian Ethnographic Regions — Lithuania Minor",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
       "official_name_verified": true,
       "id": "lithuania-2025-lithuania-minor",
@@ -1286,7 +1310,8 @@
       },
       "official_feature": "Lithuanian Ethnographic Regions – Lithuanian Minor",
       "searchAliases": [
-        "2 Euro Lithuania Minor"
+        "2 Euro Lithuania Minor",
+        "2 Euro Lithuanian Ethnographic Regions – Lithuanian Minor"
       ],
       "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-lithuania-2025-lithuania-minor.jpg",
       "original_metadata": {
@@ -1310,7 +1335,8 @@
       },
       "file": "lithuania-2025-lithuania-minor-clean-a2141b50.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Εθνογραφικές περιοχές της Λιθουανίας — Μικρή Λιθουανία"
     },
     {
       "index": 9,
@@ -1344,7 +1370,8 @@
       "searchAliases": [
         "2 Euro 100th anniversary of the birth of Miki Muster"
       ],
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκι Μούστερ"
     },
     {
       "index": 10,
@@ -1400,7 +1427,8 @@
       },
       "file": "spain-2025-salamanca-clean-119a522b.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Σαλαμάνκα — Μνημείο Παγκόσμιας Κληρονομιάς της ΟΥΝΕΣΚΟ"
     },
     {
       "index": 11,
@@ -1456,7 +1484,8 @@
       },
       "file": "belgium-2024-fight-against-cancer-clean-0dfd87c7.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Καταπολέμηση του καρκίνου στο Βέλγιο"
     },
     {
       "index": 12,
@@ -1512,7 +1541,8 @@
       },
       "file": "france-2024-paris-olympics-clean-a7725314.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Πύργος του Άιφελ"
     },
     {
       "index": 13,
@@ -1568,7 +1598,8 @@
       },
       "file": "greece-2024-penelope-delta-clean-4d0de828.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση της Πηνελόπης Δέλτα"
     },
     {
       "index": 14,
@@ -1624,7 +1655,8 @@
       },
       "file": "greece-2024-restoration-democracy-clean-894b9533.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 50 χρόνια από την αποκατάσταση της Δημοκρατίας στην Ελλάδα"
     },
     {
       "index": 15,
@@ -1677,7 +1709,8 @@
       },
       "file": "italy-2024-rita-levi-montalcini-clean-3c10371e.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ρίτα Λέβι-Μονταλτσίνι"
     },
     {
       "index": 16,
@@ -1733,7 +1766,8 @@
       },
       "file": "italy-2024-guardia-di-finanza-clean-5e5627e6.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 250 χρόνια από την ίδρυση της Ιταλικής Οικονομικής Αστυνομίας"
     },
     {
       "index": 17,
@@ -1789,7 +1823,8 @@
       },
       "file": "lithuania-2024-straw-gardens-clean-5c0a9fe6.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Λιθουανικοί αχυρένιοι κήποι — Άυλη Πολιτιστική Κληρονομιά της ΟΥΝΕΣΚΟ"
     },
     {
       "index": 19,
@@ -1845,7 +1880,8 @@
       },
       "file": "portugal-2024-carnation-revolution-clean-966d50a2.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 50 χρόνια από την 25η Απριλίου 1974"
     },
     {
       "index": 20,
@@ -1901,7 +1937,8 @@
       },
       "file": "portugal-2024-paris-olympics-clean-56d22b8a.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους 33ους Ολυμπιακούς Αγώνες"
     },
     {
       "index": 21,
@@ -1957,7 +1994,8 @@
       },
       "file": "slovenia-2024-national-university-library-clean-1e1cbef0.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 250 χρόνια της Εθνικής και Πανεπιστημιακής Βιβλιοθήκης της Σλοβενίας"
     },
     {
       "index": 22,
@@ -2013,7 +2051,8 @@
       },
       "file": "cyprus-2023-central-bank-clean-82f250c8.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 60 χρόνια από την ίδρυση της Κεντρικής Τράπεζας της Κύπρου"
     },
     {
       "index": 23,
@@ -2069,7 +2108,8 @@
       },
       "file": "estonia-2023-barn-swallow-clean-5e6966b7.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Σταβλοχελίδονο — Το εθνικό πτηνό της Εσθονίας"
     },
     {
       "index": 24,
@@ -2125,7 +2165,8 @@
       },
       "file": "italy-2023-air-force-clean-7006a6dc.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια της Ιταλικής Πολεμικής Αεροπορίας"
     },
     {
       "index": 25,
@@ -2178,7 +2219,8 @@
       },
       "file": "lithuania-2023-together-with-ukraine-clean-2ffde3ab.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Μαζί με την Ουκρανία"
     },
     {
       "index": 26,
@@ -2231,7 +2273,8 @@
       },
       "file": "portugal-2023-peace-clean-79b98d9c.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ειρήνη"
     },
     {
       "index": 27,
@@ -2287,7 +2330,8 @@
       },
       "file": "portugal-2023-world-youth-day-clean-8591e87b.png",
       "image_edit": "ai-retouched",
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμια Ημέρα Νεολαίας"
     },
     {
       "index": 28,
@@ -2343,7 +2387,8 @@
         },
         "sha256": "538c910d7e908793cabc753806c18e1962013c4f20e447f7c997875766925bcd"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη μετάγγιση αίματος στη Σλοβακία"
     },
     {
       "index": 29,
@@ -2399,7 +2444,8 @@
         },
         "sha256": "3ea261a6d696c3378d4bdb7cb086b1c988c158bd4e512f565789e33a611b93e5"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Γιόσιπ Πλέμελι, μαθηματικού και αστρονόμου"
     },
     {
       "index": 30,
@@ -2455,7 +2501,8 @@
         },
         "sha256": "230dcb98d98bd23ff721f93e61f8aa3dc5e464fdac573f800b89f1b379f295e9"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ ΟΥΝΕΣΚΟ — Κάθερες"
     },
     {
       "index": 31,
@@ -2508,7 +2555,8 @@
         },
         "sha256": "45fa6b645d0be55b33134aac109b65f2397debbd00e8808f1c0913f4928b7df2"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος"
     },
     {
       "index": 32,
@@ -2564,7 +2612,8 @@
         },
         "sha256": "fcc17b41cf69ca2afc8dc48be7c43879928e1cc797dec10ace832eb304bfbfc4"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη σύσταση της Οικονομικής Ένωσης Βελγίου–Λουξεμβούργου"
     },
     {
       "index": 34,
@@ -2620,7 +2669,8 @@
         },
         "sha256": "4320121359f500fa2c38ac4a380915c39089ce63d524876ca96437e0343f18ad"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την Ελληνική Επανάσταση"
     },
     {
       "index": 35,
@@ -2676,7 +2726,8 @@
         },
         "sha256": "be06ac612a6ee1a6f4caf2aa7d8e7ab638245be119449711530f7bdfacc6a015"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη διεθνή νομική αναγνώριση της Λετονίας"
     },
     {
       "index": 36,
@@ -2732,7 +2783,8 @@
         },
         "sha256": "065000517d29bd85ec7faa70c730ec17742d3ed92e652eba3089185205887936"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 10 χρόνια από τον γάμο του πρίγκιπα Αλβέρτου Β΄ και της πριγκίπισσας Σαρλίν"
     },
     {
       "index": 37,
@@ -2788,7 +2840,8 @@
         },
         "sha256": "81a7a8d5e71da647eb9b07cc0a2b33e8dcbefd0553bd30feaa07529d412a99fb"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους Ολυμπιακούς Αγώνες του Τόκιο 2020"
     },
     {
       "index": 38,
@@ -2844,7 +2897,8 @@
         },
         "sha256": "361178225557d2080dc4e0ce84db201ebc4f539f75ac073f102485e6bad978ef"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Αλεξάντερ Ντούμπτσεκ"
     },
     {
       "index": 39,
@@ -2900,7 +2954,8 @@
         },
         "sha256": "000e1cf28eae64ecbe36f2b25199359ca8bfca07dfdb1ae86f99e71ef7faf506"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από την ανακάλυψη της Ανταρκτικής"
     },
     {
       "index": 40,
@@ -2953,7 +3008,8 @@
         },
         "sha256": "4bf83c6aabac95cffeccbdd9581b5646b5bbae4ab7c07af7d638180d2b59c919"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Σαρλ ντε Γκωλ"
     },
     {
       "index": 41,
@@ -3006,7 +3062,8 @@
         },
         "sha256": "33d6e5bd96c01d3fbc123e26b3de18bd061b917232ef7992c06ed1b0931938eb"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κεραμική της Λατγαλίας"
     },
     {
       "index": 42,
@@ -3059,7 +3116,8 @@
         },
         "sha256": "d709d6938b02cecd81bc25c726051d59cbb220934063f84a7c3ea9de79a987b9"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 75 χρόνια των Ηνωμένων Εθνών"
     },
     {
       "index": 43,
@@ -3115,7 +3173,8 @@
         },
         "sha256": "35df76ee2629b804aed8637605500ad56162ed0f2fadc9306dec96b8c4cc8c9a"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 20 χρόνια από την ένταξη της Σλοβακίας στον Οργανισμό Οικονομικής Συνεργασίας και Ανάπτυξης"
     },
     {
       "index": 44,
@@ -3171,7 +3230,8 @@
         },
         "sha256": "3a5d39a5cd179eb7ea5c7c571ddbaf48a4ba22fb495aa2bc404be4f4090a279b"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Αραγονία και αρχιτεκτονική Μουδέχαρ"
     },
     {
       "index": 45,
@@ -3227,7 +3287,8 @@
         },
         "sha256": "8faa4e8d0bfe70e905c20c0679fa68bae5ddc27d54625b8f4f32a0184d8d5578"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια του Φεστιβάλ Τραγουδιού της Εσθονίας"
     },
     {
       "index": 46,
@@ -3283,7 +3344,8 @@
         },
         "sha256": "a6bc749ab509dd2508c9f711eec1539d169653742e16f5078ac09f462acd6fb2"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τον θάνατο του Ανδρέα Κάλβου"
     },
     {
       "index": 47,
@@ -3339,7 +3401,8 @@
         },
         "sha256": "1ad399a9b348d1cfc2646d08acd7372c5fee8b689d1a0b0a84b110ef89c635ee"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τον θάνατο του Μίλαν Ράστισλαβ Στέφανικ"
     },
     {
       "index": 49,
@@ -3395,7 +3458,8 @@
         },
         "sha256": "8098510a8822023c71ab383937aeaf67f2a67a6c0ed4f8d69124a3069a61b9bc"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Παλιά πόλη της Άβιλα και εκκλησίες εκτός των τειχών"
     },
     {
       "index": 50,
@@ -3451,7 +3515,8 @@
         },
         "sha256": "221e59345647dbba4fc0f792d6c024e8ba11453d91aec4515e40b357df7359fd"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ανεξαρτησία της Εσθονίας"
     },
     {
       "index": 51,
@@ -3507,7 +3572,8 @@
         },
         "sha256": "f981ea97c0d4af69b79656a98507c031dac61db86dd77d88b74de36271f16841"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 75 χρόνια από τον θάνατο του Κωστή Παλαμά"
     },
     {
       "index": 52,
@@ -3563,7 +3629,8 @@
         },
         "sha256": "fe50b0f466f5152c0e174c193b1a4002c082134adac0bfee3fda5038b85b9a6c"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 70 χρόνια από την ενσωμάτωση των Δωδεκανήσων"
     },
     {
       "index": 53,
@@ -3616,7 +3683,8 @@
         },
         "sha256": "5e13c02a47424e81205abdd5b7ea0eb8d9e1c278055c33e0ba85886c98ffecec"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ζέμγκαλε"
     },
     {
       "index": 55,
@@ -3672,7 +3740,8 @@
         },
         "sha256": "4a21e1eff03461fdbda9f817f1db21b820b735e1c82c9746eba5e096954c796b"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 250 χρόνια του Εθνικού Τυπογραφείου της Πορτογαλίας"
     },
     {
       "index": 56,
@@ -3728,7 +3797,8 @@
         },
         "sha256": "c7d3b60f7f3835c9f79f59e97f5be335ac8e773fa8f151809e6b1fd29c26fda0"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 250 χρόνια του Βοτανικού Κήπου Αζούντα"
     },
     {
       "index": 57,
@@ -3784,7 +3854,8 @@
         },
         "sha256": "455374092fd4b07cdcf68e06e864ec9a1779b73f6bafde6e74968a72c9f6a374"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 25 χρόνια από την ίδρυση της Σλοβακικής Δημοκρατίας"
     },
     {
       "index": 58,
@@ -3840,7 +3911,8 @@
         },
         "sha256": "d4896c05aecf25d96221c7f7bd055bdb7faa163433fb65adc206a092425fe7c4"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Σλοβενία — Παγκόσμια Ημέρα Μέλισσας"
     },
     {
       "index": 59,
@@ -3896,7 +3968,8 @@
         },
         "sha256": "f35da3c4199ef27a389f334d3f53a6b5b92ff81db084d8614922f74ed9d0043f"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Πάφος 2017 — Πολιτιστική Πρωτεύουσα της Ευρώπης"
     },
     {
       "index": 60,
@@ -3952,7 +4025,8 @@
         },
         "sha256": "389c33b9a38a2db6de4dc913b4165b6541b6f35a905b6cb61ecfe3cfde3c50df"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 60 χρόνια από τον θάνατο του Νίκου Καζαντζάκη"
     },
     {
       "index": 61,
@@ -4005,7 +4079,8 @@
         },
         "sha256": "ee624c73ae3235f3f3f245ce3446243c23b1256d804bec91263abca50dcc9077"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Αρχαιολογικός χώρος Φιλίππων"
     },
     {
       "index": 62,
@@ -4058,7 +4133,8 @@
         },
         "sha256": "4563ec227f715884265a97856841e34bfafa73cc57854afc138d54f73fd4a2c4"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Κουρζέμε"
     },
     {
       "index": 63,
@@ -4114,7 +4190,8 @@
         },
         "sha256": "38032619cc2c10d4cc7f189c6aad912f2242d2e6aab72ea3af85ad31a69c8278"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια της Πορτογαλικής Αστυνομίας Δημόσιας Ασφάλειας"
     },
     {
       "index": 64,
@@ -4170,7 +4247,8 @@
         },
         "sha256": "f21e306e7ece69031367cbef30bb2d1f6254b9029bc87735344ad5a49908d649"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 10 χρόνια του ευρώ στη Σλοβενία"
     },
     {
       "index": 65,
@@ -4226,7 +4304,8 @@
         },
         "sha256": "3e515343ad227572142551568f7fe6ef03c9f41fb20886d41d98fafe58cc99bf"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Εκκλησίες του Βασιλείου των Αστουριών"
     },
     {
       "index": 66,
@@ -4282,7 +4361,8 @@
         },
         "sha256": "00459edb9074660c98b8d678e3a842ee6507c96627d8f414e56a047208b6f6ff"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του συγγραφέα Ραούλ Μπραντάο"
     },
     {
       "index": 67,
@@ -4338,7 +4418,8 @@
         },
         "sha256": "bed08b3ce8b93e57b0021f0fce9df9c2516f352da4aeefd7cac200db083421cc"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 25 χρόνια από την ανεξαρτησία της Σλοβενίας"
     },
     {
       "index": 68,
@@ -4394,7 +4475,8 @@
         },
         "sha256": "9777b45a3ab47ee3f10f923b6a3a8bf3fa0c4d624f6040379da5f38876b02d98"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Πρώτη Σλοβακική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
     },
     {
       "index": 69,
@@ -4402,7 +4484,7 @@
       "country": "Spain",
       "year": 2016,
       "feature": "segovia",
-      "name": "2 Euro Unesco’s World Cultural and and Natural Heritage Sites – Segovia",
+      "name": "2 Euro UNESCO World Cultural and Natural Heritage Sites — Segovia",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
       "official_name_verified": true,
       "id": "spain-2016-segovia",
@@ -4426,7 +4508,8 @@
       },
       "official_feature": "Unesco’s World Cultural and and Natural Heritage Sites – Segovia",
       "searchAliases": [
-        "2 Euro Old Town of Segovia and its Aqueduct"
+        "2 Euro Old Town of Segovia and its Aqueduct",
+        "2 Euro Unesco’s World Cultural and and Natural Heritage Sites – Segovia"
       ],
       "file": "spain-2016-segovia-clean-0a6f1162.png",
       "image_edit": "ai-retouched",
@@ -4450,7 +4533,8 @@
         },
         "sha256": "c1f72690af8e2f2575cda1a13261ffdff9cf1d7cb44c6f845d4a4b6767115dc8"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμια Κληρονομιά της ΟΥΝΕΣΚΟ — Σεγκόβια"
     },
     {
       "index": 70,
@@ -4503,7 +4587,8 @@
         },
         "sha256": "f1eae5610b1a433e3987645ceb5d3ff4c17fed5f3cc9ca2be3f86c2feb5728a7"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Λετονική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
     },
     {
       "index": 71,
@@ -4556,7 +4641,8 @@
         },
         "sha256": "3c7f722b277009c89b85011d864342c9a8db2374db8fdba8898ced0ea86c535f"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Λιθουανική γλώσσα"
     },
     {
       "index": 73,
@@ -4612,7 +4698,8 @@
         },
         "sha256": "4df0086f2d6b524fdb42d19ca5a2a4f1845c5ff55ad1bb6952d2eed56a8eed17"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 800 χρόνια από την κατασκευή του πρώτου κάστρου στον Βράχο του Μονακό"
     },
     {
       "index": 74,
@@ -4665,7 +4752,8 @@
         },
         "sha256": "d0484bb0182d475199fea586fa3129c55ed28fcde878305c0f0bd5fc5bb85555"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 200 χρόνια από τη γέννηση του Λιούντοβιτ Στουρ"
     },
     {
       "index": 76,
@@ -4721,7 +4809,8 @@
         },
         "sha256": "f43171da41cc736e9f1665c1f8963e0c9d2f0c807aac080389224d5f7117c967"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Καταπολέμηση του έιτζ — Παγκόσμια Ημέρα κατά του έιτζ"
     },
     {
       "index": 77,
@@ -4777,7 +4866,8 @@
         },
         "sha256": "4560c53e8924a3bf29194fb072723f0e31f73797f675274d3ed63d4cb6d15656"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από την ένωση των Επτανήσων με την Ελλάδα (1864–2014)"
     },
     {
       "index": 78,
@@ -4833,7 +4923,8 @@
         },
         "sha256": "39ad73dbdec59c06e0f2b118ae950fbf62269230df0eb4d5053670f9a72e8c86"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Επίσημος αποχαιρετισμός στην πρώην βασίλισσα Βεατρίκη"
     },
     {
       "index": 79,
@@ -4889,7 +4980,8 @@
         },
         "sha256": "3b3b6d8d1f1f9987904089624a0192afaeecfccf3260405081c64d20ff22f577"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 40 χρόνια από την Επανάσταση της 25ης Απριλίου"
     },
     {
       "index": 80,
@@ -4945,7 +5037,8 @@
         },
         "sha256": "907734f6f1289c47336eec99a05051d196de3a6b593050e371dba640520b3a1b"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Διεθνές Έτος Οικογενειακής Γεωργίας"
     },
     {
       "index": 82,
@@ -5001,7 +5094,8 @@
         },
         "sha256": "278bc8ef0059b2bcaab15d36571ea3385d26a9e312fe67393bcfb72b3af374b0"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Αλλαγή αρχηγού κράτους"
     },
     {
       "index": 83,
@@ -5057,7 +5151,8 @@
         },
         "sha256": "6311193b7b75fa2d023a4022c86337b1d4131cf04377329806b25079155ab522"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από την ίδρυση του Βασιλικού Μετεωρολογικού Ινστιτούτου του Βελγίου"
     },
     {
       "index": 84,
@@ -5113,7 +5208,8 @@
         },
         "sha256": "b2de7a3d7e2972e5c247dbbfac6d24e0cb632060b6f84784141876a20686ddc9"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ανακοίνωση της παραίτησης της βασίλισσας Βεατρίκης από τον θρόνο"
     },
     {
       "index": 85,
@@ -5169,7 +5265,8 @@
         },
         "sha256": "e5cc2c5eb6553aee2e0be01900f4ebda20a7a72a3ecc20cf3a47ef23d008c2b8"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 250 χρόνια από την κατασκευή του Πύργου των Κληρικών"
     },
     {
       "index": 86,
@@ -5225,7 +5322,8 @@
         },
         "sha256": "3c61caf5bd1516404568e0d4e7a706b8e9eff1b863a243e68fccda31941c714b"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 1150 χρόνια από την αποστολή των Κυρίλλου και Μεθοδίου στη Μεγάλη Μοραβία"
     },
     {
       "index": 87,
@@ -5278,7 +5376,8 @@
         },
         "sha256": "af311d99e372623f4783a153b766ccfcc95d104d61bf507cbe29ba4647feaf18"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 800 χρόνια επισκέψεων στο σπήλαιο Ποστόινα"
     },
     {
       "index": 88,
@@ -5334,7 +5433,8 @@
         },
         "sha256": "095c50e0a90198435332cbecbdd9a901ddad1b1a93efb0786257f4b5724c3720"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 10 χρόνια του ευρώ"
     },
     {
       "index": 89,
@@ -5390,7 +5490,8 @@
         },
         "sha256": "0e30b345e931a5a060c0bdc9893818cfe588cecbdd48a36e8c234fe4228d9ab1"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Καθεδρικός Ναός του Μπούργος — Σειρά Παγκόσμιας Κληρονομιάς της ΟΥΝΕΣΚΟ"
     },
     {
       "index": 90,
@@ -5446,7 +5547,8 @@
         },
         "sha256": "5f4d2d5d54074a173944421623f20f57b5096491bd1ef325eabcaaf61a8a8ddb"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Παγκόσμιοι Θερινοί Αγώνες Σπέσιαλ Ολύμπικς — Αθήνα 2011"
     },
     {
       "index": 92,
@@ -5454,7 +5556,7 @@
       "country": "Greece",
       "year": 2010,
       "feature": "marathon",
-      "name": "2 Euro 2.500th anniversary of the Battle of Marathon",
+      "name": "2 Euro 2500th Anniversary of the Battle of Marathon",
       "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
       "official_name_verified": true,
       "id": "greece-2010-marathon",
@@ -5478,7 +5580,8 @@
       },
       "official_feature": "2.500th anniversary of the Battle of Marathon",
       "searchAliases": [
-        "2 Euro 2500th anniversary of the Battle of Marathon"
+        "2 Euro 2500th anniversary of the Battle of Marathon",
+        "2 Euro 2.500th anniversary of the Battle of Marathon"
       ],
       "file": "greece-2010-marathon-clean-ff2e950c.png",
       "image_edit": "ai-retouched",
@@ -5502,7 +5605,8 @@
         },
         "sha256": "6b6af1c76eee606524a80d61c28e9d585c41e03b1d51d6c347442c4292ad4d9d"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 2500 χρόνια από τη Μάχη του Μαραθώνα"
     },
     {
       "index": 93,
@@ -5558,7 +5662,8 @@
         },
         "sha256": "b8fa2627b42cb5a306bc4f931a1bff62aae0619a17526e74befe7477b80d6fa5"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ατόμιουμ"
     },
     {
       "index": 94,
@@ -5611,7 +5716,8 @@
         },
         "sha256": "38e07b79ad3a9e4206b3e086514bdd274f032408012266a0721e6e77e6dd3ec4"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη του Αυστριακού Κράτους"
     },
     {
       "index": 95,
@@ -5667,7 +5773,8 @@
         },
         "sha256": "23014c957d784e90d64ea2eaa469cd2c62cd4bf8611a2cef64ea73a0fb465d72"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ολυμπιακοί Αγώνες Αθήνα 2004"
     },
     {
       "index": 96,
@@ -5723,7 +5830,8 @@
         },
         "sha256": "cdd46e1482dd11eb822f0a7b2254961cfd355996e21dab9a53cb31bbc6f44123"
       },
-      "availability": "OutOfStock"
+      "availability": "OutOfStock",
+      "nameEl": "2 Ευρώ Ισπανική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
     },
     {
       "id": "greece-2007-treaty-of-rome",
