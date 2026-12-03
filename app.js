@@ -261,6 +261,7 @@ function renderNewArrivals() {
       <div class="coin-card-price">
         ${coinPriceMarkup(coin)}
       </div>
+      <button class="add-cart-button" type="button" data-coin-id="${coin.id}" ${window.ARKIANS_PRODUCT_SEO.canPurchase(coin) ? '' : 'disabled'}><span data-i18n="add_cart">Add to Cart</span></button>
     `;
 
     container.appendChild(card);

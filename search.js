@@ -38,17 +38,21 @@
     renderSummary();
     matches.forEach(({product,type}) => {
       const category = categories[type];
-      const link = document.createElement('a');
-      link.className = 'coin-card search-result';
-      link.href = type === 'photos' ? `coins.html#photo-${encodeURIComponent(product.id)}`
+      const card = document.createElement('article');
+      card.className = 'coin-card search-result';
+      const href = type === 'photos' ? `coins.html#photo-${encodeURIComponent(product.id)}`
         : type === 'coins' ? window.arkiansProductUrl(product.id)
         : `${category.url}#product-${encodeURIComponent(product.id)}`;
+      const imageLink = document.createElement('a');
+      imageLink.className = 'coin-image-wrapper coin-product-link';
+      imageLink.href = href;
+      window.arkiansBindProductName(imageLink, product, 'aria-label');
       const image = document.createElement('img');
       image.className = 'coin-card-image'; window.arkiansBindProductName(image, product, 'alt');
       image.addEventListener('error', () => { image.src = 'PRODUCT PHOTOS/product-placeholder.svg'; }, {once:true});
       image.src = product.image;
-      const title = document.createElement('div'); title.className = 'coin-card-title'; window.arkiansBindProductName(title, product);
-      const label = document.createElement('div'); label.className = 'coin-card-meta'; label.dataset.i18n = category.key;
+      const title = document.createElement('a'); title.href = href; title.className = 'coin-card-title coin-product-link'; window.arkiansBindProductName(title, product);
+      const label = document.createElement('span'); label.className = 'search-card-category'; label.dataset.i18n = category.key;
       const meta = document.createElement('div'); meta.className = 'coin-card-meta';
       const country = document.createElement('span');
       country.dataset.i18n = `country_${product.country.toLowerCase()}`;
@@ -66,9 +70,23 @@
       if (type === 'coins' && product.price !== null) price.textContent = `€${product.price.toFixed(2)}`;
       else if (type === 'coins' || type === 'photos') price.dataset.i18n = 'product_out_of_stock';
       else price.dataset.i18n = 'coming_soon';
-      link.append(type === 'photos' ? window.arkiansCreatePhotoFrame(product) : image, title, label, meta);
-      link.append(price);
-      container.appendChild(link);
+      meta.append(label);
+      imageLink.append(type === 'photos' ? window.arkiansCreatePhotoFrame(product) : image);
+      card.append(imageLink, title, meta, price);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'add-cart-button';
+      if (type === 'coins') {
+        button.dataset.coinId = product.id;
+        button.disabled = !window.ARKIANS_PRODUCT_SEO.canPurchase(product);
+        button.dataset.i18n = 'add_cart';
+      } else {
+        button.disabled = true;
+        button.dataset.i18n = type === 'photos' ? 'add_cart' : 'coming_soon';
+        if (type === 'photos') button.dataset.i18nAria = 'product_out_of_stock';
+      }
+      card.append(button);
+      container.appendChild(card);
     });
     window.arkiansTranslate?.();
   });

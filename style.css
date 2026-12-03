@@ -4316,3 +4316,74 @@ html:lang(el) :is(h1, h2, h3, h4, h5, h6) [data-i18n] {
 }
 
 @media (max-width: 600px) { .catalog-sort-dialog { max-width: 100%; } }
+
+/* Every visual row shares all field tracks, not only the purchase-button edge.
+   Subgrid recalculates naturally after sorting, translation, fonts and resizing. */
+@supports (grid-template-rows: subgrid) {
+  .coin-grid, .coins-results .coin-grid, .coin-gallery .coin-grid, .wishlist-grid {
+    row-gap: 0;
+    align-items: stretch;
+    grid-auto-flow: row;
+  }
+  .coin-grid > .coin-card, .wishlist-grid > .wishlist-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 6;
+    grid-column: auto;
+    row-gap: 0;
+    min-width: 0;
+    height: auto;
+    padding-bottom: 36px;
+    align-items: start;
+  }
+  .coin-grid > .coin-card > :first-child,
+  .wishlist-grid > .wishlist-card > .coin-image-wrapper {
+    grid-row: 1;
+    align-self: start;
+    min-width: 0;
+  }
+  .coin-grid > .coin-card > .coin-card-title,
+  .wishlist-grid > .wishlist-card > h3 {
+    grid-row: 2;
+    margin: 14px 0 0;
+    min-height: 0;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .coin-grid > .coin-card > .coin-card-meta,
+  .wishlist-grid > .wishlist-card > .wishlist-card-meta {
+    grid-row: 3;
+    margin: 8px 0 0;
+    min-height: 0;
+    line-height: 1.45;
+  }
+  .coin-grid > .coin-card > .coin-card-price,
+  .wishlist-grid > .wishlist-card > .wishlist-card-price,
+  .coin-grid > .coin-card > .coin-stock-status {
+    grid-row: 4;
+    margin: 10px 0 0;
+    min-height: 0;
+    line-height: 1.5;
+  }
+  .coin-grid > .coin-card > .coin-photo-note {
+    grid-row: 5;
+    margin: 8px 0 0;
+    min-height: 0;
+  }
+  .coin-grid > .coin-card > .add-cart-button,
+  .wishlist-grid > .wishlist-card > .add-cart-button {
+    grid-row: 6;
+    align-self: stretch;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    margin: 12px 0 0;
+    padding: 10px 8px;
+    line-height: 1.35;
+    white-space: normal;
+  }
+}
+.search-card-category { display: block; margin-top: 3px; color: #777; font-size: 12px; }
