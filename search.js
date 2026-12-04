@@ -36,6 +36,7 @@
     // Language changes update the heading and summary without losing the search.
     new MutationObserver(renderSummary).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
     renderSummary();
+    matches.sort((a, b) => Number(a.product.year) - Number(b.product.year));
     matches.forEach(({product,type}) => {
       const category = categories[type];
       const card = document.createElement('article');

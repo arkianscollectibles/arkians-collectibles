@@ -227,7 +227,7 @@ function renderNewArrivals() {
 
   container.innerHTML = "";
 
-  coins.slice(0, 4).forEach((coin) => {
+  coins.slice(0, 4).sort((a, b) => Number(a.year) - Number(b.year)).forEach((coin) => {
 
     const card =
       document.createElement("div");
@@ -633,6 +633,7 @@ async function renderWishlistPage() {
   }
 
 
+  savedCoins.sort((a, b) => Number(a.year) - Number(b.year));
   savedCoins.forEach((coin) => {
 
     const card =
@@ -1195,6 +1196,7 @@ function renderRelatedProducts(currentCoin) {
   container.innerHTML = "";
 
 
+  relatedCoins.sort((a, b) => Number(a.year) - Number(b.year));
   relatedCoins.forEach((coin) => {
 
     const card =
