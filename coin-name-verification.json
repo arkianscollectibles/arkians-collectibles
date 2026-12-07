@@ -1818,6 +1818,150 @@
       "official_name_verified": true,
       "kind": "product",
       "product_id": 104
+    },
+    {
+      "id": "slovenia-2011-franc-rozman-stane",
+      "name": "2 Euro 100th Anniversary of the Birth of Franc Rozman-Stane",
+      "country": "Slovenia",
+      "year": 2011,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovenia-2015-emona-ljubljana",
+      "name": "2 Euro Emona — Ljubljana",
+      "country": "Slovenia",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovenia-2022-joze-plecnik",
+      "name": "2 Euro 150th Anniversary of the Birth of Architect Jože Plečnik",
+      "country": "Slovenia",
+      "year": 2022,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovenia-2007-treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "country": "Slovenia",
+      "year": 2007,
+      "official_source": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovenia-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "country": "Slovenia",
+      "year": 2009,
+      "official_source": "https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-the-economic-and-monetary-union-2009",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovenia-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "country": "Slovenia",
+      "year": 2012,
+      "official_source": "https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-euro-cash-2012",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovenia-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "country": "Slovenia",
+      "year": 2015,
+      "official_source": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2009-freedom-democracy",
+      "name": "2 Euro 20th Anniversary of 17 November 1989 — Fight for Freedom and Democracy",
+      "country": "Slovakia",
+      "year": 2009,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/20th-anniversary-of-17-november-1989-day-of-the-fight-for-freedom-and-democracy/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "country": "Slovakia",
+      "year": 2009,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/10th-anniversary-of-economic-and-monetary-union/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "country": "Slovakia",
+      "year": 2012,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/ten-years-of-euro-banknotes-and-coins/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "country": "Slovakia",
+      "year": 2015,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/30th-anniversary-of-the-european-union-flag/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2017-universitas-istropolitana",
+      "name": "2 Euro 550th Anniversary of Universitas Istropolitana",
+      "country": "Slovakia",
+      "year": 2017,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/2-commemorative-coin/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2022-erasmus",
+      "name": "2 Euro 35 Years of the Erasmus Programme",
+      "country": "Slovakia",
+      "year": 2022,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/35th-anniversary-of-the-erasmus-programme/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2022-atmospheric-steam-engine",
+      "name": "2 Euro 300th Anniversary of Continental Europe’s First Atmospheric Steam Engine for Draining Mines",
+      "country": "Slovakia",
+      "year": 2022,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/300th-anniversary-of-the-construction-of-continental-europes-first-atmospheric-steam-engine-for-draining-mines/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2023-express-mail",
+      "name": "2 Euro 200th Anniversary of the Horse-Drawn Express Mail Service between Vienna and Bratislava",
+      "country": "Slovakia",
+      "year": 2023,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/200th-anniversary-of-the-start-of-the-horse-drawn-express-mail-coach-service-between-vienna-and-bratislava/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "slovakia-2024-kosice-peace-marathon",
+      "name": "2 Euro 100th Anniversary of the Košice Peace Marathon",
+      "country": "Slovakia",
+      "year": 2024,
+      "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/100th-anniversary-of-the-kosice-peace-marathon/",
+      "official_name_verified": true,
+      "kind": "photo"
     }
   ]
 }

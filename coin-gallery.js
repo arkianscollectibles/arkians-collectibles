@@ -22,6 +22,7 @@
     const frame = document.createElement('span');
     frame.className = 'coin-gallery-image';
     if (photo.image_edit === 'ai-retouched') frame.classList.add('coin-gallery-image-retouched');
+    if (photo.image_edit === 'official-original') frame.classList.add('coin-gallery-image-official');
     for (const [key, value] of Object.entries(photo.display)) frame.style.setProperty(`--gallery-image-${key}`, `${value}%`);
     const image = document.createElement('img');
     image.className = 'coin-card-image';
@@ -70,6 +71,11 @@
         original.href = photo.image_original;
         note.append(translated('span', '', 'photo_retouched', 'AI retouch'), ' · ', original);
         card.append(note);
+      }
+      if (photo.image_credit) {
+        const note = document.createElement('p'); note.className = 'coin-photo-note';
+        const credit = document.createElement('a'); credit.href = photo.image_source_page; credit.textContent = photo.image_credit;
+        note.append(credit); card.append(note);
       }
       const button = translated('button', 'add-cart-button', 'add_cart', 'Add to Cart');
       button.type = 'button';

@@ -2020,5 +2020,357 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "image_edit": "ai-retouched",
     "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2023/2-euro-spain-2023-council-presidency.jpg",
     "availability": "OutOfStock"
+  },
+  {
+    "id": "slovenia-2011-franc-rozman-stane",
+    "name": "2 Euro 100th Anniversary of the Birth of Franc Rozman-Stane",
+    "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Φραντς Ρόζμαν-Στάνε",
+    "country": "Slovenia",
+    "year": 2011,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2011-franc-rozman-stane.jpg",
+    "pixels": [
+      270,
+      270
+    ],
+    "display": {
+      "width": 95.56108,
+      "left": 1.15767,
+      "top": 1.5116
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html"
+  },
+  {
+    "id": "slovenia-2015-emona-ljubljana",
+    "name": "2 Euro Emona — Ljubljana",
+    "nameEl": "2 Ευρώ Έμονα — Λιουμπλιάνα",
+    "country": "Slovenia",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 94.48736,
+      "left": 1.531484,
+      "top": 2.406367
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+  },
+  {
+    "id": "slovenia-2022-joze-plecnik",
+    "name": "2 Euro 150th Anniversary of the Birth of Architect Jože Plečnik",
+    "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του αρχιτέκτονα Γιόζε Πλέτσνικ",
+    "country": "Slovenia",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik.jpg",
+    "pixels": [
+      540,
+      540
+    ],
+    "display": {
+      "width": 93.4375,
+      "left": 3.28125,
+      "top": 3.108218
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html"
+  },
+  {
+    "id": "slovenia-2007-treaty-of-rome",
+    "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+    "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
+    "country": "Slovenia",
+    "year": 2007,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome.jpg",
+    "pixels": [
+      260,
+      260
+    ],
+    "display": {
+      "width": 93.798263,
+      "left": 2.920487,
+      "top": 2.920487
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Banka Slovenije",
+    "image_source_page": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007"
+  },
+  {
+    "id": "slovenia-2009-economic-monetary-union",
+    "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+    "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+    "country": "Slovenia",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2009-economic-monetary-union.jpg",
+    "pixels": [
+      260,
+      260
+    ],
+    "display": {
+      "width": 96.40377,
+      "left": 1.056548,
+      "top": 0.871156
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Banka Slovenije",
+    "image_source_page": "https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-the-economic-and-monetary-union-2009"
+  },
+  {
+    "id": "slovenia-2012-euro-cash",
+    "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+    "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+    "country": "Slovenia",
+    "year": 2012,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2012-euro-cash.jpg",
+    "pixels": [
+      260,
+      255
+    ],
+    "display": {
+      "width": 96.022727,
+      "left": 1.803977,
+      "top": 2.542614
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Banka Slovenije",
+    "image_source_page": "https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-euro-cash-2012"
+  },
+  {
+    "id": "slovenia-2015-european-flag",
+    "name": "2 Euro 30th Anniversary of the European Flag",
+    "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+    "country": "Slovenia",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag.jpg",
+    "pixels": [
+      260,
+      257
+    ],
+    "display": {
+      "width": 101.64749,
+      "left": -0.823745,
+      "top": -0.628269
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Banka Slovenije",
+    "image_source_page": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015"
+  },
+  {
+    "id": "slovakia-2009-freedom-democracy",
+    "name": "2 Euro 20th Anniversary of 17 November 1989 — Fight for Freedom and Democracy",
+    "nameEl": "2 Ευρώ 20 χρόνια από τη 17η Νοεμβρίου 1989 — Αγώνας για ελευθερία και δημοκρατία",
+    "country": "Slovakia",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-freedom-democracy.jpg",
+    "pixels": [
+      150,
+      150
+    ],
+    "display": {
+      "width": 94.700169,
+      "left": 2.334248,
+      "top": 2.018581
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/20th-anniversary-of-17-november-1989-day-of-the-fight-for-freedom-and-democracy/"
+  },
+  {
+    "id": "slovakia-2009-economic-monetary-union",
+    "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+    "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+    "country": "Slovakia",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-economic-monetary-union.jpg",
+    "pixels": [
+      150,
+      150
+    ],
+    "display": {
+      "width": 93.4375,
+      "left": 3.28125,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/10th-anniversary-of-economic-and-monetary-union/"
+  },
+  {
+    "id": "slovakia-2012-euro-cash",
+    "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+    "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+    "country": "Slovakia",
+    "year": 2012,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2012-euro-cash.jpg",
+    "pixels": [
+      150,
+      150
+    ],
+    "display": {
+      "width": 93.4375,
+      "left": 3.28125,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/ten-years-of-euro-banknotes-and-coins/"
+  },
+  {
+    "id": "slovakia-2015-european-flag",
+    "name": "2 Euro 30th Anniversary of the European Flag",
+    "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+    "country": "Slovakia",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2015-european-flag.jpg",
+    "pixels": [
+      150,
+      150
+    ],
+    "display": {
+      "width": 93.4375,
+      "left": 3.28125,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/30th-anniversary-of-the-european-union-flag/"
+  },
+  {
+    "id": "slovakia-2017-universitas-istropolitana",
+    "name": "2 Euro 550th Anniversary of Universitas Istropolitana",
+    "nameEl": "2 Ευρώ 550 χρόνια του Πανεπιστημίου Ιστροπολιτάνα",
+    "country": "Slovakia",
+    "year": 2017,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2017-universitas-istropolitana.jpg",
+    "pixels": [
+      150,
+      150
+    ],
+    "display": {
+      "width": 96.659483,
+      "left": 1.34806,
+      "top": 1.34806
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/2-commemorative-coin/"
+  },
+  {
+    "id": "slovakia-2022-erasmus",
+    "name": "2 Euro 35 Years of the Erasmus Programme",
+    "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+    "country": "Slovakia",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-erasmus.jpg",
+    "pixels": [
+      1890,
+      1898
+    ],
+    "display": {
+      "width": 93.043664,
+      "left": 3.478168,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/35th-anniversary-of-the-erasmus-programme/"
+  },
+  {
+    "id": "slovakia-2022-atmospheric-steam-engine",
+    "name": "2 Euro 300th Anniversary of Continental Europe’s First Atmospheric Steam Engine for Draining Mines",
+    "nameEl": "2 Ευρώ 300 χρόνια από την πρώτη ατμοσφαιρική ατμομηχανή άντλησης ορυχείων στην ηπειρωτική Ευρώπη",
+    "country": "Slovakia",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-atmospheric-steam-engine.jpg",
+    "pixels": [
+      1890,
+      1898
+    ],
+    "display": {
+      "width": 93.043664,
+      "left": 3.478168,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/300th-anniversary-of-the-construction-of-continental-europes-first-atmospheric-steam-engine-for-draining-mines/"
+  },
+  {
+    "id": "slovakia-2023-express-mail",
+    "name": "2 Euro 200th Anniversary of the Horse-Drawn Express Mail Service between Vienna and Bratislava",
+    "nameEl": "2 Ευρώ 200 χρόνια της ταχυδρομικής σύνδεσης με ιππήλατη άμαξα μεταξύ Βιέννης και Μπρατισλάβας",
+    "country": "Slovakia",
+    "year": 2023,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2023-express-mail.jpg",
+    "pixels": [
+      1890,
+      1898
+    ],
+    "display": {
+      "width": 93.043664,
+      "left": 3.478168,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/200th-anniversary-of-the-start-of-the-horse-drawn-express-mail-coach-service-between-vienna-and-bratislava/"
+  },
+  {
+    "id": "slovakia-2024-kosice-peace-marathon",
+    "name": "2 Euro 100th Anniversary of the Košice Peace Marathon",
+    "nameEl": "2 Ευρώ 100 χρόνια του Μαραθωνίου Ειρήνης του Κόσιτσε",
+    "country": "Slovakia",
+    "year": 2024,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2024-kosice-peace-marathon.jpg",
+    "pixels": [
+      1890,
+      1898
+    ],
+    "display": {
+      "width": 93.043664,
+      "left": 3.478168,
+      "top": 3.28125
+    },
+    "image_edit": "official-original",
+    "availability": "OutOfStock",
+    "image_credit": "Národná banka Slovenska",
+    "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/100th-anniversary-of-the-kosice-peace-marathon/"
   }
 ];

@@ -1,0 +1,390 @@
+{
+  "checked_on": "2026-12-04",
+  "scope": "All uncoloured commemorative EUR2 designs issued through 2026, including common issues; excludes packaging and proof variants",
+  "countries": {
+    "Slovenia": {
+      "total": 22,
+      "added_count": 7,
+      "added_ids": [
+        "slovenia-2011-franc-rozman-stane",
+        "slovenia-2015-emona-ljubljana",
+        "slovenia-2022-joze-plecnik",
+        "slovenia-2007-treaty-of-rome",
+        "slovenia-2009-economic-monetary-union",
+        "slovenia-2012-euro-cash",
+        "slovenia-2015-european-flag"
+      ],
+      "catalogue": [
+        {
+          "id": "slovenia-2007-treaty-of-rome",
+          "kind": "gallery",
+          "year": 2007,
+          "feature": "treaty-of-rome",
+          "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+          "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης"
+        },
+        {
+          "id": "50",
+          "kind": "product",
+          "year": 2008,
+          "feature": "primoz-trubar",
+          "name": "2 Euro 500th anniversary of Primož Trubar's birth",
+          "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Πρίμοζ Τρούμπαρ"
+        },
+        {
+          "id": "slovenia-2009-economic-monetary-union",
+          "kind": "gallery",
+          "year": 2009,
+          "feature": "economic-monetary-union",
+          "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+          "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης"
+        },
+        {
+          "id": "52",
+          "kind": "product",
+          "year": 2010,
+          "feature": "ljubljana-botanical-garden",
+          "name": "2 Euro 200th anniversary of the Botanical Garden in Ljubljana",
+          "nameEl": "2 Ευρώ 200 χρόνια του Βοτανικού Κήπου της Λιουμπλιάνας"
+        },
+        {
+          "id": "slovenia-2011-franc-rozman-stane",
+          "kind": "gallery",
+          "year": 2011,
+          "feature": "franc-rozman-stane",
+          "name": "2 Euro 100th Anniversary of the Birth of Franc Rozman-Stane",
+          "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Φραντς Ρόζμαν-Στάνε"
+        },
+        {
+          "id": "slovenia-2012-euro-cash",
+          "kind": "gallery",
+          "year": 2012,
+          "feature": "euro-cash",
+          "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+          "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ"
+        },
+        {
+          "id": "slovenia-2013-postojna-cave",
+          "kind": "gallery",
+          "year": 2013,
+          "feature": "postojna-cave",
+          "name": "2 Euro 800th anniversary of visits to Postojna Cave",
+          "nameEl": "2 Ευρώ 800 χρόνια επισκέψεων στο σπήλαιο Ποστόινα"
+        },
+        {
+          "id": "38",
+          "kind": "product",
+          "year": 2014,
+          "feature": "barbara-celje",
+          "name": "2 Euro The 600th anniversary of the crowning of Barbara Celjska",
+          "nameEl": "2 Ευρώ 600 χρόνια από τη στέψη της Μπάρμπαρα Τσέλσκα"
+        },
+        {
+          "id": "slovenia-2015-emona-ljubljana",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "emona-ljubljana",
+          "name": "2 Euro Emona — Ljubljana",
+          "nameEl": "2 Ευρώ Έμονα — Λιουμπλιάνα"
+        },
+        {
+          "id": "slovenia-2015-european-flag",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "european-flag",
+          "name": "2 Euro 30th Anniversary of the European Flag",
+          "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας"
+        },
+        {
+          "id": "slovenia-2016-independence",
+          "kind": "gallery",
+          "year": 2016,
+          "feature": "independence",
+          "name": "2 Euro The 25th anniversary of independence of the Republic of Slovenia",
+          "nameEl": "2 Ευρώ 25 χρόνια από την ανεξαρτησία της Σλοβενίας"
+        },
+        {
+          "id": "slovenia-2017-euro-introduction",
+          "kind": "gallery",
+          "year": 2017,
+          "feature": "euro-introduction",
+          "name": "2 Euro The 10th anniversary of the euro in Slovenia",
+          "nameEl": "2 Ευρώ 10 χρόνια του ευρώ στη Σλοβενία"
+        },
+        {
+          "id": "slovenia-2018-world-bee-day",
+          "kind": "gallery",
+          "year": 2018,
+          "feature": "world-bee-day",
+          "name": "2 Euro Slovenia World Day of Bees",
+          "nameEl": "2 Ευρώ Σλοβενία — Παγκόσμια Ημέρα Μέλισσας"
+        },
+        {
+          "id": "40",
+          "kind": "product",
+          "year": 2019,
+          "feature": "university-ljubljana",
+          "name": "2 Euro The 100th anniversary of the foundation of the University of Ljubljana",
+          "nameEl": "2 Ευρώ 100 χρόνια από την ίδρυση του Πανεπιστημίου της Λιουμπλιάνας"
+        },
+        {
+          "id": "51",
+          "kind": "product",
+          "year": 2020,
+          "feature": "adam-bohoric",
+          "name": "2 Euro The 500th anniversary of the birth of Adam Bohorič",
+          "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Άνταμ Μπόχοριτς"
+        },
+        {
+          "id": "57",
+          "kind": "product",
+          "year": 2021,
+          "feature": "carniola-museum",
+          "name": "2 Euro The 200th anniversary of the establishment of Provincial Museum for Carniola, the first museum in Slovenia",
+          "nameEl": "2 Ευρώ 200 χρόνια από την ίδρυση του Επαρχιακού Μουσείου της Καρνιόλα, του πρώτου μουσείου της Σλοβενίας"
+        },
+        {
+          "id": "58",
+          "kind": "product",
+          "year": 2022,
+          "feature": "erasmus",
+          "name": "2 Euro 35 years of the Erasmus programme",
+          "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος"
+        },
+        {
+          "id": "slovenia-2022-joze-plecnik",
+          "kind": "gallery",
+          "year": 2022,
+          "feature": "joze-plecnik",
+          "name": "2 Euro 150th Anniversary of the Birth of Architect Jože Plečnik",
+          "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του αρχιτέκτονα Γιόζε Πλέτσνικ"
+        },
+        {
+          "id": "slovenia-2023-josip-plemelj",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "josip-plemelj",
+          "name": "2 Euro The 150th anniversary of the birth of Josip Plemelj (mathematician and astronomer)",
+          "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Γιόσιπ Πλέμελι, μαθηματικού και αστρονόμου"
+        },
+        {
+          "id": "slovenia-2024-national-university-library",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "national-university-library",
+          "name": "2 Euro 250 years of National and University Library (Narodna in univerzitetna knjižnica)",
+          "nameEl": "2 Ευρώ 250 χρόνια της Εθνικής και Πανεπιστημιακής Βιβλιοθήκης της Σλοβενίας"
+        },
+        {
+          "id": "slovenia-2025-miki-muster",
+          "kind": "gallery",
+          "year": 2025,
+          "feature": "miki-muster",
+          "name": "2 Euro The 100th anniversary of birth of Miki Muster",
+          "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκι Μούστερ"
+        },
+        {
+          "id": "slovenia-2026-ivan-cankar",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "ivan-cankar",
+          "name": "2 Euro Ivan Cankar",
+          "nameEl": "2 Ευρώ Ίβαν Τσάνκαρ"
+        }
+      ]
+    },
+    "Slovakia": {
+      "total": 22,
+      "added_count": 9,
+      "added_ids": [
+        "slovakia-2009-freedom-democracy",
+        "slovakia-2009-economic-monetary-union",
+        "slovakia-2012-euro-cash",
+        "slovakia-2015-european-flag",
+        "slovakia-2017-universitas-istropolitana",
+        "slovakia-2022-erasmus",
+        "slovakia-2022-atmospheric-steam-engine",
+        "slovakia-2023-express-mail",
+        "slovakia-2024-kosice-peace-marathon"
+      ],
+      "catalogue": [
+        {
+          "id": "slovakia-2009-economic-monetary-union",
+          "kind": "gallery",
+          "year": 2009,
+          "feature": "economic-monetary-union",
+          "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+          "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης"
+        },
+        {
+          "id": "slovakia-2009-freedom-democracy",
+          "kind": "gallery",
+          "year": 2009,
+          "feature": "freedom-democracy",
+          "name": "2 Euro 20th Anniversary of 17 November 1989 — Fight for Freedom and Democracy",
+          "nameEl": "2 Ευρώ 20 χρόνια από τη 17η Νοεμβρίου 1989 — Αγώνας για ελευθερία και δημοκρατία"
+        },
+        {
+          "id": "60",
+          "kind": "product",
+          "year": 2011,
+          "feature": "visegrad-group",
+          "name": "2 Euro 20th anniversary of the formation of the Visegrad Group",
+          "nameEl": "2 Ευρώ 20 χρόνια από τη συγκρότηση της Ομάδας του Βίσεγκραντ"
+        },
+        {
+          "id": "slovakia-2012-euro-cash",
+          "kind": "gallery",
+          "year": 2012,
+          "feature": "euro-cash",
+          "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+          "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ"
+        },
+        {
+          "id": "slovakia-2013-cyril-methodius",
+          "kind": "gallery",
+          "year": 2013,
+          "feature": "cyril-methodius",
+          "name": "2 Euro 1150th anniversary of the advent of the mission of Constantine and Methodius to Great Moravia",
+          "nameEl": "2 Ευρώ 1150 χρόνια από την αποστολή των Κυρίλλου και Μεθοδίου στη Μεγάλη Μοραβία"
+        },
+        {
+          "id": "70",
+          "kind": "product",
+          "year": 2014,
+          "feature": "eu-accession",
+          "name": "2 Euro 10th anniversary of the accession of the Slovak Republic to the European Union",
+          "nameEl": "2 Ευρώ 10 χρόνια από την ένταξη της Σλοβακίας στην Ευρωπαϊκή Ένωση"
+        },
+        {
+          "id": "slovakia-2015-european-flag",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "european-flag",
+          "name": "2 Euro 30th Anniversary of the European Flag",
+          "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας"
+        },
+        {
+          "id": "slovakia-2015-ludovit-stur",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "ludovit-stur",
+          "name": "2 Euro 200th anniversary of the birth of Ľudovít Štúr",
+          "nameEl": "2 Ευρώ 200 χρόνια από τη γέννηση του Λιούντοβιτ Στουρ"
+        },
+        {
+          "id": "slovakia-2016-council-presidency",
+          "kind": "gallery",
+          "year": 2016,
+          "feature": "council-presidency",
+          "name": "2 Euro The first Slovak Presidency of the Council of the European Union",
+          "nameEl": "2 Ευρώ Πρώτη Σλοβακική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
+        },
+        {
+          "id": "slovakia-2017-universitas-istropolitana",
+          "kind": "gallery",
+          "year": 2017,
+          "feature": "universitas-istropolitana",
+          "name": "2 Euro 550th Anniversary of Universitas Istropolitana",
+          "nameEl": "2 Ευρώ 550 χρόνια του Πανεπιστημίου Ιστροπολιτάνα"
+        },
+        {
+          "id": "slovakia-2018-slovak-republic",
+          "kind": "gallery",
+          "year": 2018,
+          "feature": "slovak-republic",
+          "name": "2 Euro The 25th anniversary of the establishment of the Slovak Republic",
+          "nameEl": "2 Ευρώ 25 χρόνια από την ίδρυση της Σλοβακικής Δημοκρατίας"
+        },
+        {
+          "id": "slovakia-2019-milan-rastislav-stefanik",
+          "kind": "gallery",
+          "year": 2019,
+          "feature": "milan-rastislav-stefanik",
+          "name": "2 Euro The 100th anniversary of the death of Milan Rastislav Štefánik",
+          "nameEl": "2 Ευρώ 100 χρόνια από τον θάνατο του Μίλαν Ράστισλαβ Στέφανικ"
+        },
+        {
+          "id": "slovakia-2020-oecd",
+          "kind": "gallery",
+          "year": 2020,
+          "feature": "oecd",
+          "name": "2 Euro 20th anniversary of Slovakia’s accession to the Organisation for Economic Co-operation and Development (OECD)",
+          "nameEl": "2 Ευρώ 20 χρόνια από την ένταξη της Σλοβακίας στον Οργανισμό Οικονομικής Συνεργασίας και Ανάπτυξης"
+        },
+        {
+          "id": "slovakia-2021-alexander-dubcek",
+          "kind": "gallery",
+          "year": 2021,
+          "feature": "alexander-dubcek",
+          "name": "2 Euro The 100th anniversary of the birth of Alexander Dubček",
+          "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Αλεξάντερ Ντούμπτσεκ"
+        },
+        {
+          "id": "slovakia-2022-atmospheric-steam-engine",
+          "kind": "gallery",
+          "year": 2022,
+          "feature": "atmospheric-steam-engine",
+          "name": "2 Euro 300th Anniversary of Continental Europe’s First Atmospheric Steam Engine for Draining Mines",
+          "nameEl": "2 Ευρώ 300 χρόνια από την πρώτη ατμοσφαιρική ατμομηχανή άντλησης ορυχείων στην ηπειρωτική Ευρώπη"
+        },
+        {
+          "id": "slovakia-2022-erasmus",
+          "kind": "gallery",
+          "year": 2022,
+          "feature": "erasmus",
+          "name": "2 Euro 35 Years of the Erasmus Programme",
+          "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος"
+        },
+        {
+          "id": "slovakia-2023-blood-transfusion",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "blood-transfusion",
+          "name": "2 Euro The 100th anniversary of the first blood transfusion in Slovakia",
+          "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη μετάγγιση αίματος στη Σλοβακία"
+        },
+        {
+          "id": "slovakia-2023-express-mail",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "express-mail",
+          "name": "2 Euro 200th Anniversary of the Horse-Drawn Express Mail Service between Vienna and Bratislava",
+          "nameEl": "2 Ευρώ 200 χρόνια της ταχυδρομικής σύνδεσης με ιππήλατη άμαξα μεταξύ Βιέννης και Μπρατισλάβας"
+        },
+        {
+          "id": "slovakia-2024-kosice-peace-marathon",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "kosice-peace-marathon",
+          "name": "2 Euro 100th Anniversary of the Košice Peace Marathon",
+          "nameEl": "2 Ευρώ 100 χρόνια του Μαραθωνίου Ειρήνης του Κόσιτσε"
+        },
+        {
+          "id": "69",
+          "kind": "product",
+          "year": 2025,
+          "feature": "ice-hockey",
+          "name": "2 Euro 100th anniversary of the first international sports tournament in the territory of the Slovak Republic – the Ice Hockey European Championship",
+          "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη διεθνή αθλητική διοργάνωση στη Σλοβακία — Ευρωπαϊκό Πρωτάθλημα Χόκεϊ επί Πάγου"
+        },
+        {
+          "id": "slovakia-2026-european-football-championship",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "european-football-championship",
+          "name": "2 Euro European Football Championship",
+          "nameEl": "2 Ευρώ Ευρωπαϊκό Πρωτάθλημα Ποδοσφαίρου"
+        },
+        {
+          "id": "slovakia-2026-trencin",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "trencin",
+          "name": "2 Euro Trenčín - European Capital of Culture",
+          "nameEl": "2 Ευρώ Τρέντσιν — Πολιτιστική Πρωτεύουσα της Ευρώπης"
+        }
+      ]
+    }
+  }
+}

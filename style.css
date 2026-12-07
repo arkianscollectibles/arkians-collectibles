@@ -4387,3 +4387,6 @@ html:lang(el) :is(h1, h2, h3, h4, h5, h6) [data-i18n] {
   }
 }
 .search-card-category { display: block; margin-top: 3px; color: #777; font-size: 12px; }
+
+/* Preserve the appearance of official source photographs. */
+.coin-gallery-image-official .coin-card-image { filter: none; }
