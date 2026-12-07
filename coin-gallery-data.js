@@ -442,16 +442,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2025,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-slovenia-2025-miki-muster.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2025-miki-muster-studio.png",
     "pixels": [
-      1600,
-      1320
+      1381,
+      1139
     ],
     "display": {
-      "width": 118.088468,
-      "left": -8.794234,
-      "top": -0.531349
+      "width": 119.700545,
+      "left": -9.330212,
+      "top": 0.940979
     },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-slovenia-2025-miki-muster.jpg",
     "availability": "OutOfStock"
   },
   {
@@ -2028,17 +2030,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2011,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2011-franc-rozman-stane.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2011-franc-rozman-stane-studio.png",
     "pixels": [
-      270,
-      270
+      1254,
+      1254
     ],
     "display": {
-      "width": 95.56108,
-      "left": 1.15767,
-      "top": 1.5116
+      "width": 97.237033,
+      "left": 1.652879,
+      "top": 1.575337
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2011-franc-rozman-stane.jpg",
     "availability": "OutOfStock",
     "image_credit": "ECB",
     "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html"
@@ -2050,17 +2053,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2015,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-studio.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.48736,
-      "left": 1.531484,
-      "top": 2.406367
+      "width": 95.183286,
+      "left": 2.711972,
+      "top": 2.218598
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana.jpg",
     "availability": "OutOfStock",
     "image_credit": "ECB",
     "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
@@ -2072,17 +2076,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2022,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-studio.png",
     "pixels": [
-      540,
-      540
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.4375,
-      "left": 3.28125,
-      "top": 3.108218
+      "width": 94.721605,
+      "left": 2.752501,
+      "top": 2.60143
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik.jpg",
     "availability": "OutOfStock",
     "image_credit": "ECB",
     "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html"
@@ -2094,17 +2099,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2007,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome-studio.png",
     "pixels": [
-      260,
-      260
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.798263,
-      "left": 2.920487,
-      "top": 2.920487
+      "width": 95.962838,
+      "left": 2.362945,
+      "top": 2.133369
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome.jpg",
     "availability": "OutOfStock",
     "image_credit": "Banka Slovenije",
     "image_source_page": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007"
@@ -2116,17 +2122,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2009,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2009-economic-monetary-union.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2009-economic-monetary-union-studio.png",
     "pixels": [
-      260,
-      260
+      1254,
+      1254
     ],
     "display": {
-      "width": 96.40377,
-      "left": 1.056548,
-      "top": 0.871156
+      "width": 98.297504,
+      "left": 1.360764,
+      "top": 0.616086
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2009-economic-monetary-union.jpg",
     "availability": "OutOfStock",
     "image_credit": "Banka Slovenije",
     "image_source_page": "https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-the-economic-and-monetary-union-2009"
@@ -2138,17 +2145,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2012,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2012-euro-cash.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2012-euro-cash-studio.png",
     "pixels": [
-      260,
-      255
+      1254,
+      1254
     ],
     "display": {
-      "width": 96.022727,
-      "left": 1.803977,
-      "top": 2.542614
+      "width": 97.075911,
+      "left": 2.042642,
+      "top": 1.345925
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2012-euro-cash.jpg",
     "availability": "OutOfStock",
     "image_credit": "Banka Slovenije",
     "image_source_page": "https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-euro-cash-2012"
@@ -2160,17 +2168,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovenia",
     "year": 2015,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-studio.png",
     "pixels": [
-      260,
-      257
+      1265,
+      1243
     ],
     "display": {
-      "width": 101.64749,
-      "left": -0.823745,
-      "top": -0.628269
+      "width": 101.80744,
+      "left": -0.300118,
+      "top": 0.947325
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag.jpg",
     "availability": "OutOfStock",
     "image_credit": "Banka Slovenije",
     "image_source_page": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015"
@@ -2182,17 +2191,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2009,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-freedom-democracy.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2009-freedom-democracy-studio.png",
     "pixels": [
-      150,
-      150
+      1254,
+      1254
     ],
     "display": {
-      "width": 94.700169,
-      "left": 2.334248,
-      "top": 2.018581
+      "width": 99.381361,
+      "left": 0.745203,
+      "top": 0.111191
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-freedom-democracy.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/20th-anniversary-of-17-november-1989-day-of-the-fight-for-freedom-and-democracy/"
@@ -2204,17 +2214,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2009,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-economic-monetary-union.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2009-economic-monetary-union-studio.png",
     "pixels": [
-      150,
-      150
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.4375,
-      "left": 3.28125,
-      "top": 3.28125
+      "width": 97.317795,
+      "left": 1.612723,
+      "top": 1.341103
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-economic-monetary-union.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/10th-anniversary-of-economic-and-monetary-union/"
@@ -2226,17 +2237,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2012,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2012-euro-cash.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2012-euro-cash-studio.png",
     "pixels": [
-      150,
-      150
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.4375,
-      "left": 3.28125,
-      "top": 3.28125
+      "width": 98.545521,
+      "left": 1.002287,
+      "top": 1.080872
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2012-euro-cash.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/ten-years-of-euro-banknotes-and-coins/"
@@ -2248,17 +2260,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2015,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2015-european-flag.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2015-european-flag-studio.png",
     "pixels": [
-      150,
-      150
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.4375,
-      "left": 3.28125,
-      "top": 3.28125
+      "width": 98.297504,
+      "left": 1.399958,
+      "top": 0.616086
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2015-european-flag.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/30th-anniversary-of-the-european-union-flag/"
@@ -2270,17 +2283,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2017,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2017-universitas-istropolitana.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2017-universitas-istropolitana-studio.png",
     "pixels": [
-      150,
-      150
+      1254,
+      1254
     ],
     "display": {
-      "width": 96.659483,
-      "left": 1.34806,
-      "top": 1.34806
+      "width": 99.04533,
+      "left": 1.03022,
+      "top": 0.279876
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2017-universitas-istropolitana.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/2-commemorative-coin/"
@@ -2292,17 +2306,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2022,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-erasmus.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2022-erasmus-studio.png",
     "pixels": [
-      1890,
-      1898
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.043664,
-      "left": 3.478168,
-      "top": 3.28125
+      "width": 93.7365,
+      "left": 3.43075,
+      "top": 3.2065
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-erasmus.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/35th-anniversary-of-the-erasmus-programme/"
@@ -2314,17 +2329,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2022,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-atmospheric-steam-engine.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2022-atmospheric-steam-engine-studio.png",
     "pixels": [
-      1890,
-      1898
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.043664,
-      "left": 3.478168,
+      "width": 93.4375,
+      "left": 3.691064,
       "top": 3.28125
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-atmospheric-steam-engine.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/300th-anniversary-of-the-construction-of-continental-europes-first-atmospheric-steam-engine-for-draining-mines/"
@@ -2336,17 +2352,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2023,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2023-express-mail.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2023-express-mail-studio.png",
     "pixels": [
-      1890,
-      1898
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.043664,
-      "left": 3.478168,
+      "width": 93.4375,
+      "left": 3.355762,
       "top": 3.28125
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2023-express-mail.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/200th-anniversary-of-the-start-of-the-horse-drawn-express-mail-coach-service-between-vienna-and-bratislava/"
@@ -2358,17 +2375,18 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "country": "Slovakia",
     "year": 2024,
     "colored": false,
-    "image": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2024-kosice-peace-marathon.jpg",
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2024-kosice-peace-marathon-studio.png",
     "pixels": [
-      1890,
-      1898
+      1254,
+      1254
     ],
     "display": {
-      "width": 93.043664,
-      "left": 3.478168,
-      "top": 3.28125
+      "width": 94.951884,
+      "left": 2.826935,
+      "top": 2.524058
     },
-    "image_edit": "official-original",
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2024-kosice-peace-marathon.jpg",
     "availability": "OutOfStock",
     "image_credit": "Národná banka Slovenska",
     "image_source_page": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/100th-anniversary-of-the-kosice-peace-marathon/"

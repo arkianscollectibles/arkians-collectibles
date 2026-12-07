@@ -72,7 +72,7 @@
         note.append(translated('span', '', 'photo_retouched', 'AI retouch'), ' · ', original);
         card.append(note);
       }
-      if (photo.image_credit) {
+      if (photo.image_credit && photo.image_edit !== 'ai-retouched') {
         const note = document.createElement('p'); note.className = 'coin-photo-note';
         const credit = document.createElement('a'); credit.href = photo.image_source_page; credit.textContent = photo.image_credit;
         note.append(credit); card.append(note);

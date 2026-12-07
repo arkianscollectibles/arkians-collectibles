@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-07",
+  "tool": "built-in image_gen",
+  "reference": "slovenia-2016-independence",
+  "prompt": "Retouch each target coin to neutral silver outer ring, pale champagne gold center and crisp natural studio detail matching the 2016 reference; preserve original inscriptions, dates, stars and motifs; full coin centered on pure white.",
+  "images": [
+    {
+      "id": "slovenia-2011-franc-rozman-stane",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2011-franc-rozman-stane-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2011-franc-rozman-stane.jpg",
+      "original_sha256": "ed393753bce27993729def9abd577ab359bea9adfc02885a1b713a3c3ddecd77"
+    },
+    {
+      "id": "slovenia-2015-emona-ljubljana",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana.jpg",
+      "original_sha256": "22e4ae735aad5d913726e343d9aaf7406cadeae118bfec9fcb17f5e6c6354248"
+    },
+    {
+      "id": "slovenia-2022-joze-plecnik",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik.jpg",
+      "original_sha256": "5117afc4f6a301bb651198a8c0f9fc1e90e799b360edd9f3b2efdb956fa68486"
+    },
+    {
+      "id": "slovenia-2007-treaty-of-rome",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome.jpg",
+      "original_sha256": "23bd165f2073fc328cfe389f9ddbfd5fe7ac25671f8580a3d0e415d5f11064e0"
+    },
+    {
+      "id": "slovenia-2009-economic-monetary-union",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2009-economic-monetary-union-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2009-economic-monetary-union.jpg",
+      "original_sha256": "ac1c36d91f7eea8654a8e37df1b1f89bfb1ea3cd32db20d3f0f2c36b3e8a29f4"
+    },
+    {
+      "id": "slovenia-2012-euro-cash",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2012-euro-cash-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2012-euro-cash.jpg",
+      "original_sha256": "70cd23bc06423f7b9e79e6da23d5edc1e2c42cfefcbc275138473fa799ac15af"
+    },
+    {
+      "id": "slovenia-2015-european-flag",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag.jpg",
+      "original_sha256": "f2b59250b9c41e9581bda33307ac422870b29edb73164a38a80ca7592293a9ac"
+    },
+    {
+      "id": "slovakia-2009-freedom-democracy",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2009-freedom-democracy-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-freedom-democracy.jpg",
+      "original_sha256": "fa167be5e42aab47f655369a7f5d18d34f661806d3df2c8b022887a8dac6c9fa"
+    },
+    {
+      "id": "slovakia-2009-economic-monetary-union",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2009-economic-monetary-union-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2009-economic-monetary-union.jpg",
+      "original_sha256": "7f2dfa03e3c061ab1a7bef16e91dd471f88d678c32b8637a0517ae85c75e5bc1"
+    },
+    {
+      "id": "slovakia-2012-euro-cash",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2012-euro-cash-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2012-euro-cash.jpg",
+      "original_sha256": "5544a05cad81ac00be3ae02dfd181c6235f01bf29ec50428aa8050907e3ad26e"
+    },
+    {
+      "id": "slovakia-2015-european-flag",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2015-european-flag-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2015-european-flag.jpg",
+      "original_sha256": "d6121899f2f94726876e73d03a9afe08294ff5c320e7ebeb3ef8c8eec2578914"
+    },
+    {
+      "id": "slovakia-2017-universitas-istropolitana",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2017-universitas-istropolitana-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2017-universitas-istropolitana.jpg",
+      "original_sha256": "2cac9931cf5f5b151c3937c45f63bf69027788abe5dc0735d303bc3495716634"
+    },
+    {
+      "id": "slovakia-2022-erasmus",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2022-erasmus-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-erasmus.jpg",
+      "original_sha256": "0da9072494246814821de20cbe877984c51b00255bec42fa927ddc2541143b6f"
+    },
+    {
+      "id": "slovakia-2022-atmospheric-steam-engine",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2022-atmospheric-steam-engine-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2022-atmospheric-steam-engine.jpg",
+      "original_sha256": "a4e84abe5f9fdfa739043f4eb0c7e38c7bc944c0e12c3ee258d3c493b104dd34"
+    },
+    {
+      "id": "slovakia-2023-express-mail",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2023-express-mail-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2023-express-mail.jpg",
+      "original_sha256": "f9509192813cf72f6826750e6b54336cc0dffc27acc966a52d664398f4caf199"
+    },
+    {
+      "id": "slovakia-2024-kosice-peace-marathon",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovakia-2024-kosice-peace-marathon-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovakia-2024-kosice-peace-marathon.jpg",
+      "original_sha256": "8d238cb83d04e468ccda22ffe45565dba98a84693696836bd655e01390b8c5a7"
+    },
+    {
+      "id": "slovenia-2025-miki-muster",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2025-miki-muster-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-slovenia-2025-miki-muster.jpg",
+      "original_sha256": "b420cc0a846b13fe407fbe9ba5b536424fff8c5cdbfbbc407693fb04c1a7a56f"
+    }
+  ]
+}
