@@ -133,3 +133,28 @@ Deno.test("all 33 Greek uncoloured issues use the owner's explicit December pric
   assert.equal(products[75].availability,"InStock");
   for(const id of [12,17,23,27,35]) { assert.equal(products[id].price_cents,null); assert.equal(products[id].availability,"OutOfStock"); }
 });
+
+Deno.test("December 14 screenshot prices reach Stripe with the correct editions", async () => {
+  const expected: Record<number, number> = {
+    105:300,58:400,106:400,57:400,14:1000,3:1000,21:1000,15:1000,
+    13:1000,107:1000,108:1000,109:1000,110:1000,1:1000,111:1000,
+    19:1000,20:1000,112:1000,113:400,114:400,115:3200,52:600,
+    50:500,116:400,117:400,118:450,119:550,120:600,38:450,51:400,
+    40:400,121:500,122:500,
+  };
+  const cart=Object.keys(expected).map(id=>({coin_id:Number(id),quantity:1}));
+  const {handler,captured}=fixture(cart);
+  assert.equal((await handler(request({price_cents:1}))).status,200);
+  assert.equal(captured.stripeCalls,1);
+  const params=captured.stripeParams!;
+  assert.equal(params.line_items.length,33);
+  for(const [index,item] of cart.entries()) {
+    assert.equal(params.line_items[index].price_data.unit_amount,expected[item.coin_id]);
+    const product=(catalogue.products as Record<string,any>)[item.coin_id];
+    assert.equal(product.availability,"InStock");
+    assert.equal(params.line_items[index].price_data.product_data.name,product.colored ? product.name : `${product.name} (Uncoloured)`);
+  }
+  assert.equal(params.line_items.reduce((sum:number,item:any)=>sum+item.price_data.unit_amount,0),25250);
+  assert.equal(params.shipping_options[0].shipping_rate_data.fixed_amount.amount,300);
+});
+

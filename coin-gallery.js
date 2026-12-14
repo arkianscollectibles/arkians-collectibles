@@ -61,7 +61,7 @@
       const meta = document.createElement('p');
       meta.className = 'coin-card-meta';
       meta.append(translated('span', '', `country_${photo.country.toLowerCase()}`, photo.country), ` · ${photo.year} · `,
-        translated('span', '', 'variant_uncolored', 'Uncoloured'));
+        translated('span', '', photo.colored ? 'variant_colored' : 'variant_uncolored', photo.colored ? 'Coloured' : 'Uncoloured'));
       const price = translated('div', 'coin-card-price coin-stock-status', 'product_out_of_stock', 'Out of stock');
       card.append(link, name, meta, price);
       if (photo.image_edit === 'ai-retouched') {

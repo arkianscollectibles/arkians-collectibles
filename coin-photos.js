@@ -4,7 +4,7 @@
   const faceLayout = window.ARKIANS_PRICES.coin_image_reference?.face;
   const photos = new Map(catalogue.filter(coin => coin.image_frame).map(coin => [coin.image, coin]));
   window.arkiansCoinVariant = coin => coin.colored === false
-    ? ' · <span data-i18n="variant_uncolored">Uncoloured</span>' : '';
+    ? ' · <span data-i18n="variant_uncolored">Uncoloured</span>' : coin.colored === true ? ' · <span data-i18n="variant_colored">Coloured</span>' : '';
 
   function prepare(image) {
     const coin = photos.get(image.getAttribute('src'));
@@ -41,7 +41,8 @@
       const label = document.createElement('span');
       label.dataset.i18n = 'photo_retouched';
       label.textContent = 'AI retouch';
-      credit.append(label, ` · ${coin.image_credit || 'ECB'}`);
+      credit.append(label);
+      if (coin.image_credit) credit.append(` · ${coin.image_credit}`);
     } else if (coin.image_credit && coin.image_credit !== 'ECB') {
       const label = document.createElement('span');
       label.dataset.i18n = 'photo_source';

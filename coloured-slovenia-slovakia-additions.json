@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "tool": "built-in image_gen",
+  "stock": "OutOfStock; no prices or checkout IDs assigned",
+  "images": [
+    {
+      "id": "slovenia-2015-emona-ljubljana-colored",
+      "country": "Slovenia",
+      "year": 2015,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-colored-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-colored.png",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. Emona Ljubljana Slovenia 2015. The supplied small colored disk is the INNER CORE: preserve its multicolor blue white red grid, gold geometric EMONA lettering and circumference inscription. Add the normal silver outer ring with twelve stars around it; do not make a gold outer ring. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins."
+    },
+    {
+      "id": "slovenia-2018-world-bee-day-colored",
+      "country": "Slovenia",
+      "year": 2018,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2018-world-bee-day-colored-gold-v3.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2018-world-bee-day-colored.png",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. World Bee Day Slovenia 2018: keep its gold honeycomb continent against vivid blue honeycomb and inscriptions SVETOVNI DAN ČEBEL, SLOVENIJA 2018. Remove plastic capsule, red background, screenshot edges. Preserve the coin itself. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins.",
+      "gold_correction_prompt": "Localized color correction only to image 1, the coloured Slovenia 2018 SVETOVNI DAN ČEBEL two euro coin. Change ONLY TWO dark olive/brown blank metallic sectors in the narrow annular inscription band immediately outside the blue/gold honeycomb center: the blank upper-right arc from about 12:15 to 3:00, and the blank lower-left arc from about 6:45 to 8:30. Lighten those two blank sectors to a soft pale champagne gold matching image 2 gold metal. Remove the dark brown/olive cast and hard rectangular shade boundaries so the band has even light champagne gold there. CRITICAL: DO NOT recolor the vivid yellow/gold honeycomb continents or bee: keep them exactly bright saturated gold as in image 1. Do not recolor the blue cells, red title letters, blue SLOVENIJA 2018 lettering, silver outer ring, stars, background, or other inscription-band areas. Preserve all geometry, texture, dimensions, layout and text. Image 2 is ONLY the pale gold color reference for the two blank arcs. No annotation lines, no red circles, no redesign. Same single centered coin on white."
+    },
+    {
+      "id": "slovenia-2016-independence-colored",
+      "country": "Slovenia",
+      "year": 2016,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2016-independence-colored-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2016-independence-colored.jpg",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. Slovenia 2016 independence. Keep the colored inner core exactly: navy manuscript background, Slovenian white blue red flag and coat of arms, gold 25 LET REPUBLIKA SLOVENIJA and 2016 lettering and cursive text. Change only metallic rim lighting and overall crispness. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins."
+    },
+    {
+      "id": "slovenia-2015-european-flag-colored",
+      "country": "Slovenia",
+      "year": 2015,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-colored-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-colored.png",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. Slovenia 2015 European flag. Preserve the colored inner core with blue European flag and twelve gold stars, red white blue green people holding it, SLOVENIJA and 1985–2015. Remove red background, plastic capsule, yellow screenshot overlay and UI. Show only the coin. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins."
+    },
+    {
+      "id": "slovenia-2017-euro-introduction-colored",
+      "country": "Slovenia",
+      "year": 2017,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2017-euro-introduction-colored-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2017-euro-introduction-colored.png",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. Slovenia 2017 ten years euro introduction. The source colored circular disk is the INNER CORE with flying swallows on blue sky and white inscription SLOVENIJA 2017 · 10 LET SKUPNE EVROPSKE VALUTE. Preserve the exact swallows arrangement and lettering. Add a normal silver outer ring with twelve stars around the source disk. Do not erase the blue or substitute gold. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins."
+    },
+    {
+      "id": "slovenia-2022-joze-plecnik-colored",
+      "country": "Slovenia",
+      "year": 2022,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-colored-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-colored.png",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. Slovenia 2022 Jože Plečnik. The source partial colored disk is the INNER CORE. Preserve the exact colored architectural grid collage, bookshelves on left, neutral engraved gold column and gold JOŽE PLEČNIK bottom band, monochrome face portrait on right. Complete just the small clipped lower arc naturally, add the normal silver outer ring with twelve stars. Preserve legible text, do not change portrait, grid or colors. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins."
+    },
+    {
+      "id": "slovakia-2026-european-football-championship-colored",
+      "country": "Slovakia",
+      "year": 2026,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovakia-2026-european-football-championship-colored-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovakia-2026-european-football-championship-colored.png",
+      "prompt": "Precise product image retouch. Image 1 is the edit target. Image 2 ONLY reference for neutral silver outer ring hue, realistic engraved stars and clean studio lighting. Slovakia 2026 European football championship anniversary. Source circular colored disk is the INNER CORE: red-shirt footballer white shorts blue socks, football, stadium green turf, gold laurel wreath and inscriptions MAJSTRI EURÓPY and SLOVENSKO 2026. Preserve player and all original colored artwork. Add the normal silver outer ring with twelve engraved stars around it. Do not recolor the center or change the footballer. Show ONE complete front-facing circular two-euro coin centered on pure white with a small even margin. Match outer ring to reference cool neutral silver, natural metallic relief, sharp clear detail. Preserve all target colors, exact words, dates and motifs. No capsule, hands, labels, UI, extra coins or watermark. Do not copy the reference inner design or recolor the colored inner core. Twelve engraved five-pointed stars on silver ring, as authentic €2 coins."
+    }
+  ]
+}

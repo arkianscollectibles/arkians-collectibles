@@ -59,8 +59,8 @@
       country.dataset.i18n = `country_${product.country.toLowerCase()}`;
       country.textContent = product.country;
       meta.append(country, ` · ${product.year}`);
-      if ((type === 'coins' || type === 'photos') && product.colored === false) {
-        const variant = document.createElement('span'); variant.dataset.i18n = 'variant_uncolored';
+      if ((type === 'coins' || type === 'photos') && typeof product.colored === 'boolean') {
+        const variant = document.createElement('span'); variant.dataset.i18n = product.colored ? 'variant_colored' : 'variant_uncolored';
         meta.append(' · ', variant);
       }
       if (type === 'photos' && product.image_edit === 'ai-retouched') {

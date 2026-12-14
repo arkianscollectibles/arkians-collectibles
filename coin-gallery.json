@@ -70,63 +70,27 @@
     "101": "dimitri-mitropoulos",
     "102": "manolis-andronicos",
     "103": "thrace-union",
-    "104": "first-greek-constitution"
+    "104": "first-greek-constitution",
+    "105": "ivan-cankar",
+    "106": "joze-plecnik",
+    "107": "emona-ljubljana",
+    "108": "world-bee-day",
+    "109": "european-flag",
+    "110": "euro-introduction",
+    "111": "european-football-championship",
+    "112": "miki-muster",
+    "113": "miki-muster",
+    "114": "slovak-republic",
+    "115": "treaty-of-rome",
+    "116": "josip-plemelj",
+    "117": "national-university-library",
+    "118": "independence",
+    "119": "emona-ljubljana",
+    "120": "european-flag",
+    "121": "world-bee-day",
+    "122": "euro-introduction"
   },
   "images": [
-    {
-      "name": "2 Euro Ivan Cankar",
-      "country": "Slovenia",
-      "year": 2026,
-      "file": "slovenia-2026-ivan-cankar-clean-006416a6.png",
-      "source_file": "εικόνα_Viber_2026-10-13_09-11-02-532.jpg",
-      "sha256": "006416a63f361b881b3afbbbf22295b0350b1adfc3baaea2d83aa9e51ef08110",
-      "pixels": [
-        1202,
-        1308
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 23,
-        "right": 1199,
-        "bottom": 1235
-      },
-      "display": {
-        "width": 92.666564,
-        "left": 4.032359,
-        "top": 1.164346
-      },
-      "id": "slovenia-2026-ivan-cankar",
-      "feature": "ivan-cankar",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2026-ivan-cankar-clean-006416a6.png",
-      "colored": false,
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
-      "official_name_verified": false,
-      "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
-      "image_original": "PRODUCT PHOTOS/COINS/2026/2-euro-ivan-cankar-2026.jpg",
-      "original_metadata": {
-        "file": "2-euro-ivan-cankar-2026.jpg",
-        "image": "PRODUCT PHOTOS/COINS/2026/2-euro-ivan-cankar-2026.jpg",
-        "pixels": [
-          1472,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 31,
-          "right": 1472,
-          "bottom": 1501
-        },
-        "display": {
-          "width": 93.4375,
-          "left": 3.53125,
-          "top": 1.033203
-        },
-        "sha256": "d8dde4a1a2b8e6fefea565e44e85a9c027b46b3afc953ecd7af19c3f43167501"
-      },
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ Ίβαν Τσάνκαρ"
-    },
     {
       "name": "2 Euro European Football Championship",
       "country": "Slovakia",
@@ -1146,47 +1110,6 @@
       "nameEl": "2 Ευρώ Εθνογραφικές περιοχές της Λιθουανίας — Μικρή Λιθουανία"
     },
     {
-      "index": 9,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-32-183.jpg",
-      "country": "Slovenia",
-      "year": 2025,
-      "feature": "miki-muster",
-      "name": "2 Euro The 100th anniversary of birth of Miki Muster",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
-      "official_name_verified": true,
-      "id": "slovenia-2025-miki-muster",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2025-miki-muster-studio.png",
-      "colored": false,
-      "sha256": "b420cc0a846b13fe407fbe9ba5b536424fff8c5cdbfbbc407693fb04c1a7a56f",
-      "pixels": [
-        1381,
-        1139
-      ],
-      "bounds": {
-        "left": 150,
-        "top": 27,
-        "right": 1219,
-        "bottom": 1105
-      },
-      "display": {
-        "width": 119.700545,
-        "left": -9.330212,
-        "top": 0.940979
-      },
-      "official_feature": "The 100th anniversary of birth of Miki Muster",
-      "searchAliases": [
-        "2 Euro 100th anniversary of the birth of Miki Muster"
-      ],
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκι Μούστερ",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-slovenia-2025-miki-muster.jpg",
-      "image_edit": "ai-retouched",
-      "retouched_on": "2026-12-07",
-      "retouch_reference": "slovenia-2016-independence",
-      "retouch_tool": "built-in image_gen",
-      "retouch_original_sha256": "b420cc0a846b13fe407fbe9ba5b536424fff8c5cdbfbbc407693fb04c1a7a56f"
-    },
-    {
       "index": 10,
       "source_file": "εικόνα_Viber_2026-10-13_11-54-32-321.jpg",
       "country": "Spain",
@@ -1640,63 +1563,6 @@
       "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους 33ους Ολυμπιακούς Αγώνες"
     },
     {
-      "index": 21,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-33-510.jpg",
-      "country": "Slovenia",
-      "year": 2024,
-      "feature": "national-university-library",
-      "name": "2 Euro 250 years of National and University Library (Narodna in univerzitetna knjižnica)",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
-      "official_name_verified": true,
-      "id": "slovenia-2024-national-university-library",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2024-national-university-library-clean-1e1cbef0.png",
-      "colored": false,
-      "sha256": "1e1cbef0b8fb4c46481eeeb550b5c4c7fcfb1b75c61a7f44f948865582ee4ab4",
-      "pixels": [
-        1193,
-        1319
-      ],
-      "bounds": {
-        "left": 2,
-        "top": 60,
-        "right": 1188,
-        "bottom": 1262
-      },
-      "display": {
-        "width": 92.737885,
-        "left": 3.99766,
-        "top": -1.726601
-      },
-      "official_feature": "250 years of National and University Library (Narodna in univerzitetna knjižnica)",
-      "searchAliases": [
-        "2 Euro 250th anniversary of the National and University Library"
-      ],
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-slovenia-2024-national-university-library.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-slovenia-2024-national-university-library.jpg",
-        "pixels": [
-          1448,
-          1600
-        ],
-        "bounds": {
-          "left": 3,
-          "top": 78,
-          "right": 1445,
-          "bottom": 1524
-        },
-        "display": {
-          "width": 93.566736,
-          "left": 3.466632,
-          "top": -2.102697
-        },
-        "sha256": "e2c64357030c723ea591b3e42c96a73f8ec69f2ba72b05709524fcd3dff10adb"
-      },
-      "file": "slovenia-2024-national-university-library-clean-1e1cbef0.png",
-      "image_edit": "ai-retouched",
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 250 χρόνια της Εθνικής και Πανεπιστημιακής Βιβλιοθήκης της Σλοβενίας"
-    },
-    {
       "index": 22,
       "source_file": "εικόνα_Viber_2026-10-13_11-54-33-585.jpg",
       "country": "Cyprus",
@@ -2088,63 +1954,6 @@
       },
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη μετάγγιση αίματος στη Σλοβακία"
-    },
-    {
-      "index": 29,
-      "source_file": "εικόνα_Viber_2026-10-13_11-54-34-592.jpg",
-      "country": "Slovenia",
-      "year": 2023,
-      "feature": "josip-plemelj",
-      "name": "2 Euro The 150th anniversary of the birth of Josip Plemelj (mathematician and astronomer)",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
-      "official_name_verified": true,
-      "id": "slovenia-2023-josip-plemelj",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2023-josip-plemelj-clean-f41df06e.png",
-      "colored": false,
-      "sha256": "f41df06e0950792c638ef3e717d6567c73a7c0b54dd4bcaabe6f6891294f8f4a",
-      "pixels": [
-        1232,
-        1277
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 8,
-        "right": 1227,
-        "bottom": 1258
-      },
-      "display": {
-        "width": 92.092,
-        "left": 4.390875,
-        "top": 2.3395
-      },
-      "official_feature": "The 150th anniversary of the birth of Josip Plemelj (mathematician and astronomer)",
-      "searchAliases": [
-        "2 Euro 150th anniversary of the birth of Josip Plemelj"
-      ],
-      "file": "slovenia-2023-josip-plemelj-clean-f41df06e.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2023/2-euro-slovenia-2023-josip-plemelj.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2023/2-euro-slovenia-2023-josip-plemelj.jpg",
-        "pixels": [
-          1543,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 18,
-          "right": 1543,
-          "bottom": 1562
-        },
-        "display": {
-          "width": 93.376983,
-          "left": 3.561508,
-          "top": 1.848203
-        },
-        "sha256": "3ea261a6d696c3378d4bdb7cb086b1c988c158bd4e512f565789e33a611b93e5"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Γιόσιπ Πλέμελι, μαθηματικού και αστρονόμου"
     },
     {
       "index": 30,
@@ -3272,120 +3081,6 @@
       "nameEl": "2 Ευρώ 250 χρόνια του Βοτανικού Κήπου Αζούντα"
     },
     {
-      "index": 57,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-496.jpg",
-      "country": "Slovakia",
-      "year": 2018,
-      "feature": "slovak-republic",
-      "name": "2 Euro The 25th anniversary of the establishment of the Slovak Republic",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
-      "official_name_verified": true,
-      "id": "slovakia-2018-slovak-republic",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovakia-2018-slovak-republic-clean-414aa83f.png",
-      "colored": false,
-      "sha256": "414aa83f2f6981a36c89e27d039b9e4ac6d8eb517850d4a9d1539bd0a851eb80",
-      "pixels": [
-        1215,
-        1295
-      ],
-      "bounds": {
-        "left": 8,
-        "top": 75,
-        "right": 1197,
-        "bottom": 1282
-      },
-      "display": {
-        "width": 94.056804,
-        "left": 3.608663,
-        "top": -2.868476
-      },
-      "official_feature": "The 25th anniversary of the establishment of the Slovak Republic",
-      "searchAliases": [
-        "2 Euro 25th anniversary of the Slovak Republic"
-      ],
-      "file": "slovakia-2018-slovak-republic-clean-414aa83f.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovakia-2018-slovak-republic.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovakia-2018-slovak-republic.jpg",
-        "pixels": [
-          1500,
-          1600
-        ],
-        "bounds": {
-          "left": 8,
-          "top": 96,
-          "right": 1497,
-          "bottom": 1589
-        },
-        "display": {
-          "width": 93.875586,
-          "left": 3.155748,
-          "top": -3.070538
-        },
-        "sha256": "455374092fd4b07cdcf68e06e864ec9a1779b73f6bafde6e74968a72c9f6a374"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 25 χρόνια από την ίδρυση της Σλοβακικής Δημοκρατίας"
-    },
-    {
-      "index": 58,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-548.jpg",
-      "country": "Slovenia",
-      "year": 2018,
-      "feature": "world-bee-day",
-      "name": "2 Euro Slovenia World Day of Bees",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
-      "official_name_verified": true,
-      "id": "slovenia-2018-world-bee-day",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2018-world-bee-day-clean-46d699b8.png",
-      "colored": false,
-      "sha256": "46d699b82ab67881eb028a374e2da6df3a68fad9b32d459b20e19e2cb56dba48",
-      "pixels": [
-        1196,
-        1315
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 62,
-        "right": 1194,
-        "bottom": 1267
-      },
-      "display": {
-        "width": 92.739627,
-        "left": 3.957728,
-        "top": -1.870073
-      },
-      "official_feature": "Slovenia World Day of Bees",
-      "searchAliases": [
-        "2 Euro World Bee Day"
-      ],
-      "file": "slovenia-2018-world-bee-day-clean-46d699b8.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovenia-2018-world-bee-day.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovenia-2018-world-bee-day.jpg",
-        "pixels": [
-          1455,
-          1601
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 83,
-          "right": 1455,
-          "bottom": 1539
-        },
-        "display": {
-          "width": 93.373326,
-          "left": 3.563337,
-          "top": -2.388951
-        },
-        "sha256": "d4896c05aecf25d96221c7f7bd055bdb7faa163433fb65adc206a092425fe7c4"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ Σλοβενία — Παγκόσμια Ημέρα Μέλισσας"
-    },
-    {
       "index": 59,
       "source_file": "εικόνα_Viber_2026-10-13_11-55-08-648.jpg",
       "country": "Cyprus",
@@ -3554,63 +3249,6 @@
       "nameEl": "2 Ευρώ 150 χρόνια της Πορτογαλικής Αστυνομίας Δημόσιας Ασφάλειας"
     },
     {
-      "index": 64,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-09-258.jpg",
-      "country": "Slovenia",
-      "year": 2017,
-      "feature": "euro-introduction",
-      "name": "2 Euro The 10th anniversary of the euro in Slovenia",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
-      "official_name_verified": true,
-      "id": "slovenia-2017-euro-introduction",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2017-euro-introduction-clean-82cb8277.png",
-      "colored": false,
-      "sha256": "82cb827764a253e7f5c7d22ce6c564cf6d3d372fdeae6d8724d12cf7870c9989",
-      "pixels": [
-        1164,
-        1351
-      ],
-      "bounds": {
-        "left": 2,
-        "top": 127,
-        "right": 1160,
-        "bottom": 1293
-      },
-      "display": {
-        "width": 93.27723,
-        "left": 3.69152,
-        "top": -7.239655
-      },
-      "official_feature": "The 10th anniversary of the euro in Slovenia",
-      "searchAliases": [
-        "2 Euro 10th anniversary of the introduction of the euro"
-      ],
-      "file": "slovenia-2017-euro-introduction-clean-82cb8277.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-slovenia-2017-euro-introduction.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-slovenia-2017-euro-introduction.jpg",
-        "pixels": [
-          1377,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 153,
-          "right": 1375,
-          "bottom": 1528
-        },
-        "display": {
-          "width": 93.573409,
-          "left": 3.53125,
-          "top": -7.459545
-        },
-        "sha256": "f21e306e7ece69031367cbef30bb2d1f6254b9029bc87735344ad5a49908d649"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 10 χρόνια του ευρώ στη Σλοβενία"
-    },
-    {
       "index": 65,
       "source_file": "εικόνα_Viber_2026-10-13_11-55-09-327.jpg",
       "country": "Spain",
@@ -3723,63 +3361,6 @@
       },
       "availability": "OutOfStock",
       "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του συγγραφέα Ραούλ Μπραντάο"
-    },
-    {
-      "index": 67,
-      "source_file": "εικόνα_Viber_2026-10-13_11-55-09-512.jpg",
-      "country": "Slovenia",
-      "year": 2016,
-      "feature": "independence",
-      "name": "2 Euro The 25th anniversary of independence of the Republic of Slovenia",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
-      "official_name_verified": true,
-      "id": "slovenia-2016-independence",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2016-independence-clean-2d352a7e.png",
-      "colored": false,
-      "sha256": "2d352a7e836007c9445198681fa90e0fdabaf6621422025875078ffe2facb3e5",
-      "pixels": [
-        1184,
-        1328
-      ],
-      "bounds": {
-        "left": 0,
-        "top": 84,
-        "right": 1180,
-        "bottom": 1288
-      },
-      "display": {
-        "width": 91.885382,
-        "left": 4.462521,
-        "top": -3.581395
-      },
-      "official_feature": "The 25th anniversary of independence of the Republic of Slovenia",
-      "searchAliases": [
-        "2 Euro 25th anniversary of Slovenia's independence"
-      ],
-      "file": "slovenia-2016-independence-clean-2d352a7e.png",
-      "image_edit": "ai-retouched",
-      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2016/2-euro-slovenia-2016-independence.jpg",
-      "original_metadata": {
-        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2016/2-euro-slovenia-2016-independence.jpg",
-        "pixels": [
-          1425,
-          1600
-        ],
-        "bounds": {
-          "left": 0,
-          "top": 113,
-          "right": 1425,
-          "bottom": 1539
-        },
-        "display": {
-          "width": 93.371976,
-          "left": 3.564012,
-          "top": -4.466734
-        },
-        "sha256": "bed08b3ce8b93e57b0021f0fce9df9c2516f352da4aeefd7cac200db083421cc"
-      },
-      "availability": "OutOfStock",
-      "nameEl": "2 Ευρώ 25 χρόνια από την ανεξαρτησία της Σλοβενίας"
     },
     {
       "index": 68,
@@ -5007,132 +4588,6 @@
       "retouch_original_sha256": "ed393753bce27993729def9abd577ab359bea9adfc02885a1b713a3c3ddecd77"
     },
     {
-      "id": "slovenia-2015-emona-ljubljana",
-      "country": "Slovenia",
-      "year": 2015,
-      "feature": "emona-ljubljana",
-      "name": "2 Euro Emona — Ljubljana",
-      "nameEl": "2 Ευρώ Έμονα — Λιουμπλιάνα",
-      "official_feature": "Emona — Ljubljana",
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Slovenia.jpg",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
-      "image_credit": "ECB",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-studio.png",
-      "file": "slovenia-2015-emona-ljubljana.jpg",
-      "source_file": "slovenia-2015-emona-ljubljana.jpg",
-      "sha256": "22e4ae735aad5d913726e343d9aaf7406cadeae118bfec9fcb17f5e6c6354248",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 17,
-        "top": 14,
-        "right": 1229,
-        "bottom": 1245
-      },
-      "display": {
-        "width": 95.183286,
-        "left": 2.711972,
-        "top": 2.218598
-      },
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_name_verified": true,
-      "image_edit": "ai-retouched",
-      "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
-      "added_on": "2026-12-04",
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana.jpg",
-      "retouched_on": "2026-12-07",
-      "retouch_reference": "slovenia-2016-independence",
-      "retouch_tool": "built-in image_gen",
-      "retouch_original_sha256": "22e4ae735aad5d913726e343d9aaf7406cadeae118bfec9fcb17f5e6c6354248"
-    },
-    {
-      "id": "slovenia-2022-joze-plecnik",
-      "country": "Slovenia",
-      "year": 2022,
-      "feature": "joze-plecnik",
-      "name": "2 Euro 150th Anniversary of the Birth of Architect Jože Plečnik",
-      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του αρχιτέκτονα Γιόζε Πλέτσνικ",
-      "official_feature": "150th Anniversary of the Birth of Architect Jože Plečnik",
-      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/SL-slovenia.jpg",
-      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
-      "image_credit": "ECB",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-studio.png",
-      "file": "slovenia-2022-joze-plecnik.jpg",
-      "source_file": "slovenia-2022-joze-plecnik.jpg",
-      "sha256": "5117afc4f6a301bb651198a8c0f9fc1e90e799b360edd9f3b2efdb956fa68486",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 10,
-        "top": 9,
-        "right": 1241,
-        "bottom": 1246
-      },
-      "display": {
-        "width": 94.721605,
-        "left": 2.752501,
-        "top": 2.60143
-      },
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_name_verified": true,
-      "image_edit": "ai-retouched",
-      "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
-      "added_on": "2026-12-04",
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik.jpg",
-      "retouched_on": "2026-12-07",
-      "retouch_reference": "slovenia-2016-independence",
-      "retouch_tool": "built-in image_gen",
-      "retouch_original_sha256": "5117afc4f6a301bb651198a8c0f9fc1e90e799b360edd9f3b2efdb956fa68486"
-    },
-    {
-      "id": "slovenia-2007-treaty-of-rome",
-      "country": "Slovenia",
-      "year": 2007,
-      "feature": "treaty-of-rome",
-      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
-      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
-      "official_feature": "50th Anniversary of the Treaty of Rome",
-      "image_source_url": "https://www.bsi.si/img/c485e54a-c455-427f-a350-d3c4569707a8/50-obletnica-podpisa-rimske-pogodbe-2007.jpg?fm=jpg&q=80&fit=max&crop=260%2C260%2C0%2C0",
-      "official_source": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007",
-      "image_credit": "Banka Slovenije",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome-studio.png",
-      "file": "slovenia-2007-treaty-of-rome.jpg",
-      "source_file": "slovenia-2007-treaty-of-rome.jpg",
-      "sha256": "23bd165f2073fc328cfe389f9ddbfd5fe7ac25671f8580a3d0e415d5f11064e0",
-      "pixels": [
-        1254,
-        1254
-      ],
-      "bounds": {
-        "left": 20,
-        "top": 15,
-        "right": 1225,
-        "bottom": 1236
-      },
-      "display": {
-        "width": 95.962838,
-        "left": 2.362945,
-        "top": 2.133369
-      },
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_name_verified": true,
-      "image_edit": "ai-retouched",
-      "image_source_page": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007",
-      "added_on": "2026-12-04",
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome.jpg",
-      "retouched_on": "2026-12-07",
-      "retouch_reference": "slovenia-2016-independence",
-      "retouch_tool": "built-in image_gen",
-      "retouch_original_sha256": "23bd165f2073fc328cfe389f9ddbfd5fe7ac25671f8580a3d0e415d5f11064e0"
-    },
-    {
       "id": "slovenia-2009-economic-monetary-union",
       "country": "Slovenia",
       "year": 2009,
@@ -5215,48 +4670,6 @@
       "retouch_reference": "slovenia-2016-independence",
       "retouch_tool": "built-in image_gen",
       "retouch_original_sha256": "70cd23bc06423f7b9e79e6da23d5edc1e2c42cfefcbc275138473fa799ac15af"
-    },
-    {
-      "id": "slovenia-2015-european-flag",
-      "country": "Slovenia",
-      "year": 2015,
-      "feature": "european-flag",
-      "name": "2 Euro 30th Anniversary of the European Flag",
-      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
-      "official_feature": "30th Anniversary of the European Flag",
-      "image_source_url": "https://www.bsi.si/img/ec8e81a8-76ae-4d81-bbe1-dbf1e9a42a6d/30-obletnica-zastave-evropske-unije-2015.jpg?fm=jpg&q=80&fit=max&crop=260%2C257%2C0%2C0",
-      "official_source": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015",
-      "image_credit": "Banka Slovenije",
-      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-studio.png",
-      "file": "slovenia-2015-european-flag.jpg",
-      "source_file": "slovenia-2015-european-flag.jpg",
-      "sha256": "f2b59250b9c41e9581bda33307ac422870b29edb73164a38a80ca7592293a9ac",
-      "pixels": [
-        1265,
-        1243
-      ],
-      "bounds": {
-        "left": 52,
-        "top": 29,
-        "right": 1198,
-        "bottom": 1190
-      },
-      "display": {
-        "width": 101.80744,
-        "left": -0.300118,
-        "top": 0.947325
-      },
-      "colored": false,
-      "availability": "OutOfStock",
-      "official_name_verified": true,
-      "image_edit": "ai-retouched",
-      "image_source_page": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015",
-      "added_on": "2026-12-04",
-      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag.jpg",
-      "retouched_on": "2026-12-07",
-      "retouch_reference": "slovenia-2016-independence",
-      "retouch_tool": "built-in image_gen",
-      "retouch_original_sha256": "f2b59250b9c41e9581bda33307ac422870b29edb73164a38a80ca7592293a9ac"
     },
     {
       "id": "slovakia-2009-freedom-democracy",
@@ -5635,6 +5048,78 @@
       "retouch_reference": "slovenia-2016-independence",
       "retouch_tool": "built-in image_gen",
       "retouch_original_sha256": "8d238cb83d04e468ccda22ffe45565dba98a84693696836bd655e01390b8c5a7"
+    },
+    {
+      "name": "2 Euro The 25th anniversary of independence of the Republic of Slovenia",
+      "nameEl": "2 Ευρώ 25 χρόνια από την ανεξαρτησία της Σλοβενίας",
+      "country": "Slovenia",
+      "year": 2016,
+      "feature": "independence",
+      "id": "slovenia-2016-independence-colored",
+      "colored": true,
+      "availability": "OutOfStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2016-independence-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2016-independence-colored.jpg",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 14,
+        "top": 14,
+        "right": 1231,
+        "bottom": 1240
+      },
+      "display": {
+        "width": 95.571472,
+        "left": 2.557224,
+        "top": 2.214264
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "c537460d6707196f2ebec990f3204504fed6d63b2cd9b4849fb5279c7eb25785"
+    },
+    {
+      "name": "2 Euro 150th Anniversary of the Birth of Architect Jože Plečnik",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του αρχιτέκτονα Γιόζε Πλέτσνικ",
+      "country": "Slovenia",
+      "year": 2022,
+      "feature": "joze-plecnik",
+      "id": "slovenia-2022-joze-plecnik-colored",
+      "colored": true,
+      "availability": "OutOfStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-colored.png",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 42,
+        "top": 44,
+        "right": 1199,
+        "bottom": 1218
+      },
+      "display": {
+        "width": 99.804621,
+        "left": 0.615018,
+        "top": -0.220667
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "ea7e558c5836fadfb8f628ad1d341f4342ae962aa8c9c339709efadacce612b6"
     }
   ],
   "skipped_images": [
@@ -7445,6 +6930,880 @@
       "product_id": 104,
       "converted_on": "2026-12-03",
       "price_cents": 350
+    },
+    {
+      "name": "2 Euro Ivan Cankar",
+      "country": "Slovenia",
+      "year": 2026,
+      "file": "slovenia-2026-ivan-cankar-clean-006416a6.png",
+      "source_file": "εικόνα_Viber_2026-10-13_09-11-02-532.jpg",
+      "sha256": "006416a63f361b881b3afbbbf22295b0350b1adfc3baaea2d83aa9e51ef08110",
+      "pixels": [
+        1202,
+        1308
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 23,
+        "right": 1199,
+        "bottom": 1235
+      },
+      "display": {
+        "width": 92.666564,
+        "left": 4.032359,
+        "top": 1.164346
+      },
+      "id": "slovenia-2026-ivan-cankar",
+      "feature": "ivan-cankar",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2026-ivan-cankar-clean-006416a6.png",
+      "colored": false,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
+      "official_name_verified": false,
+      "official_verification_note": "The ECB 2026 catalogue returned HTTP 404 on 2026-10-13; verification against an issuer or EU Official Journal is pending.",
+      "image_original": "PRODUCT PHOTOS/COINS/2026/2-euro-ivan-cankar-2026.jpg",
+      "original_metadata": {
+        "file": "2-euro-ivan-cankar-2026.jpg",
+        "image": "PRODUCT PHOTOS/COINS/2026/2-euro-ivan-cankar-2026.jpg",
+        "pixels": [
+          1472,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 31,
+          "right": 1472,
+          "bottom": 1501
+        },
+        "display": {
+          "width": 93.4375,
+          "left": 3.53125,
+          "top": 1.033203
+        },
+        "sha256": "d8dde4a1a2b8e6fefea565e44e85a9c027b46b3afc953ecd7af19c3f43167501"
+      },
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Ίβαν Τσάνκαρ",
+      "product_id": 105,
+      "converted_on": "2026-12-14",
+      "price_cents": 300
+    },
+    {
+      "id": "slovenia-2022-joze-plecnik",
+      "country": "Slovenia",
+      "year": 2022,
+      "feature": "joze-plecnik",
+      "name": "2 Euro 150th Anniversary of the Birth of Architect Jože Plečnik",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του αρχιτέκτονα Γιόζε Πλέτσνικ",
+      "official_feature": "150th Anniversary of the Birth of Architect Jože Plečnik",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/SL-slovenia.jpg",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "image_credit": "ECB",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-studio.png",
+      "file": "slovenia-2022-joze-plecnik.jpg",
+      "source_file": "slovenia-2022-joze-plecnik.jpg",
+      "sha256": "5117afc4f6a301bb651198a8c0f9fc1e90e799b360edd9f3b2efdb956fa68486",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 10,
+        "top": 9,
+        "right": 1241,
+        "bottom": 1246
+      },
+      "display": {
+        "width": 94.721605,
+        "left": 2.752501,
+        "top": 2.60143
+      },
+      "colored": false,
+      "availability": "InStock",
+      "official_name_verified": true,
+      "image_edit": "ai-retouched",
+      "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "added_on": "2026-12-04",
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik.jpg",
+      "retouched_on": "2026-12-07",
+      "retouch_reference": "slovenia-2016-independence",
+      "retouch_tool": "built-in image_gen",
+      "retouch_original_sha256": "5117afc4f6a301bb651198a8c0f9fc1e90e799b360edd9f3b2efdb956fa68486",
+      "product_id": 106,
+      "converted_on": "2026-12-14",
+      "price_cents": 400
+    },
+    {
+      "name": "2 Euro Emona — Ljubljana",
+      "nameEl": "2 Ευρώ Έμονα — Λιουμπλιάνα",
+      "country": "Slovenia",
+      "year": 2015,
+      "feature": "emona-ljubljana",
+      "id": "slovenia-2015-emona-ljubljana-colored",
+      "colored": true,
+      "availability": "InStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-colored.png",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1263,
+        1246
+      ],
+      "bounds": {
+        "left": 74,
+        "top": 51,
+        "right": 1173,
+        "bottom": 1180
+      },
+      "display": {
+        "width": 104.527513,
+        "left": -1.601666,
+        "top": -0.939576
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "a4099e34a15266be92473aa5c5a6e023e7912f369ab9615e6828b51f1cf6034d",
+      "product_id": 107,
+      "converted_on": "2026-12-14",
+      "price_cents": 1000
+    },
+    {
+      "name": "2 Euro Slovenia World Day of Bees",
+      "nameEl": "2 Ευρώ Σλοβενία — Παγκόσμια Ημέρα Μέλισσας",
+      "country": "Slovenia",
+      "year": 2018,
+      "feature": "world-bee-day",
+      "id": "slovenia-2018-world-bee-day-colored",
+      "colored": true,
+      "availability": "InStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2018-world-bee-day-colored-gold-v3.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2018-world-bee-day-colored.png",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 43,
+        "top": 38,
+        "right": 1189,
+        "bottom": 1212
+      },
+      "display": {
+        "width": 99.804621,
+        "left": 0.973169,
+        "top": 0.256868
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "a2edf8196333a78c33bf1294687e0787bdb6c7b604df466f67448fd08166fa5e",
+      "product_id": 108,
+      "converted_on": "2026-12-14",
+      "price_cents": 1000
+    },
+    {
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+      "country": "Slovenia",
+      "year": 2015,
+      "feature": "european-flag",
+      "id": "slovenia-2015-european-flag-colored",
+      "colored": true,
+      "availability": "InStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-colored.png",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 43,
+        "top": 37,
+        "right": 1199,
+        "bottom": 1219
+      },
+      "display": {
+        "width": 99.129124,
+        "left": 0.90974,
+        "top": 0.356387
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "f9bdf772e6bfebc394df781d79425b77740e59a88565a0d6d1e20d751b2ffd6e",
+      "product_id": 109,
+      "converted_on": "2026-12-14",
+      "price_cents": 1000
+    },
+    {
+      "name": "2 Euro The 10th anniversary of the euro in Slovenia",
+      "nameEl": "2 Ευρώ 10 χρόνια του ευρώ στη Σλοβενία",
+      "country": "Slovenia",
+      "year": 2017,
+      "feature": "euro-introduction",
+      "id": "slovenia-2017-euro-introduction-colored",
+      "colored": true,
+      "availability": "InStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2017-euro-introduction-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2017-euro-introduction-colored.png",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1263,
+        1246
+      ],
+      "bounds": {
+        "left": 68,
+        "top": 53,
+        "right": 1175,
+        "bottom": 1190
+      },
+      "display": {
+        "width": 103.792051,
+        "left": -1.074236,
+        "top": -1.074236
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "ce49068c754c0553eef4508cb51cbe906f10f5a00cd0078383f4f9c65442b333",
+      "product_id": 110,
+      "converted_on": "2026-12-14",
+      "price_cents": 1000
+    },
+    {
+      "name": "2 Euro European Football Championship",
+      "nameEl": "2 Ευρώ Ευρωπαϊκό Πρωτάθλημα Ποδοσφαίρου",
+      "country": "Slovakia",
+      "year": 2026,
+      "feature": "european-football-championship",
+      "id": "slovakia-2026-european-football-championship-colored",
+      "colored": true,
+      "availability": "InStock",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovakia-2026-european-football-championship-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovakia-2026-european-football-championship-colored.png",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1297,
+        1212
+      ],
+      "bounds": {
+        "left": 112,
+        "top": 49,
+        "right": 1172,
+        "bottom": 1144
+      },
+      "display": {
+        "width": 110.674372,
+        "left": -4.782534,
+        "top": -0.899971
+      },
+      "added_on": "2026-12-14",
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "8b6157d7a3a19318ca555b15b94b229b68cc6960d105538d178a9de92cbc873a",
+      "product_id": 111,
+      "converted_on": "2026-12-14",
+      "price_cents": 1000
+    },
+    {
+      "name": "2 Euro The 100th anniversary of birth of Miki Muster",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκι Μούστερ",
+      "country": "Slovenia",
+      "year": 2025,
+      "feature": "miki-muster",
+      "id": "slovenia-2025-miki-muster-colored",
+      "colored": true,
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/COLORED-SLOVENIA-SLOVAKIA/slovenia-2025-miki-muster-colored-studio.png",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2025-miki-muster-colored.jpg",
+      "image_edit": "ai-retouched",
+      "image_origin": "user-supplied coloured edition",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 40,
+        "top": 41,
+        "right": 1199,
+        "bottom": 1208
+      },
+      "display": {
+        "width": 100.403278,
+        "left": 0.398859,
+        "top": -0.001473
+      },
+      "searchAliases": [
+        "coloured",
+        "colored",
+        "έγχρωμο"
+      ],
+      "retouch_original_sha256": "e2dc7c2ed2447e65cc95c78e4a7c9a8dcca20403dfe22c7b24b3d1343c3ac483",
+      "product_id": 112,
+      "converted_on": "2026-12-14",
+      "price_cents": 1000,
+      "availability": "InStock"
+    },
+    {
+      "index": 9,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-32-183.jpg",
+      "country": "Slovenia",
+      "year": 2025,
+      "feature": "miki-muster",
+      "name": "2 Euro The 100th anniversary of birth of Miki Muster",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "official_name_verified": true,
+      "id": "slovenia-2025-miki-muster",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2025-miki-muster-studio.png",
+      "colored": false,
+      "sha256": "b420cc0a846b13fe407fbe9ba5b536424fff8c5cdbfbbc407693fb04c1a7a56f",
+      "pixels": [
+        1381,
+        1139
+      ],
+      "bounds": {
+        "left": 150,
+        "top": 27,
+        "right": 1219,
+        "bottom": 1105
+      },
+      "display": {
+        "width": 119.700545,
+        "left": -9.330212,
+        "top": 0.940979
+      },
+      "official_feature": "The 100th anniversary of birth of Miki Muster",
+      "searchAliases": [
+        "2 Euro 100th anniversary of the birth of Miki Muster"
+      ],
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 100 χρόνια από τη γέννηση του Μίκι Μούστερ",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2025/2-euro-slovenia-2025-miki-muster.jpg",
+      "image_edit": "ai-retouched",
+      "retouched_on": "2026-12-07",
+      "retouch_reference": "slovenia-2016-independence",
+      "retouch_tool": "built-in image_gen",
+      "retouch_original_sha256": "b420cc0a846b13fe407fbe9ba5b536424fff8c5cdbfbbc407693fb04c1a7a56f",
+      "product_id": 113,
+      "converted_on": "2026-12-14",
+      "price_cents": 400
+    },
+    {
+      "index": 57,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-496.jpg",
+      "country": "Slovakia",
+      "year": 2018,
+      "feature": "slovak-republic",
+      "name": "2 Euro The 25th anniversary of the establishment of the Slovak Republic",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+      "official_name_verified": true,
+      "id": "slovakia-2018-slovak-republic",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovakia-2018-slovak-republic-clean-414aa83f.png",
+      "colored": false,
+      "sha256": "414aa83f2f6981a36c89e27d039b9e4ac6d8eb517850d4a9d1539bd0a851eb80",
+      "pixels": [
+        1215,
+        1295
+      ],
+      "bounds": {
+        "left": 8,
+        "top": 75,
+        "right": 1197,
+        "bottom": 1282
+      },
+      "display": {
+        "width": 94.056804,
+        "left": 3.608663,
+        "top": -2.868476
+      },
+      "official_feature": "The 25th anniversary of the establishment of the Slovak Republic",
+      "searchAliases": [
+        "2 Euro 25th anniversary of the Slovak Republic"
+      ],
+      "file": "slovakia-2018-slovak-republic-clean-414aa83f.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovakia-2018-slovak-republic.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovakia-2018-slovak-republic.jpg",
+        "pixels": [
+          1500,
+          1600
+        ],
+        "bounds": {
+          "left": 8,
+          "top": 96,
+          "right": 1497,
+          "bottom": 1589
+        },
+        "display": {
+          "width": 93.875586,
+          "left": 3.155748,
+          "top": -3.070538
+        },
+        "sha256": "455374092fd4b07cdcf68e06e864ec9a1779b73f6bafde6e74968a72c9f6a374"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 25 χρόνια από την ίδρυση της Σλοβακικής Δημοκρατίας",
+      "product_id": 114,
+      "converted_on": "2026-12-14",
+      "price_cents": 400
+    },
+    {
+      "id": "slovenia-2007-treaty-of-rome",
+      "country": "Slovenia",
+      "year": 2007,
+      "feature": "treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
+      "official_feature": "50th Anniversary of the Treaty of Rome",
+      "image_source_url": "https://www.bsi.si/img/c485e54a-c455-427f-a350-d3c4569707a8/50-obletnica-podpisa-rimske-pogodbe-2007.jpg?fm=jpg&q=80&fit=max&crop=260%2C260%2C0%2C0",
+      "official_source": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007",
+      "image_credit": "Banka Slovenije",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome-studio.png",
+      "file": "slovenia-2007-treaty-of-rome.jpg",
+      "source_file": "slovenia-2007-treaty-of-rome.jpg",
+      "sha256": "23bd165f2073fc328cfe389f9ddbfd5fe7ac25671f8580a3d0e415d5f11064e0",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 20,
+        "top": 15,
+        "right": 1225,
+        "bottom": 1236
+      },
+      "display": {
+        "width": 95.962838,
+        "left": 2.362945,
+        "top": 2.133369
+      },
+      "colored": false,
+      "availability": "InStock",
+      "official_name_verified": true,
+      "image_edit": "ai-retouched",
+      "image_source_page": "https://www.bsi.si/sl/gotovina/numizmatika/50-obletnica-podpisa-rimske-pogodbe-2007",
+      "added_on": "2026-12-04",
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2007-treaty-of-rome.jpg",
+      "retouched_on": "2026-12-07",
+      "retouch_reference": "slovenia-2016-independence",
+      "retouch_tool": "built-in image_gen",
+      "retouch_original_sha256": "23bd165f2073fc328cfe389f9ddbfd5fe7ac25671f8580a3d0e415d5f11064e0",
+      "product_id": 115,
+      "converted_on": "2026-12-14",
+      "price_cents": 3200
+    },
+    {
+      "index": 29,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-34-592.jpg",
+      "country": "Slovenia",
+      "year": 2023,
+      "feature": "josip-plemelj",
+      "name": "2 Euro The 150th anniversary of the birth of Josip Plemelj (mathematician and astronomer)",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+      "official_name_verified": true,
+      "id": "slovenia-2023-josip-plemelj",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2023-josip-plemelj-clean-f41df06e.png",
+      "colored": false,
+      "sha256": "f41df06e0950792c638ef3e717d6567c73a7c0b54dd4bcaabe6f6891294f8f4a",
+      "pixels": [
+        1232,
+        1277
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 8,
+        "right": 1227,
+        "bottom": 1258
+      },
+      "display": {
+        "width": 92.092,
+        "left": 4.390875,
+        "top": 2.3395
+      },
+      "official_feature": "The 150th anniversary of the birth of Josip Plemelj (mathematician and astronomer)",
+      "searchAliases": [
+        "2 Euro 150th anniversary of the birth of Josip Plemelj"
+      ],
+      "file": "slovenia-2023-josip-plemelj-clean-f41df06e.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2023/2-euro-slovenia-2023-josip-plemelj.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2023/2-euro-slovenia-2023-josip-plemelj.jpg",
+        "pixels": [
+          1543,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 18,
+          "right": 1543,
+          "bottom": 1562
+        },
+        "display": {
+          "width": 93.376983,
+          "left": 3.561508,
+          "top": 1.848203
+        },
+        "sha256": "3ea261a6d696c3378d4bdb7cb086b1c988c158bd4e512f565789e33a611b93e5"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του Γιόσιπ Πλέμελι, μαθηματικού και αστρονόμου",
+      "product_id": 116,
+      "converted_on": "2026-12-14",
+      "price_cents": 400
+    },
+    {
+      "index": 21,
+      "source_file": "εικόνα_Viber_2026-10-13_11-54-33-510.jpg",
+      "country": "Slovenia",
+      "year": 2024,
+      "feature": "national-university-library",
+      "name": "2 Euro 250 years of National and University Library (Narodna in univerzitetna knjižnica)",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "official_name_verified": true,
+      "id": "slovenia-2024-national-university-library",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2024-national-university-library-clean-1e1cbef0.png",
+      "colored": false,
+      "sha256": "1e1cbef0b8fb4c46481eeeb550b5c4c7fcfb1b75c61a7f44f948865582ee4ab4",
+      "pixels": [
+        1193,
+        1319
+      ],
+      "bounds": {
+        "left": 2,
+        "top": 60,
+        "right": 1188,
+        "bottom": 1262
+      },
+      "display": {
+        "width": 92.737885,
+        "left": 3.99766,
+        "top": -1.726601
+      },
+      "official_feature": "250 years of National and University Library (Narodna in univerzitetna knjižnica)",
+      "searchAliases": [
+        "2 Euro 250th anniversary of the National and University Library"
+      ],
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-slovenia-2024-national-university-library.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2024/2-euro-slovenia-2024-national-university-library.jpg",
+        "pixels": [
+          1448,
+          1600
+        ],
+        "bounds": {
+          "left": 3,
+          "top": 78,
+          "right": 1445,
+          "bottom": 1524
+        },
+        "display": {
+          "width": 93.566736,
+          "left": 3.466632,
+          "top": -2.102697
+        },
+        "sha256": "e2c64357030c723ea591b3e42c96a73f8ec69f2ba72b05709524fcd3dff10adb"
+      },
+      "file": "slovenia-2024-national-university-library-clean-1e1cbef0.png",
+      "image_edit": "ai-retouched",
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 250 χρόνια της Εθνικής και Πανεπιστημιακής Βιβλιοθήκης της Σλοβενίας",
+      "product_id": 117,
+      "converted_on": "2026-12-14",
+      "price_cents": 400
+    },
+    {
+      "index": 67,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-09-512.jpg",
+      "country": "Slovenia",
+      "year": 2016,
+      "feature": "independence",
+      "name": "2 Euro The 25th anniversary of independence of the Republic of Slovenia",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "official_name_verified": true,
+      "id": "slovenia-2016-independence",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2016-independence-clean-2d352a7e.png",
+      "colored": false,
+      "sha256": "2d352a7e836007c9445198681fa90e0fdabaf6621422025875078ffe2facb3e5",
+      "pixels": [
+        1184,
+        1328
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 84,
+        "right": 1180,
+        "bottom": 1288
+      },
+      "display": {
+        "width": 91.885382,
+        "left": 4.462521,
+        "top": -3.581395
+      },
+      "official_feature": "The 25th anniversary of independence of the Republic of Slovenia",
+      "searchAliases": [
+        "2 Euro 25th anniversary of Slovenia's independence"
+      ],
+      "file": "slovenia-2016-independence-clean-2d352a7e.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2016/2-euro-slovenia-2016-independence.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2016/2-euro-slovenia-2016-independence.jpg",
+        "pixels": [
+          1425,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 113,
+          "right": 1425,
+          "bottom": 1539
+        },
+        "display": {
+          "width": 93.371976,
+          "left": 3.564012,
+          "top": -4.466734
+        },
+        "sha256": "bed08b3ce8b93e57b0021f0fce9df9c2516f352da4aeefd7cac200db083421cc"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 25 χρόνια από την ανεξαρτησία της Σλοβενίας",
+      "product_id": 118,
+      "converted_on": "2026-12-14",
+      "price_cents": 450
+    },
+    {
+      "id": "slovenia-2015-emona-ljubljana",
+      "country": "Slovenia",
+      "year": 2015,
+      "feature": "emona-ljubljana",
+      "name": "2 Euro Emona — Ljubljana",
+      "nameEl": "2 Ευρώ Έμονα — Λιουμπλιάνα",
+      "official_feature": "Emona — Ljubljana",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Slovenia.jpg",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "image_credit": "ECB",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana-studio.png",
+      "file": "slovenia-2015-emona-ljubljana.jpg",
+      "source_file": "slovenia-2015-emona-ljubljana.jpg",
+      "sha256": "22e4ae735aad5d913726e343d9aaf7406cadeae118bfec9fcb17f5e6c6354248",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "bounds": {
+        "left": 17,
+        "top": 14,
+        "right": 1229,
+        "bottom": 1245
+      },
+      "display": {
+        "width": 95.183286,
+        "left": 2.711972,
+        "top": 2.218598
+      },
+      "colored": false,
+      "availability": "InStock",
+      "official_name_verified": true,
+      "image_edit": "ai-retouched",
+      "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "added_on": "2026-12-04",
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-emona-ljubljana.jpg",
+      "retouched_on": "2026-12-07",
+      "retouch_reference": "slovenia-2016-independence",
+      "retouch_tool": "built-in image_gen",
+      "retouch_original_sha256": "22e4ae735aad5d913726e343d9aaf7406cadeae118bfec9fcb17f5e6c6354248",
+      "product_id": 119,
+      "converted_on": "2026-12-14",
+      "price_cents": 550
+    },
+    {
+      "id": "slovenia-2015-european-flag",
+      "country": "Slovenia",
+      "year": 2015,
+      "feature": "european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+      "official_feature": "30th Anniversary of the European Flag",
+      "image_source_url": "https://www.bsi.si/img/ec8e81a8-76ae-4d81-bbe1-dbf1e9a42a6d/30-obletnica-zastave-evropske-unije-2015.jpg?fm=jpg&q=80&fit=max&crop=260%2C257%2C0%2C0",
+      "official_source": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015",
+      "image_credit": "Banka Slovenije",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag-studio.png",
+      "file": "slovenia-2015-european-flag.jpg",
+      "source_file": "slovenia-2015-european-flag.jpg",
+      "sha256": "f2b59250b9c41e9581bda33307ac422870b29edb73164a38a80ca7592293a9ac",
+      "pixels": [
+        1265,
+        1243
+      ],
+      "bounds": {
+        "left": 52,
+        "top": 29,
+        "right": 1198,
+        "bottom": 1190
+      },
+      "display": {
+        "width": 101.80744,
+        "left": -0.300118,
+        "top": 0.947325
+      },
+      "colored": false,
+      "availability": "InStock",
+      "official_name_verified": true,
+      "image_edit": "ai-retouched",
+      "image_source_page": "https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015",
+      "added_on": "2026-12-04",
+      "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/SLOVENIA-SLOVAKIA/slovenia-2015-european-flag.jpg",
+      "retouched_on": "2026-12-07",
+      "retouch_reference": "slovenia-2016-independence",
+      "retouch_tool": "built-in image_gen",
+      "retouch_original_sha256": "f2b59250b9c41e9581bda33307ac422870b29edb73164a38a80ca7592293a9ac",
+      "product_id": 120,
+      "converted_on": "2026-12-14",
+      "price_cents": 600
+    },
+    {
+      "index": 58,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-08-548.jpg",
+      "country": "Slovenia",
+      "year": 2018,
+      "feature": "world-bee-day",
+      "name": "2 Euro Slovenia World Day of Bees",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+      "official_name_verified": true,
+      "id": "slovenia-2018-world-bee-day",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2018-world-bee-day-clean-46d699b8.png",
+      "colored": false,
+      "sha256": "46d699b82ab67881eb028a374e2da6df3a68fad9b32d459b20e19e2cb56dba48",
+      "pixels": [
+        1196,
+        1315
+      ],
+      "bounds": {
+        "left": 0,
+        "top": 62,
+        "right": 1194,
+        "bottom": 1267
+      },
+      "display": {
+        "width": 92.739627,
+        "left": 3.957728,
+        "top": -1.870073
+      },
+      "official_feature": "Slovenia World Day of Bees",
+      "searchAliases": [
+        "2 Euro World Bee Day"
+      ],
+      "file": "slovenia-2018-world-bee-day-clean-46d699b8.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovenia-2018-world-bee-day.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2018/2-euro-slovenia-2018-world-bee-day.jpg",
+        "pixels": [
+          1455,
+          1601
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 83,
+          "right": 1455,
+          "bottom": 1539
+        },
+        "display": {
+          "width": 93.373326,
+          "left": 3.563337,
+          "top": -2.388951
+        },
+        "sha256": "d4896c05aecf25d96221c7f7bd055bdb7faa163433fb65adc206a092425fe7c4"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ Σλοβενία — Παγκόσμια Ημέρα Μέλισσας",
+      "product_id": 121,
+      "converted_on": "2026-12-14",
+      "price_cents": 500
+    },
+    {
+      "index": 64,
+      "source_file": "εικόνα_Viber_2026-10-13_11-55-09-258.jpg",
+      "country": "Slovenia",
+      "year": 2017,
+      "feature": "euro-introduction",
+      "name": "2 Euro The 10th anniversary of the euro in Slovenia",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+      "official_name_verified": true,
+      "id": "slovenia-2017-euro-introduction",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2017-euro-introduction-clean-82cb8277.png",
+      "colored": false,
+      "sha256": "82cb827764a253e7f5c7d22ce6c564cf6d3d372fdeae6d8724d12cf7870c9989",
+      "pixels": [
+        1164,
+        1351
+      ],
+      "bounds": {
+        "left": 2,
+        "top": 127,
+        "right": 1160,
+        "bottom": 1293
+      },
+      "display": {
+        "width": 93.27723,
+        "left": 3.69152,
+        "top": -7.239655
+      },
+      "official_feature": "The 10th anniversary of the euro in Slovenia",
+      "searchAliases": [
+        "2 Euro 10th anniversary of the introduction of the euro"
+      ],
+      "file": "slovenia-2017-euro-introduction-clean-82cb8277.png",
+      "image_edit": "ai-retouched",
+      "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-slovenia-2017-euro-introduction.jpg",
+      "original_metadata": {
+        "image": "PRODUCT PHOTOS/COINS/ORIGINALS/2017/2-euro-slovenia-2017-euro-introduction.jpg",
+        "pixels": [
+          1377,
+          1600
+        ],
+        "bounds": {
+          "left": 0,
+          "top": 153,
+          "right": 1375,
+          "bottom": 1528
+        },
+        "display": {
+          "width": 93.573409,
+          "left": 3.53125,
+          "top": -7.459545
+        },
+        "sha256": "f21e306e7ece69031367cbef30bb2d1f6254b9029bc87735344ad5a49908d649"
+      },
+      "availability": "InStock",
+      "nameEl": "2 Ευρώ 10 χρόνια του ευρώ στη Σλοβενία",
+      "product_id": 122,
+      "converted_on": "2026-12-14",
+      "price_cents": 500
     }
   ]
 }
