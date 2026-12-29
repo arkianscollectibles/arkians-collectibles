@@ -44,8 +44,12 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "portugal-2026-rotary",
-    "name": "2 Euro Rotary",
-    "nameEl": "2 Ευρώ Ρόταρυ",
+    "name": "2 Euro 100 Years of Rotarians in Portugal",
+    "nameEl": "2 Ευρώ 100 χρόνια Ροταριανών στην Πορτογαλία",
+    "searchAliases": [
+      "2 Euro Rotary",
+      "2 Ευρώ Ρόταρυ"
+    ],
     "country": "Portugal",
     "year": 2026,
     "colored": false,
@@ -189,8 +193,12 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "cyprus-2026-council-presidency",
-    "name": "2 Euro Cyprus Presidency of the Council of the EU",
-    "nameEl": "2 Ευρώ Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης",
+    "name": "2 Euro Cyprus’s Presidency of the Council of the EU in 2026",
+    "nameEl": "2 Ευρώ Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης 2026",
+    "searchAliases": [
+      "2 Euro Cyprus Presidency of the Council of the EU",
+      "2 Ευρώ Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
+    ],
     "country": "Cyprus",
     "year": 2026,
     "colored": false,
@@ -210,8 +218,12 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   },
   {
     "id": "croatia-2026-croatian-radiotelevision",
-    "name": "2 Euro Croatian Radiotelevision",
-    "nameEl": "2 Ευρώ Κροατική Ραδιοτηλεόραση",
+    "name": "2 Euro 100 Years of the Croatian Radio and Television",
+    "nameEl": "2 Ευρώ 100 χρόνια Κροατικής Ραδιοτηλεόρασης",
+    "searchAliases": [
+      "2 Euro Croatian Radiotelevision",
+      "2 Ευρώ Κροατική Ραδιοτηλεόραση"
+    ],
     "country": "Croatia",
     "year": 2026,
     "colored": false,
@@ -274,7 +286,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "croatia-2025-king-tomislav",
     "name": "2 Euro The 1100th anniversary of the Croatian Kingdom and coronation of King Tomislav",
-    "nameEl": "2 Ευρώ 1100 χρόνια του Βασιλείου της Κροατίας και της στέψης του βασιλιά Τόμισλαβ",
+    "nameEl": "2 Ευρώ 1100 χρόνια από το Κροατικό Βασίλειο και τη στέψη του βασιλιά Τόμισλαβ",
     "searchAliases": [
       "2 Euro 1100th anniversary of the coronation of King Tomislav"
     ],
@@ -555,7 +567,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2024-carnation-revolution",
     "name": "2 Euro The 50th anniversary of the 25th of April 1974",
-    "nameEl": "2 Ευρώ 50 χρόνια από την 25η Απριλίου 1974",
+    "nameEl": "2 Ευρώ 50 χρόνια από την Επανάσταση των Γαρυφάλλων της 25ης Απριλίου 1974",
     "searchAliases": [
       "2 Euro 50th anniversary of the Carnation Revolution"
     ],
@@ -996,7 +1008,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2020-united-nations",
     "name": "2 Euro 75th anniversary of the United Nations",
-    "nameEl": "2 Ευρώ 75 χρόνια των Ηνωμένων Εθνών",
+    "nameEl": "2 Ευρώ 75 χρόνια Οργανισμού Ηνωμένων Εθνών",
     "country": "Portugal",
     "year": 2020,
     "colored": false,
@@ -1206,7 +1218,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2018-ajuda-botanical-garden",
     "name": "2 Euro 250 years of the Ajuda Botanical Garden (‘Jardim Botânico da Ajuda’)",
-    "nameEl": "2 Ευρώ 250 χρόνια του Βοτανικού Κήπου Αζούντα",
+    "nameEl": "2 Ευρώ 250 χρόνια του Βοτανικού Κήπου της Αζούντα",
     "searchAliases": [
       "2 Euro 250th anniversary of the Ajuda Botanical Garden"
     ],
@@ -1275,7 +1287,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2017-public-security-police",
     "name": "2 Euro 150 Years of Public Security",
-    "nameEl": "2 Ευρώ 150 χρόνια της Πορτογαλικής Αστυνομίας Δημόσιας Ασφάλειας",
+    "nameEl": "2 Ευρώ 150 χρόνια Δημόσιας Ασφάλειας",
     "searchAliases": [
       "2 Euro 150th anniversary of the Public Security Police"
     ],
@@ -1323,7 +1335,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2017-raul-brandao",
     "name": "2 Euro 150 years of the birth of writer Raul Brandão",
-    "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του συγγραφέα Ραούλ Μπραντάο",
+    "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του συγγραφέα Ραούλ Μπραντάου",
     "searchAliases": [
       "2 Euro 150th anniversary of the birth of Raul Brandão"
     ],
@@ -1531,7 +1543,7 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
   {
     "id": "portugal-2014-carnation-revolution",
     "name": "2 Euro 40th Anniversary of the 25th April Revolution",
-    "nameEl": "2 Ευρώ 40 χρόνια από την Επανάσταση της 25ης Απριλίου",
+    "nameEl": "2 Ευρώ 40 χρόνια από την Επανάσταση των Γαρυφάλλων",
     "searchAliases": [
       "2 Euro 40th anniversary of the Carnation Revolution"
     ],
@@ -2161,5 +2173,672 @@ globalThis.ARKIANS_PHOTO_CATALOG = [
     "image_edit": "ai-retouched",
     "image_original": "PRODUCT PHOTOS/COINS/ORIGINALS/COLORED-SLOVENIA-SLOVAKIA/slovenia-2022-joze-plecnik-colored.png",
     "availability": "OutOfStock"
+  },
+  {
+    "id": "portugal-2007-council-presidency",
+    "name": "2 Euro Portuguese Presidency of the European Union",
+    "nameEl": "2 Ευρώ Πορτογαλική Προεδρία της Ευρωπαϊκής Ένωσης",
+    "country": "Portugal",
+    "year": 2007,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2007-council-presidency-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.041496,
+      "left": 2.400487,
+      "top": 2.132428
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2007-council-presidency.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html"
+  },
+  {
+    "id": "portugal-2008-human-rights",
+    "name": "2 Euro 60th anniversary of the Universal Declaration of Human Rights",
+    "nameEl": "2 Ευρώ 60 χρόνια από την Οικουμενική Διακήρυξη των Δικαιωμάτων του Ανθρώπου",
+    "country": "Portugal",
+    "year": 2008,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2008-human-rights-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.278246,
+      "left": 2.206373,
+      "top": 1.976043
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2008-human-rights.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008.en.html"
+  },
+  {
+    "id": "portugal-2009-lusophone-games",
+    "name": "2 Euro 2nd Lusophone Games",
+    "nameEl": "2 Ευρώ 2οι Αγώνες Λουζοφωνίας",
+    "country": "Portugal",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2009-lusophone-games-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.415818,
+      "left": 2.672537,
+      "top": 2.520358
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2009-lusophone-games.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html"
+  },
+  {
+    "id": "portugal-2010-portuguese-republic",
+    "name": "2 Euro 100th anniversary of the Portuguese Republic",
+    "nameEl": "2 Ευρώ 100 χρόνια Πορτογαλικής Δημοκρατίας",
+    "country": "Portugal",
+    "year": 2010,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2010-portuguese-republic-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.755264,
+      "left": 1.892418,
+      "top": 1.583789
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2010-portuguese-republic.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html"
+  },
+  {
+    "id": "portugal-2015-timor",
+    "name": "2 Euro 500 years of the first contacts with Timor, nowadays an independent Portuguese speaking country (Timor Lorosae)",
+    "nameEl": "2 Ευρώ 500 χρόνια από τις πρώτες επαφές με το Τιμόρ",
+    "country": "Portugal",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2015-timor-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.755264,
+      "left": 1.969576,
+      "top": 1.583789
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2015-timor.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+  },
+  {
+    "id": "portugal-2015-red-cross",
+    "name": "2 Euro 150th Anniversary of the Portuguese Red Cross",
+    "nameEl": "2 Ευρώ 150 χρόνια Πορτογαλικού Ερυθρού Σταυρού",
+    "country": "Portugal",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2015-red-cross-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.64949,
+      "left": 2.671046,
+      "top": 2.137117
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2015-red-cross.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+  },
+  {
+    "id": "portugal-2016-25-april-bridge",
+    "name": "2 Euro 50 years of the first bridge uniting the two riverbanks of the Tejo River",
+    "nameEl": "2 Ευρώ 50 χρόνια της γέφυρας που ενώνει τις δύο όχθες του Τάγου",
+    "country": "Portugal",
+    "year": 2016,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2016-25-april-bridge-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.805908,
+      "left": 2.288047,
+      "top": 1.753245
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2016-25-april-bridge.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html"
+  },
+  {
+    "id": "portugal-2019-madeira",
+    "name": "2 Euro 600 years of the discovery of the Madeira Archipelago, by the Portuguese navigators Bartolomeu Perestrelo and Tristão Vaz",
+    "nameEl": "2 Ευρώ 600 χρόνια από την ανακάλυψη της Μαδέρας και του Πόρτο Σάντο",
+    "country": "Portugal",
+    "year": 2019,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2019-madeira-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 93.661571,
+      "left": 3.467976,
+      "top": 3.057179
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2019-madeira.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html"
+  },
+  {
+    "id": "portugal-2019-magellan",
+    "name": "2 Euro 500 years of the first circumnavigation organised and led by the Portuguese explorer and navigator Fernão De Magalhães",
+    "nameEl": "2 Ευρώ 500 χρόνια από τον πρώτο περίπλου του κόσμου — Φερδινάνδος Μαγγελάνος",
+    "country": "Portugal",
+    "year": 2019,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2019-magellan-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 93.811549,
+      "left": 3.169035,
+      "top": 3.05682
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2019-magellan.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html"
+  },
+  {
+    "id": "portugal-2022-south-atlantic-flight",
+    "name": "2 Euro The 100th anniversary of the crossing the South Atlantic Ocean by air, achieved in 1922 by Gago Coutinho and Sacadura Cabral",
+    "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη εναέρια διάσχιση του Νότιου Ατλαντικού",
+    "country": "Portugal",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2022-south-atlantic-flight-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 94.568705,
+      "left": 2.904182,
+      "top": 2.677941
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2022-south-atlantic-flight.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html"
+  },
+  {
+    "id": "portugal-2025-world-scouting",
+    "name": "2 Euro World scouting",
+    "nameEl": "2 Ευρώ Παγκόσμιος Προσκοπισμός",
+    "country": "Portugal",
+    "year": 2025,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2025-world-scouting-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.727635,
+      "left": 2.288858,
+      "top": 1.830831
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2025-world-scouting.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html"
+  },
+  {
+    "id": "portugal-2025-sustainable-development",
+    "name": "2 Euro Sustainable development",
+    "nameEl": "2 Ευρώ Βιώσιμη Ανάπτυξη",
+    "country": "Portugal",
+    "year": 2025,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2025-sustainable-development-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.915323,
+      "left": 1.890121,
+      "top": 1.735551
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2025-sustainable-development.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html"
+  },
+  {
+    "id": "cyprus-2020-neurology-genetics",
+    "name": "2 Euro The 30th anniversary of the Cyprus Institute of Neurology and genetics",
+    "nameEl": "2 Ευρώ 30 χρόνια Ινστιτούτου Νευρολογίας και Γενετικής Κύπρου",
+    "country": "Cyprus",
+    "year": 2020,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2020-neurology-genetics-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 94.188605,
+      "left": 2.980808,
+      "top": 2.830587
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2020-neurology-genetics.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html"
+  },
+  {
+    "id": "cyprus-2024-eu-accession",
+    "name": "2 Euro 20 years since the Accession of Cyprus to the European Union",
+    "nameEl": "2 Ευρώ 20 χρόνια από την ένταξη της Κύπρου στην Ευρωπαϊκή Ένωση",
+    "country": "Cyprus",
+    "year": 2024,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2024-eu-accession-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 94.79824,
+      "left": 2.714275,
+      "top": 2.525283
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2024-eu-accession.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html"
+  },
+  {
+    "id": "croatia-2023-euro-introduction",
+    "name": "2 Euro The introduction of the euro as the official currency of Croatia on 1 January 2023",
+    "nameEl": "2 Ευρώ Εισαγωγή του ευρώ ως επίσημου νομίσματος της Κροατίας την 1η Ιανουαρίου 2023",
+    "country": "Croatia",
+    "year": 2023,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2023-euro-introduction-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.338181,
+      "left": 2.520977,
+      "top": 2.292896
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2023-euro-introduction.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html"
+  },
+  {
+    "id": "croatia-2024-marko-marulic",
+    "name": "2 Euro The 500th anniversary of Marko Marulić’s enduring legacy",
+    "nameEl": "2 Ευρώ 500 χρόνια από τον θάνατο του Μάρκο Μάρουλιτς",
+    "country": "Croatia",
+    "year": 2024,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2024-marko-marulic-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.727635,
+      "left": 2.288858,
+      "top": 2.059845
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2024-marko-marulic.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html"
+  },
+  {
+    "id": "croatia-2024-varazdin",
+    "name": "2 Euro Varaždin (Stari grad Varaždin – the Old Town of Varaždin)",
+    "nameEl": "2 Ευρώ Κροατικές Πόλεις — Παλιά Πόλη του Βαράζντιν",
+    "country": "Croatia",
+    "year": 2024,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2024-varazdin-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.106027,
+      "left": 2.750355,
+      "top": 2.295302
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2024-varazdin.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html"
+  },
+  {
+    "id": "croatia-2025-pula-arena",
+    "name": "2 Euro Croatian cities series – Grad Pula - Arena",
+    "nameEl": "2 Ευρώ Κροατικές Πόλεις — Αρένα της Πούλα",
+    "country": "Croatia",
+    "year": 2025,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2025-pula-arena-studio.png",
+    "pixels": [
+      1261,
+      1247
+    ],
+    "display": {
+      "width": 98.515625,
+      "left": 1.132812,
+      "top": 1.25
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2025-pula-arena.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html"
+  },
+  {
+    "id": "cyprus-2009-economic-monetary-union",
+    "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+    "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+    "country": "Cyprus",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2009-economic-monetary-union-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.675433,
+      "left": 2.009205,
+      "top": 1.816471
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2009-economic-monetary-union.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html"
+  },
+  {
+    "id": "cyprus-2012-euro-cash",
+    "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+    "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+    "country": "Cyprus",
+    "year": 2012,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2012-euro-cash-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.727635,
+      "left": 2.632378,
+      "top": 2.21252
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2012-euro-cash.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html"
+  },
+  {
+    "id": "cyprus-2015-european-flag",
+    "name": "2 Euro 30th Anniversary of the European Flag",
+    "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+    "country": "Cyprus",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2015-european-flag-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.675433,
+      "left": 2.086298,
+      "top": 1.816471
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2015-european-flag.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+  },
+  {
+    "id": "cyprus-2022-erasmus",
+    "name": "2 Euro 35 Years of the Erasmus Programme",
+    "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+    "country": "Cyprus",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2022-erasmus-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 94.49244,
+      "left": 2.942162,
+      "top": 2.75378
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2022-erasmus.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html"
+  },
+  {
+    "id": "portugal-2007-treaty-of-rome",
+    "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+    "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης",
+    "country": "Portugal",
+    "year": 2007,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2007-treaty-of-rome-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.260671,
+      "left": 2.483613,
+      "top": 2.293699
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2007-treaty-of-rome.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html"
+  },
+  {
+    "id": "portugal-2009-economic-monetary-union",
+    "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+    "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης",
+    "country": "Portugal",
+    "year": 2009,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2009-economic-monetary-union-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 96.436728,
+      "left": 2.204604,
+      "top": 1.820087
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2009-economic-monetary-union.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html"
+  },
+  {
+    "id": "portugal-2012-euro-cash",
+    "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+    "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ",
+    "country": "Portugal",
+    "year": 2012,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2012-euro-cash-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 95.962838,
+      "left": 2.401208,
+      "top": 2.133369
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2012-euro-cash.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html"
+  },
+  {
+    "id": "portugal-2015-european-flag",
+    "name": "2 Euro 30th Anniversary of the European Flag",
+    "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας",
+    "country": "Portugal",
+    "year": 2015,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2015-european-flag-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 94.721605,
+      "left": 2.865804,
+      "top": 2.676965
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2015-european-flag.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html"
+  },
+  {
+    "id": "portugal-2022-erasmus",
+    "name": "2 Euro 35 Years of the Erasmus Programme",
+    "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος",
+    "country": "Portugal",
+    "year": 2022,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2022-erasmus-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 94.416297,
+      "left": 2.904789,
+      "top": 2.754205
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2022-erasmus.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "ECB",
+    "image_source_page": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html"
+  },
+  {
+    "id": "croatia-2026-vukovar",
+    "name": "2 Euro Croatian Cities — City of Vukovar",
+    "nameEl": "2 Ευρώ Κροατικές Πόλεις — Πόλη του Βούκοβαρ",
+    "country": "Croatia",
+    "year": 2026,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2026-vukovar-studio.png",
+    "pixels": [
+      1254,
+      1254
+    ],
+    "display": {
+      "width": 108.591867,
+      "left": -4.295934,
+      "top": -4.425828
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2026-vukovar.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "Croatian Mint",
+    "image_source_page": "https://croatianmint.hr/en/news/vukovar-a-city-of-special-significance-on-a-commemorative-e2-coin/"
+  },
+  {
+    "id": "portugal-2026-calouste-gulbenkian-foundation",
+    "name": "2 Euro 70th Anniversary of the Calouste Gulbenkian Foundation",
+    "nameEl": "2 Ευρώ 70 χρόνια του Ιδρύματος Καλούστ Γκιουλμπενκιάν",
+    "country": "Portugal",
+    "year": 2026,
+    "colored": false,
+    "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2026-calouste-gulbenkian-foundation-studio.png",
+    "pixels": [
+      1536,
+      1024
+    ],
+    "display": {
+      "width": 140.293255,
+      "left": -19.781281,
+      "top": 3.28125
+    },
+    "image_edit": "ai-retouched",
+    "image_original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2026-calouste-gulbenkian-foundation.jpg",
+    "availability": "OutOfStock",
+    "image_credit": "INCM",
+    "image_source_page": "https://loja.incm.pt/products/70-anos-da-fundacao-calouste-gulbenkian-proof-invertido-copy"
   }
 ];

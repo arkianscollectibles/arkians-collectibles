@@ -1,0 +1,745 @@
+{
+  "checked_on": "2026-12-29",
+  "scope": "All uncoloured commemorative EUR2 designs issued through 2026, including common issues. One entry per national design; no separate packaging or finish variants.",
+  "countries": {
+    "Cyprus": {
+      "total": 9,
+      "added_ids": [
+        "cyprus-2020-neurology-genetics",
+        "cyprus-2024-eu-accession",
+        "cyprus-2009-economic-monetary-union",
+        "cyprus-2012-euro-cash",
+        "cyprus-2015-european-flag",
+        "cyprus-2022-erasmus"
+      ],
+      "catalogue": [
+        {
+          "id": "cyprus-2009-economic-monetary-union",
+          "kind": "gallery",
+          "year": 2009,
+          "feature": "economic-monetary-union",
+          "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+          "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης"
+        },
+        {
+          "id": "cyprus-2012-euro-cash",
+          "kind": "gallery",
+          "year": 2012,
+          "feature": "euro-cash",
+          "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+          "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ"
+        },
+        {
+          "id": "cyprus-2015-european-flag",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "european-flag",
+          "name": "2 Euro 30th Anniversary of the European Flag",
+          "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας"
+        },
+        {
+          "id": "cyprus-2017-pafos",
+          "kind": "gallery",
+          "year": 2017,
+          "feature": "pafos",
+          "name": "2 Euro Paphos 2017 – European Capital of Culture",
+          "nameEl": "2 Ευρώ Πάφος 2017 — Πολιτιστική Πρωτεύουσα της Ευρώπης"
+        },
+        {
+          "id": "cyprus-2020-neurology-genetics",
+          "kind": "gallery",
+          "year": 2020,
+          "feature": "neurology-genetics",
+          "name": "2 Euro The 30th anniversary of the Cyprus Institute of Neurology and genetics",
+          "nameEl": "2 Ευρώ 30 χρόνια Ινστιτούτου Νευρολογίας και Γενετικής Κύπρου"
+        },
+        {
+          "id": "cyprus-2022-erasmus",
+          "kind": "gallery",
+          "year": 2022,
+          "feature": "erasmus",
+          "name": "2 Euro 35 Years of the Erasmus Programme",
+          "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος"
+        },
+        {
+          "id": "cyprus-2023-central-bank",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "central-bank",
+          "name": "2 Euro The 60th anniversary of the foundation of the Central Bank of Cyprus",
+          "nameEl": "2 Ευρώ 60 χρόνια από την ίδρυση της Κεντρικής Τράπεζας της Κύπρου"
+        },
+        {
+          "id": "cyprus-2024-eu-accession",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "eu-accession",
+          "name": "2 Euro 20 years since the Accession of Cyprus to the European Union",
+          "nameEl": "2 Ευρώ 20 χρόνια από την ένταξη της Κύπρου στην Ευρωπαϊκή Ένωση"
+        },
+        {
+          "id": "cyprus-2026-council-presidency",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "council-presidency",
+          "name": "2 Euro Cyprus’s Presidency of the Council of the EU in 2026",
+          "nameEl": "2 Ευρώ Κυπριακή Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης 2026"
+        }
+      ]
+    },
+    "Croatia": {
+      "total": 7,
+      "added_ids": [
+        "croatia-2023-euro-introduction",
+        "croatia-2024-marko-marulic",
+        "croatia-2024-varazdin",
+        "croatia-2025-pula-arena",
+        "croatia-2026-vukovar"
+      ],
+      "catalogue": [
+        {
+          "id": "croatia-2023-euro-introduction",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "euro-introduction",
+          "name": "2 Euro The introduction of the euro as the official currency of Croatia on 1 January 2023",
+          "nameEl": "2 Ευρώ Εισαγωγή του ευρώ ως επίσημου νομίσματος της Κροατίας την 1η Ιανουαρίου 2023"
+        },
+        {
+          "id": "croatia-2024-marko-marulic",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "marko-marulic",
+          "name": "2 Euro The 500th anniversary of Marko Marulić’s enduring legacy",
+          "nameEl": "2 Ευρώ 500 χρόνια από τον θάνατο του Μάρκο Μάρουλιτς"
+        },
+        {
+          "id": "croatia-2024-varazdin",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "varazdin",
+          "name": "2 Euro Varaždin (Stari grad Varaždin – the Old Town of Varaždin)",
+          "nameEl": "2 Ευρώ Κροατικές Πόλεις — Παλιά Πόλη του Βαράζντιν"
+        },
+        {
+          "id": "croatia-2025-king-tomislav",
+          "kind": "gallery",
+          "year": 2025,
+          "feature": "king-tomislav",
+          "name": "2 Euro The 1100th anniversary of the Croatian Kingdom and coronation of King Tomislav",
+          "nameEl": "2 Ευρώ 1100 χρόνια από το Κροατικό Βασίλειο και τη στέψη του βασιλιά Τόμισλαβ"
+        },
+        {
+          "id": "croatia-2025-pula-arena",
+          "kind": "gallery",
+          "year": 2025,
+          "feature": "pula-arena",
+          "name": "2 Euro Croatian cities series – Grad Pula - Arena",
+          "nameEl": "2 Ευρώ Κροατικές Πόλεις — Αρένα της Πούλα"
+        },
+        {
+          "id": "croatia-2026-croatian-radiotelevision",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "croatian-radiotelevision",
+          "name": "2 Euro 100 Years of the Croatian Radio and Television",
+          "nameEl": "2 Ευρώ 100 χρόνια Κροατικής Ραδιοτηλεόρασης"
+        },
+        {
+          "id": "croatia-2026-vukovar",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "vukovar",
+          "name": "2 Euro Croatian Cities — City of Vukovar",
+          "nameEl": "2 Ευρώ Κροατικές Πόλεις — Πόλη του Βούκοβαρ"
+        }
+      ]
+    },
+    "Portugal": {
+      "total": 37,
+      "added_ids": [
+        "portugal-2007-council-presidency",
+        "portugal-2008-human-rights",
+        "portugal-2009-lusophone-games",
+        "portugal-2010-portuguese-republic",
+        "portugal-2015-timor",
+        "portugal-2015-red-cross",
+        "portugal-2016-25-april-bridge",
+        "portugal-2019-madeira",
+        "portugal-2019-magellan",
+        "portugal-2022-south-atlantic-flight",
+        "portugal-2025-world-scouting",
+        "portugal-2025-sustainable-development",
+        "portugal-2007-treaty-of-rome",
+        "portugal-2009-economic-monetary-union",
+        "portugal-2012-euro-cash",
+        "portugal-2015-european-flag",
+        "portugal-2022-erasmus",
+        "portugal-2026-calouste-gulbenkian-foundation"
+      ],
+      "catalogue": [
+        {
+          "id": "portugal-2007-council-presidency",
+          "kind": "gallery",
+          "year": 2007,
+          "feature": "council-presidency",
+          "name": "2 Euro Portuguese Presidency of the European Union",
+          "nameEl": "2 Ευρώ Πορτογαλική Προεδρία της Ευρωπαϊκής Ένωσης"
+        },
+        {
+          "id": "portugal-2007-treaty-of-rome",
+          "kind": "gallery",
+          "year": 2007,
+          "feature": "treaty-of-rome",
+          "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+          "nameEl": "2 Ευρώ 50 χρόνια από τη Συνθήκη της Ρώμης"
+        },
+        {
+          "id": "portugal-2008-human-rights",
+          "kind": "gallery",
+          "year": 2008,
+          "feature": "human-rights",
+          "name": "2 Euro 60th anniversary of the Universal Declaration of Human Rights",
+          "nameEl": "2 Ευρώ 60 χρόνια από την Οικουμενική Διακήρυξη των Δικαιωμάτων του Ανθρώπου"
+        },
+        {
+          "id": "portugal-2009-economic-monetary-union",
+          "kind": "gallery",
+          "year": 2009,
+          "feature": "economic-monetary-union",
+          "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+          "nameEl": "2 Ευρώ 10 χρόνια Οικονομικής και Νομισματικής Ένωσης"
+        },
+        {
+          "id": "portugal-2009-lusophone-games",
+          "kind": "gallery",
+          "year": 2009,
+          "feature": "lusophone-games",
+          "name": "2 Euro 2nd Lusophone Games",
+          "nameEl": "2 Ευρώ 2οι Αγώνες Λουζοφωνίας"
+        },
+        {
+          "id": "portugal-2010-portuguese-republic",
+          "kind": "gallery",
+          "year": 2010,
+          "feature": "portuguese-republic",
+          "name": "2 Euro 100th anniversary of the Portuguese Republic",
+          "nameEl": "2 Ευρώ 100 χρόνια Πορτογαλικής Δημοκρατίας"
+        },
+        {
+          "id": "68",
+          "kind": "product",
+          "year": 2011,
+          "feature": "fernao-mendes-pinto",
+          "name": "2 Euro 500th anniversary of Fernão Mendes Pinto’s birth",
+          "nameEl": "2 Ευρώ 500 χρόνια από τη γέννηση του Φερνάο Μέντες Πίντο"
+        },
+        {
+          "id": "portugal-2012-euro-cash",
+          "kind": "gallery",
+          "year": 2012,
+          "feature": "euro-cash",
+          "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+          "nameEl": "2 Ευρώ 10 χρόνια κυκλοφορίας τραπεζογραμματίων και κερμάτων ευρώ"
+        },
+        {
+          "id": "55",
+          "kind": "product",
+          "year": 2012,
+          "feature": "guimaraes",
+          "name": "2 Euro European Capital of Culture 2012, the city of Guimarães in northern Portugal",
+          "nameEl": "2 Ευρώ Γκιμαράες — Πολιτιστική Πρωτεύουσα της Ευρώπης 2012"
+        },
+        {
+          "id": "portugal-2013-clerigos-tower",
+          "kind": "gallery",
+          "year": 2013,
+          "feature": "clerigos-tower",
+          "name": "2 Euro The 250th anniversary of the construction of ‘Torre dos Clérigos’",
+          "nameEl": "2 Ευρώ 250 χρόνια από την κατασκευή του Πύργου των Κληρικών"
+        },
+        {
+          "id": "portugal-2014-carnation-revolution",
+          "kind": "gallery",
+          "year": 2014,
+          "feature": "carnation-revolution",
+          "name": "2 Euro 40th Anniversary of the 25th April Revolution",
+          "nameEl": "2 Ευρώ 40 χρόνια από την Επανάσταση των Γαρυφάλλων"
+        },
+        {
+          "id": "portugal-2014-family-farming",
+          "kind": "gallery",
+          "year": 2014,
+          "feature": "family-farming",
+          "name": "2 Euro The International Year of Family Farming",
+          "nameEl": "2 Ευρώ Διεθνές Έτος Οικογενειακής Γεωργίας"
+        },
+        {
+          "id": "portugal-2015-european-flag",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "european-flag",
+          "name": "2 Euro 30th Anniversary of the European Flag",
+          "nameEl": "2 Ευρώ 30 χρόνια ευρωπαϊκής σημαίας"
+        },
+        {
+          "id": "portugal-2015-red-cross",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "red-cross",
+          "name": "2 Euro 150th Anniversary of the Portuguese Red Cross",
+          "nameEl": "2 Ευρώ 150 χρόνια Πορτογαλικού Ερυθρού Σταυρού"
+        },
+        {
+          "id": "portugal-2015-timor",
+          "kind": "gallery",
+          "year": 2015,
+          "feature": "timor",
+          "name": "2 Euro 500 years of the first contacts with Timor, nowadays an independent Portuguese speaking country (Timor Lorosae)",
+          "nameEl": "2 Ευρώ 500 χρόνια από τις πρώτες επαφές με το Τιμόρ"
+        },
+        {
+          "id": "portugal-2016-25-april-bridge",
+          "kind": "gallery",
+          "year": 2016,
+          "feature": "25-april-bridge",
+          "name": "2 Euro 50 years of the first bridge uniting the two riverbanks of the Tejo River",
+          "nameEl": "2 Ευρώ 50 χρόνια της γέφυρας που ενώνει τις δύο όχθες του Τάγου"
+        },
+        {
+          "id": "66",
+          "kind": "product",
+          "year": 2016,
+          "feature": "rio-olympics",
+          "name": "2 Euro Portuguese team participating in the Rio 2016 Olympic Games",
+          "nameEl": "2 Ευρώ Συμμετοχή της πορτογαλικής ομάδας στους Ολυμπιακούς Αγώνες του Ρίο 2016"
+        },
+        {
+          "id": "portugal-2017-public-security-police",
+          "kind": "gallery",
+          "year": 2017,
+          "feature": "public-security-police",
+          "name": "2 Euro 150 Years of Public Security",
+          "nameEl": "2 Ευρώ 150 χρόνια Δημόσιας Ασφάλειας"
+        },
+        {
+          "id": "portugal-2017-raul-brandao",
+          "kind": "gallery",
+          "year": 2017,
+          "feature": "raul-brandao",
+          "name": "2 Euro 150 years of the birth of writer Raul Brandão",
+          "nameEl": "2 Ευρώ 150 χρόνια από τη γέννηση του συγγραφέα Ραούλ Μπραντάου"
+        },
+        {
+          "id": "portugal-2018-ajuda-botanical-garden",
+          "kind": "gallery",
+          "year": 2018,
+          "feature": "ajuda-botanical-garden",
+          "name": "2 Euro 250 years of the Ajuda Botanical Garden (‘Jardim Botânico da Ajuda’)",
+          "nameEl": "2 Ευρώ 250 χρόνια του Βοτανικού Κήπου της Αζούντα"
+        },
+        {
+          "id": "portugal-2018-national-printing-office",
+          "kind": "gallery",
+          "year": 2018,
+          "feature": "national-printing-office",
+          "name": "2 Euro 250 years of the Official Printing Works (‘Imprensa Nacional’)",
+          "nameEl": "2 Ευρώ 250 χρόνια του Εθνικού Τυπογραφείου της Πορτογαλίας"
+        },
+        {
+          "id": "portugal-2019-madeira",
+          "kind": "gallery",
+          "year": 2019,
+          "feature": "madeira",
+          "name": "2 Euro 600 years of the discovery of the Madeira Archipelago, by the Portuguese navigators Bartolomeu Perestrelo and Tristão Vaz",
+          "nameEl": "2 Ευρώ 600 χρόνια από την ανακάλυψη της Μαδέρας και του Πόρτο Σάντο"
+        },
+        {
+          "id": "portugal-2019-magellan",
+          "kind": "gallery",
+          "year": 2019,
+          "feature": "magellan",
+          "name": "2 Euro 500 years of the first circumnavigation organised and led by the Portuguese explorer and navigator Fernão De Magalhães",
+          "nameEl": "2 Ευρώ 500 χρόνια από τον πρώτο περίπλου του κόσμου — Φερδινάνδος Μαγγελάνος"
+        },
+        {
+          "id": "63",
+          "kind": "product",
+          "year": 2020,
+          "feature": "coimbra-university",
+          "name": "2 Euro 730th anniversary of the University of Coimbra",
+          "nameEl": "2 Ευρώ 730 χρόνια του Πανεπιστημίου της Κοΐμπρα"
+        },
+        {
+          "id": "portugal-2020-united-nations",
+          "kind": "gallery",
+          "year": 2020,
+          "feature": "united-nations",
+          "name": "2 Euro 75th anniversary of the United Nations",
+          "nameEl": "2 Ευρώ 75 χρόνια Οργανισμού Ηνωμένων Εθνών"
+        },
+        {
+          "id": "47",
+          "kind": "product",
+          "year": 2021,
+          "feature": "council-presidency",
+          "name": "2 Euro Portuguese Presidency of the Council of the European Union",
+          "nameEl": "2 Ευρώ Πορτογαλική Προεδρία του Συμβουλίου της Ευρωπαϊκής Ένωσης"
+        },
+        {
+          "id": "portugal-2021-tokyo-olympics",
+          "kind": "gallery",
+          "year": 2021,
+          "feature": "tokyo-olympics",
+          "name": "2 Euro Portugal’s participation in the 2020 Tokyo Olympics",
+          "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους Ολυμπιακούς Αγώνες του Τόκιο 2020"
+        },
+        {
+          "id": "portugal-2022-erasmus",
+          "kind": "gallery",
+          "year": 2022,
+          "feature": "erasmus",
+          "name": "2 Euro 35 Years of the Erasmus Programme",
+          "nameEl": "2 Ευρώ 35 χρόνια του προγράμματος Έρασμος"
+        },
+        {
+          "id": "portugal-2022-south-atlantic-flight",
+          "kind": "gallery",
+          "year": 2022,
+          "feature": "south-atlantic-flight",
+          "name": "2 Euro The 100th anniversary of the crossing the South Atlantic Ocean by air, achieved in 1922 by Gago Coutinho and Sacadura Cabral",
+          "nameEl": "2 Ευρώ 100 χρόνια από την πρώτη εναέρια διάσχιση του Νότιου Ατλαντικού"
+        },
+        {
+          "id": "portugal-2023-peace",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "peace",
+          "name": "2 Euro Peace",
+          "nameEl": "2 Ευρώ Ειρήνη"
+        },
+        {
+          "id": "portugal-2023-world-youth-day",
+          "kind": "gallery",
+          "year": 2023,
+          "feature": "world-youth-day",
+          "name": "2 Euro World Youth Day",
+          "nameEl": "2 Ευρώ Παγκόσμια Ημέρα Νεολαίας"
+        },
+        {
+          "id": "portugal-2024-carnation-revolution",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "carnation-revolution",
+          "name": "2 Euro The 50th anniversary of the 25th of April 1974",
+          "nameEl": "2 Ευρώ 50 χρόνια από την Επανάσταση των Γαρυφάλλων της 25ης Απριλίου 1974"
+        },
+        {
+          "id": "portugal-2024-paris-olympics",
+          "kind": "gallery",
+          "year": 2024,
+          "feature": "paris-olympics",
+          "name": "2 Euro Portugal’s participation in the 33rd Olympic Games",
+          "nameEl": "2 Ευρώ Συμμετοχή της Πορτογαλίας στους 33ους Ολυμπιακούς Αγώνες"
+        },
+        {
+          "id": "portugal-2025-sustainable-development",
+          "kind": "gallery",
+          "year": 2025,
+          "feature": "sustainable-development",
+          "name": "2 Euro Sustainable development",
+          "nameEl": "2 Ευρώ Βιώσιμη Ανάπτυξη"
+        },
+        {
+          "id": "portugal-2025-world-scouting",
+          "kind": "gallery",
+          "year": 2025,
+          "feature": "world-scouting",
+          "name": "2 Euro World scouting",
+          "nameEl": "2 Ευρώ Παγκόσμιος Προσκοπισμός"
+        },
+        {
+          "id": "portugal-2026-calouste-gulbenkian-foundation",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "calouste-gulbenkian-foundation",
+          "name": "2 Euro 70th Anniversary of the Calouste Gulbenkian Foundation",
+          "nameEl": "2 Ευρώ 70 χρόνια του Ιδρύματος Καλούστ Γκιουλμπενκιάν"
+        },
+        {
+          "id": "portugal-2026-rotary",
+          "kind": "gallery",
+          "year": 2026,
+          "feature": "rotary",
+          "name": "2 Euro 100 Years of Rotarians in Portugal",
+          "nameEl": "2 Ευρώ 100 χρόνια Ροταριανών στην Πορτογαλία"
+        }
+      ]
+    }
+  },
+  "retouch_tool": "built-in image_gen",
+  "reference_image": "PRODUCT PHOTOS/COINS/RETOUCHED/RECOVERED/slovenia-2016-independence-clean-2d352a7e.png",
+  "added_images": [
+    {
+      "id": "portugal-2007-council-presidency",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2007-council-presidency-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2007-council-presidency.jpg",
+      "original_sha256": "b4547addf0c275154d8e62369151ebe572b832daa6d27947b8f6ffc8fa3908b5",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007/comm_2007_Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2007 commemorative €2: Portuguese Presidency of the European Union. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2008-human-rights",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2008-human-rights-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2008-human-rights.jpg",
+      "original_sha256": "e54d4af9c15cdc77b6de5bc97d83d5d9c6d9c978903c04724ca358b3da055c30",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008/comm_2008_Portugal1.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2008 commemorative €2: 60th anniversary of the Universal Declaration of Human Rights. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2009-lusophone-games",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2009-lusophone-games-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2009-lusophone-games.jpg",
+      "original_sha256": "ba3953a5d6775d73ec969b40a263705d7befdbd97736bd8f5c287bbb3642a6f3",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/comm_2009_pt.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2009 commemorative €2: 2nd Lusophone Games. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2010-portuguese-republic",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2010-portuguese-republic-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2010-portuguese-republic.jpg",
+      "original_sha256": "5b3108f917dc2316517dd6abca5eca5a78739cede74edf2fe1f93c5c1c53e76b",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010/comm_2010_pt.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2010 commemorative €2: 100th anniversary of the Portuguese Republic. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2015-timor",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2015-timor-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2015-timor.jpg",
+      "original_sha256": "a438a350149b3c886c88b7b1f3beb90a066dbeecb5ad7cc914ea8f3bd3d46527",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Portugal_ship.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2015 commemorative €2: 500 years of the first contacts with Timor, nowadays an independent Portuguese speaking country (Timor Lorosae). Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2015-red-cross",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2015-red-cross-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2015-red-cross.jpg",
+      "original_sha256": "e093b2d647134c4029c5061db2ceff0d211d2f7222c150ce42de8327e7d517c8",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2015 commemorative €2: 150th Anniversary of the Portuguese Red Cross. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2016-25-april-bridge",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2016-25-april-bridge-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2016-25-april-bridge.jpg",
+      "original_sha256": "61323e4c2316758d7b2e920bfbb8f22b559973d06910fd666af3f6a609e64785",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_portugal_bridge.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2016 commemorative €2: 50 years of the first bridge uniting the two riverbanks of the Tejo River. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2019-madeira",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2019-madeira-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2019-madeira.jpg",
+      "original_sha256": "2abcefa1fdaaa352b48668f00f957d828ac43206efd6db47acfc975ca06f9bc7",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_pt_madeira.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2019 commemorative €2: 600 years of the discovery of the Madeira Archipelago, by the Portuguese navigators Bartolomeu Perestrelo and Tristão Vaz. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2019-magellan",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2019-magellan-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2019-magellan.jpg",
+      "original_sha256": "f5c34a8716de7dd11ef9be80d449817c0eb9175f7b6d2055b4dc07ef6206a38c",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_pt_Fernao_De_Magalhaes.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2019 commemorative €2: 500 years of the first circumnavigation organised and led by the Portuguese explorer and navigator Fernão De Magalhães. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2022-south-atlantic-flight",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2022-south-atlantic-flight-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2022-south-atlantic-flight.jpg",
+      "original_sha256": "b5bc53c480461be6aff2dddb8f87386e6ee0f02b626d38eee2ba55a35d7a1df4",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/0421-23r.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2022 commemorative €2: The 100th anniversary of the crossing the South Atlantic Ocean by air, achieved in 1922 by Gago Coutinho and Sacadura Cabral. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2025-world-scouting",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2025-world-scouting-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2025-world-scouting.jpg",
+      "original_sha256": "2badaea854e8f88e069f3cc9fb2a4d75f666c84f440d25f0eb0e017524f57773",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/0111-25r.JPG",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2025 commemorative €2: World scouting. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2025-sustainable-development",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2025-sustainable-development-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2025-sustainable-development.jpg",
+      "original_sha256": "d47be2c93ae9e6dce7dfaad3e24471fb7e07d6b4722e75dfd023edf490c3d4bf",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2025 commemorative €2: Sustainable development. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "cyprus-2020-neurology-genetics",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2020-neurology-genetics-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2020-neurology-genetics.jpg",
+      "original_sha256": "86d9b648535c168634b16fb26c8b8f62ae31f98e00f3156bf422f1f23ec9c139",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_cy_institute_neurology.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Cyprus 2020 commemorative €2: The 30th anniversary of the Cyprus Institute of Neurology and genetics. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "cyprus-2024-eu-accession",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2024-eu-accession-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2024-eu-accession.jpg",
+      "original_sha256": "a99c6a1e1eb220dee6878ff42eee443ede5f83033f9d614c7bdde706adb267ad",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Cyprus.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Cyprus 2024 commemorative €2: 20 years since the Accession of Cyprus to the European Union. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "croatia-2023-euro-introduction",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2023-euro-introduction-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2023-euro-introduction.jpg",
+      "original_sha256": "212de98b3c0c717d9be71252412f9f6b73a15b7ddc6ed6e825d2bce16e838eeb",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023/Croatia_introduction_euro.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Croatia 2023 commemorative €2: The introduction of the euro as the official currency of Croatia on 1 January 2023. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "croatia-2024-marko-marulic",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2024-marko-marulic-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2024-marko-marulic.jpg",
+      "original_sha256": "97dcc978eeb28ade0b042997b2e00a056b5b49d758c3515f4057d65fcc42d3b0",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Croatia.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Croatia 2024 commemorative €2: The 500th anniversary of Marko Marulić’s enduring legacy. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "croatia-2024-varazdin",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2024-varazdin-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2024-varazdin.jpg",
+      "original_sha256": "3e05ad555c49b010d08b5d86e31b380d936f38d602718f2a7938ef5989a2b805",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Croatia1.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Croatia 2024 commemorative €2: Varaždin (Stari grad Varaždin – the Old Town of Varaždin). Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "croatia-2025-pula-arena",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2025-pula-arena-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2025-pula-arena.jpg",
+      "original_sha256": "c984f964a4166782b47b73bc8d16ebad441e3baaf92225625a07cb4c86878a40",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Croatia.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Croatia 2025 commemorative €2: Croatian cities series – Grad Pula - Arena. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "cyprus-2009-economic-monetary-union",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2009-economic-monetary-union-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2009-economic-monetary-union.jpg",
+      "original_sha256": "dd498b8fcae0a96f06a2c29289960f230cd94ebe5c902ebbae469e9039106af4",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/joint_comm_2009_Cyprus.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Cyprus 2009 commemorative €2: 10th Anniversary of Economic and Monetary Union. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "cyprus-2012-euro-cash",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2012-euro-cash-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2012-euro-cash.jpg",
+      "original_sha256": "3615f481183a1a80ab64706d05b582ab7965b0066ea02d6b91ca5fab779e2edc",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012/joint_comm_2012_Cyprus.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Cyprus 2012 commemorative €2: 10 Years of Euro Banknotes and Coins. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and HRVATSKA for Croatia. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "cyprus-2015-european-flag",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2015-european-flag-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2015-european-flag.jpg",
+      "original_sha256": "b4300abea5b3ca776c7002f67e47a0051abf2fff9d6345dd27944e82436e157d",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/joint_comm_2015_Cyprus.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Cyprus 2015 commemorative €2: 30th Anniversary of the European Flag. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "cyprus-2022-erasmus",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/cyprus-2022-erasmus-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/cyprus-2022-erasmus.jpg",
+      "original_sha256": "6028fdceb80cb5e9552dac2aaa5966e10b3c214c035d19b892aca27fa292f39d",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/Cyprus1.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Cyprus 2022 commemorative €2: 35 Years of the Erasmus Programme. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2007-treaty-of-rome",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2007-treaty-of-rome-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2007-treaty-of-rome.jpg",
+      "original_sha256": "5f051114e880b2b9f61376891dd45dd6da008d9ab6a5ad94f24a29cb35ce4273",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007/joint_comm_2007_Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2007 commemorative €2: 50th Anniversary of the Treaty of Rome. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2009-economic-monetary-union",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2009-economic-monetary-union-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2009-economic-monetary-union.jpg",
+      "original_sha256": "b917df89d52b89c1dba6737e5a10ce160a8998d3c8cef03488c75220ff2f1e01",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/joint_comm_2009_Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2009 commemorative €2: 10th Anniversary of Economic and Monetary Union. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2012-euro-cash",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2012-euro-cash-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2012-euro-cash.jpg",
+      "original_sha256": "140a6e857e5f5b69d36a8c904fd4037183dc202765dc1406d21ecacaf99cab22",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012/joint_comm_2012_Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2012 commemorative €2: 10 Years of Euro Banknotes and Coins. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially ΚΥΠΡΟΣ KIBRIS for Cyprus and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2015-european-flag",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2015-european-flag-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2015-european-flag.jpg",
+      "original_sha256": "b5c8d3d11afd718f3317d0e81367ead211338841c3ece2b5738a0fdc5fc7d584",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/joint_comm_2015_Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2015 commemorative €2: 30th Anniversary of the European Flag. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially HRVATSKA for Croatia and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2022-erasmus",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2022-erasmus-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2022-erasmus.jpg",
+      "original_sha256": "3bf355b5c85a2da88c0faffe44c7469bb9716340a67d767e3dc05b03673c3465",
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "image_source_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/Portugal.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2022 commemorative €2: 35 Years of the Erasmus Programme. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially HRVATSKA for Croatia and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "croatia-2026-vukovar",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/croatia-2026-vukovar-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/croatia-2026-vukovar.jpg",
+      "original_sha256": "6ff7b0c58fd22bbf97ae5b57eb71302505a9b0718d0509ca6ef3cbac5704cb6b",
+      "official_source": "https://croatianmint.hr/en/news/vukovar-a-city-of-special-significance-on-a-commemorative-e2-coin/",
+      "image_source_url": "https://croatianmint.hr/wp-content/uploads/2026/09/Prigodna-kovanica-od-2-eura-Grad-Vukovar_nacionalna-strana.jpg",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Croatia 2026 commemorative €2: Croatian Cities — City of Vukovar. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially HRVATSKA for Croatia and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    },
+    {
+      "id": "portugal-2026-calouste-gulbenkian-foundation",
+      "image": "PRODUCT PHOTOS/COINS/RETOUCHED/CYPRUS-CROATIA-PORTUGAL/portugal-2026-calouste-gulbenkian-foundation-studio.png",
+      "original": "PRODUCT PHOTOS/COINS/OFFICIAL/CYPRUS-CROATIA-PORTUGAL/portugal-2026-calouste-gulbenkian-foundation.jpg",
+      "original_sha256": "3a2ce2cdeab41a7ed44dea4429f388af94f28b2a2915079e699de9b366879ece",
+      "official_source": "https://loja.incm.pt/products/70-anos-da-fundacao-calouste-gulbenkian-proof-invertido-copy",
+      "image_source_url": "https://cdn.shopify.com/s/files/1/0525/1910/8762/files/GulbenkianFDC_a.jpg?v=1793273687",
+      "prompt": "Precise-object-edit: retouch target image 1 ONLY, Portugal 2026 commemorative €2: 70th Anniversary of the Calouste Gulbenkian Foundation. Image 2 is ONLY the studio lighting and metallic color reference, NEVER copy its design or text. Match its clean neutral bright silver outer ring and soft pale champagne gold inner core (not saturated yellow). Improve natural clarity and relief definition, remove dirty color cast and distracting photographic grime. Preserve the target's EXACT national design, all inscriptions and dates, portrait/building geometry, mintmarks and every one of twelve stars, including details that extend over the silver ring. Preserve national country lettering, especially HRVATSKA for Croatia and PORTUGAL for Portugal. Do not invent letters, objects or decorations. Do not replace the target artwork with the reference coin. No enamel or colored surfaces. ONE entire coin, front-facing and centered, perfectly circular, fully visible with small even white margin on pure white background. Photorealistic clean catalog image with natural fine metal texture and crisp legible engraving, not exaggerated 3D."
+    }
+  ]
+}

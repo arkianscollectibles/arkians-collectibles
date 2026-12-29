@@ -1962,6 +1962,267 @@
       "official_source": "https://nbs.sk/en/banknotes-and-coins/euro-coins/commemorative-coins/100th-anniversary-of-the-kosice-peace-marathon/",
       "official_name_verified": true,
       "kind": "photo"
+    },
+    {
+      "id": "portugal-2007-council-presidency",
+      "name": "2 Euro Portuguese Presidency of the European Union",
+      "country": "Portugal",
+      "year": 2007,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2008-human-rights",
+      "name": "2 Euro 60th anniversary of the Universal Declaration of Human Rights",
+      "country": "Portugal",
+      "year": 2008,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2009-lusophone-games",
+      "name": "2 Euro 2nd Lusophone Games",
+      "country": "Portugal",
+      "year": 2009,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2010-portuguese-republic",
+      "name": "2 Euro 100th anniversary of the Portuguese Republic",
+      "country": "Portugal",
+      "year": 2010,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2015-timor",
+      "name": "2 Euro 500 years of the first contacts with Timor, nowadays an independent Portuguese speaking country (Timor Lorosae)",
+      "country": "Portugal",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2015-red-cross",
+      "name": "2 Euro 150th Anniversary of the Portuguese Red Cross",
+      "country": "Portugal",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2016-25-april-bridge",
+      "name": "2 Euro 50 years of the first bridge uniting the two riverbanks of the Tejo River",
+      "country": "Portugal",
+      "year": 2016,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2019-madeira",
+      "name": "2 Euro 600 years of the discovery of the Madeira Archipelago, by the Portuguese navigators Bartolomeu Perestrelo and Tristão Vaz",
+      "country": "Portugal",
+      "year": 2019,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2019-magellan",
+      "name": "2 Euro 500 years of the first circumnavigation organised and led by the Portuguese explorer and navigator Fernão De Magalhães",
+      "country": "Portugal",
+      "year": 2019,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2022-south-atlantic-flight",
+      "name": "2 Euro The 100th anniversary of the crossing the South Atlantic Ocean by air, achieved in 1922 by Gago Coutinho and Sacadura Cabral",
+      "country": "Portugal",
+      "year": 2022,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2025-world-scouting",
+      "name": "2 Euro World scouting",
+      "country": "Portugal",
+      "year": 2025,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2025-sustainable-development",
+      "name": "2 Euro Sustainable development",
+      "country": "Portugal",
+      "year": 2025,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "cyprus-2020-neurology-genetics",
+      "name": "2 Euro The 30th anniversary of the Cyprus Institute of Neurology and genetics",
+      "country": "Cyprus",
+      "year": 2020,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "cyprus-2024-eu-accession",
+      "name": "2 Euro 20 years since the Accession of Cyprus to the European Union",
+      "country": "Cyprus",
+      "year": 2024,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "croatia-2023-euro-introduction",
+      "name": "2 Euro The introduction of the euro as the official currency of Croatia on 1 January 2023",
+      "country": "Croatia",
+      "year": 2023,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "croatia-2024-marko-marulic",
+      "name": "2 Euro The 500th anniversary of Marko Marulić’s enduring legacy",
+      "country": "Croatia",
+      "year": 2024,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "croatia-2024-varazdin",
+      "name": "2 Euro Varaždin (Stari grad Varaždin – the Old Town of Varaždin)",
+      "country": "Croatia",
+      "year": 2024,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "croatia-2025-pula-arena",
+      "name": "2 Euro Croatian cities series – Grad Pula - Arena",
+      "country": "Croatia",
+      "year": 2025,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "cyprus-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "country": "Cyprus",
+      "year": 2009,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "cyprus-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "country": "Cyprus",
+      "year": 2012,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "cyprus-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "country": "Cyprus",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "cyprus-2022-erasmus",
+      "name": "2 Euro 35 Years of the Erasmus Programme",
+      "country": "Cyprus",
+      "year": 2022,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2007-treaty-of-rome",
+      "name": "2 Euro 50th Anniversary of the Treaty of Rome",
+      "country": "Portugal",
+      "year": 2007,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2009-economic-monetary-union",
+      "name": "2 Euro 10th Anniversary of Economic and Monetary Union",
+      "country": "Portugal",
+      "year": 2009,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2012-euro-cash",
+      "name": "2 Euro 10 Years of Euro Banknotes and Coins",
+      "country": "Portugal",
+      "year": 2012,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2015-european-flag",
+      "name": "2 Euro 30th Anniversary of the European Flag",
+      "country": "Portugal",
+      "year": 2015,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2022-erasmus",
+      "name": "2 Euro 35 Years of the Erasmus Programme",
+      "country": "Portugal",
+      "year": 2022,
+      "official_source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "croatia-2026-vukovar",
+      "name": "2 Euro Croatian Cities — City of Vukovar",
+      "country": "Croatia",
+      "year": 2026,
+      "official_source": "https://croatianmint.hr/en/news/vukovar-a-city-of-special-significance-on-a-commemorative-e2-coin/",
+      "official_name_verified": true,
+      "kind": "photo"
+    },
+    {
+      "id": "portugal-2026-calouste-gulbenkian-foundation",
+      "name": "2 Euro 70th Anniversary of the Calouste Gulbenkian Foundation",
+      "country": "Portugal",
+      "year": 2026,
+      "official_source": "https://loja.incm.pt/products/70-anos-da-fundacao-calouste-gulbenkian-proof-invertido-copy",
+      "official_name_verified": true,
+      "kind": "photo"
     }
   ]
 }
